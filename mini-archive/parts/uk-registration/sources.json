@@ -1,0 +1,40 @@
+[
+  {
+    "file": "df_VEH0120_GB_MINI.csv",
+    "market": "GB",
+    "rows": 1450,
+    "first_quarter": "1994 Q4",
+    "last_quarter": "2026 Q2",
+    "source_url": "https://assets.publishing.service.gov.uk/media/6aad4b12ce3f006bd4346ccf/df_VEH0120_GB.csv",
+    "publisher": "UK Department for Transport / DVLA",
+    "landing_url": "https://www.gov.uk/government/statistical-data-sets/vehicle-licensing-statistics-data-files",
+    "make_counts": {
+      "AUSTIN": 187,
+      "AUSTIN-MORRIS": 70,
+      "MINI": 930,
+      "MORRIS": 84,
+      "ROVER": 129,
+      "LEYLAND CARS": 46,
+      "RILEY": 4
+    }
+  },
+  {
+    "file": "df_VEH0120_UK_MINI.csv",
+    "market": "UK",
+    "rows": 1315,
+    "first_quarter": "2014 Q3",
+    "last_quarter": "2026 Q2",
+    "source_url": "https://assets.publishing.service.gov.uk/media/6aad4b12086ce7c57b8186f3/df_VEH0120_UK.csv",
+    "publisher": "UK Department for Transport / DVLA",
+    "landing_url": "https://www.gov.uk/government/statistical-data-sets/vehicle-licensing-statistics-data-files",
+    "make_counts": {
+      "AUSTIN": 135,
+      "AUSTIN-MORRIS": 51,
+      "MINI": 920,
+      "MORRIS": 69,
+      "ROVER": 106,
+      "LEYLAND CARS": 32,
+      "RILEY": 2
+    }
+  }
+]
