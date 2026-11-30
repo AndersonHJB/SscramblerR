@@ -1,0 +1,50 @@
+[
+  {
+    "model": "smart #1 BRABUS",
+    "url": "https://my.smart.com/hash-tag-1-brabus/",
+    "price": "RM249,000",
+    "caption": "BRABUS RM249,000 *On-the-road price (without insurance) 0-100km/h in 3.9s 315/543Nm Dual-motor AWD Sporty Rear Spoiler Supercar performance. Superstar sustainability. Learn More"
+  },
+  {
+    "model": "smart #1 Premium",
+    "url": "https://my.smart.com/hash-tag-1-premium/",
+    "price": "RM209,000",
+    "caption": "Premium RM209,000 *On-the-road price (without insurance) 440km WLTP Range Concealed Door Handles Frameless Doors Intelligent. Ingenious. Learn More"
+  },
+  {
+    "model": "smart #1 PRO",
+    "url": "https://my.smart.com/hash-tag-1-pro/",
+    "price": "RM169,000",
+    "caption": "PRO RM169,000 *On-the-road price (without insurance) CyberSparks LED Headlamp 19′ Alloy Wheels Panoramic Halo Roof Your Next-Gen EV Learn More"
+  },
+  {
+    "model": "smart #3 BRABUS",
+    "url": "https://my.smart.com/hash-tag-3-brabus/",
+    "price": "RM255,000",
+    "caption": "BRABUS RM255,000 *On-the-road price (without insurance) 0-100km/h in 3.7s 315/543Nm Dual-motor AWD Rocket Launch Mode Outspoken and powerful Learn More"
+  },
+  {
+    "model": "smart #3 Premium",
+    "url": "https://my.smart.com/hash-tag-3-premium/",
+    "price": "RM215,000",
+    "caption": "Premium RM215,000 *On-the-road price (without insurance) 455km WLTP Range 21 Pilot Assist driving functions 22kW AC charging Stylist elegance. Learn More"
+  },
+  {
+    "model": "smart #3 PRO",
+    "url": "https://my.smart.com/hash-tag-3-pro/",
+    "price": "RM175,000",
+    "caption": "PRO RM175,000 *On-the-road price (without insurance) 1.6m² Panoramic halo roof CyberSparks LED Headlamp Frameless Doors The new standard Learn More"
+  },
+  {
+    "model": "smart #5 BRABUS",
+    "url": "https://my.smart.com/hash-tag-5-brabus/",
+    "price": "RM259,800",
+    "caption": "BRABUS RM259,800 *On-the-road price (without insurance) 0-100 km/h in 3.8s 475kW/ 710Nm Dual motor AWD 21-inch BRABUS Monoblock-Z Wheels An electric performance beast with attitude Learn More"
+  },
+  {
+    "model": "smart #5 Premium",
+    "url": "https://my.smart.com/hash-tag-5/",
+    "price": "RM209,800",
+    "caption": "Premium RM209,800 *On-the-road price (without insurance) 590km WLTP Range Dual AMOLED screens Nappa leather seats with real wood trims Comfort That Goes The Distance Learn More"
+  }
+]
