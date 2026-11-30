@@ -1,0 +1,393 @@
+Technische Daten ab 2001 bis inkl. 2002
+https://www.smart-club.de/static/smart-infos/technik/technische-daten-ab-2001-bis-inkl-2002.html
+
+smart-club Forum
+smart-club
+Kontakt
+smart-news
+news-Archiv
+smart-infos
+historie
+die smart-story
+modellhistorie fortwo -> 2007
+modellhistorie roadster
+modellhistorie forfour
+modellhistorie fortwo 2007 ->
+modellhistorie fortwo/forfour 2014 ->
+kaufberatung
+kaufberatung
+gebrauchtwagen
+vor- und nachteile
+ausstattung und zubehör
+ausstattungscodes
+motortuning und breitreifen
+garantieverlängerung
+re-import-fahrzeuge
+modell- und motorvarianten
+langstrecken- und reisetauglichkeit
+technik
+erste hilfe
+anleitungen BR450
+anleitungen BR451
+anleitungen BR453
+zubehör
+betriebsanleitungen
+tipps & tricks
+smart-photos
+treffen
+reiseberichte
+videos
+smart-downloads
+newsletter
+sitemap
+impressum
+Technische Daten ab 2001 bis inkl. 2002
+technische Daten für Modelle ab Facelift im Januar 2001 "New Line" bis Ende 2002
+Modell
+pure
+pulse
+passion
+Motor
+Typ
+Otto
+Otto
+Otto
+Zylinderzahl-/anordnung
+drei in Reihe
+drei in Reihe
+drei in Reihe
+Ventile
+zwei / Zylinder
+zwei / Zylinder
+zwei / Zylinder
+Hubraum (cm³)
+599
+599
+599
+Bohrung x Hub (mm)
+63,5 x 63
+63,5 x 63
+63,5 x 63
+Nennleistung
+pure: 33 kW bei 5.250/min pure+: 40 kW bei 5.250/min
+45 kW bei 5.250/min
+40 kW bei 5.250/min
+Drehmoment(Nm)
+pure:
+70 bei 3.000/min
+pure+:
+80 bei 2.000-4.500/min
+Overboost:
+88 bei 2.000-4.500/min
+88 bei 2.500-4.500/min
+80 bei 2.000-4.500/min
+Overboost: 88 bei 2.500-4.000/min
+Verdichtung
+9,5 : 1
+9,5 : 1
+9,5 : 1
+Gemisch-
+aufbereitung
+elekt. Multipoint-
+Einspritzung
+E-Gas
+elekt. Multipoint-
+Einspritzung
+E-Gas
+elekt. Multipoint-
+Einspritzung
+E-Gas
+Modell
+pure
+pulse
+passion
+Motor
+Typ
+Diesel
+Diesel
+Diesel
+Zylinderzahl-/anordnung
+drei in Reihe
+drei in Reihe
+drei in Reihe
+Ventile
+zwei / Zylinder
+zwei / Zylinder
+zwei / Zylinder
+Hubraum (cm³)
+799
+799
+799
+Bohrung x Hub (mm)
+65,5 x 79
+65,5 x 79
+65,5 x 79
+Nennleistung
+30 kW bei 4.200/min
+30 kW bei 4.200/min
+30 kW bei 4.200/min
+Drehmoment(Nm)
+100 bei 1.800-2.800 /min
+100 bei 1.800-2.800 /min
+100 bei 1.800-2.800 /min
+Verdichtung
+18,5 : 1
+18,5 : 1
+18,5 : 1
+Gemisch-
+aufbereitung
+CDI
+CDI
+CDI
+Modell
+pure
+pulse
+passion
+Kraftübertragung-Benziner
+Kupplung
+Einscheiben-
+Trockenkpl.
+Einscheiben-
+Trockenkpl.
+Einscheiben-
+Trockenkpl.
+Getriebe
+autom. Sechsgang-
+Schalzgetriebe
+autom. Sechsgang-
+Schalzgetriebe
+autom. Sechsgang-
+Schalzgetriebe
+Übersetzungen
+Achsantrieb 4,208 / 1,667
+1. Gang
+- 14,203 /
+2. Gang
+10,307 /
+3. Gang
+- 7,407 /
+4. Gang
+- 5,625 /
+5.Gang
+- 4,083 /
+6. Gang
+- 2,933 /
+Rückwärtsgang
+- 12,888
+Modell
+pure
+pulse
+passion
+Kraftübertragung-Diesel
+Kupplung
+Einscheiben-
+Trockenkpl.
+Einscheiben-
+Trockenkpl.
+Einscheiben-
+Trockenkpl.
+Getriebe
+autom. Sechsgang-
+Schalzgetriebe
+autom. Sechsgang-
+Schalzgetriebe
+autom. Sechsgang-
+Schalzgetriebe
+Übersetzungen
+Achsantrieb 3,667 / 1,353
+1. Gang
+- 12,375 /
+2. Gang
+8,983 /
+3. Gang
+- 6,453 /
+4. Gang
+- 4,566 /
+5.Gang
+- 3,315 /
+6. Gang
+- 2,381 /
+Rückwärtsgang
+- 11,569
+Motor:
+pure
+pulse
+passion
+Fahrwerk
+Vorderachse Führung:
+Dreieckslenker, Dämpferfederbein
+Vorderache Federung:
+Schraubenfedern, Teleskopdämpfer, Stabilisator
+Hinterachse Führung:
+DeDion-Achsrohr mit Zentrallager, Querlenker
+Hinterachse Federung:
+Schraubenfedern, Teleskopdämpfer, Stabilisator
+Bremsanlage:
+Hydr. Zweikreissystem mit Unterdruckverstärkung, Scheibenbremsen vorn, Trommelbremsen hinten, Elektronische Bremskraftverteilung EBV, ABS
+Lenkung:
+Zahnstangenlenkung
+Räder vorn / hinten:
+4J x 15 / 5,5J x 15
+CDI: 3,5J 15 / 5,5J x 15
+Reifen vorn / hinten:
+145/65 R 15 / 175/55 R 15
+CDI: 135/70 R 15 / 175/55 R 15
+Motor:
+CDI
+pure, pulse
+passion
+Maße und Gewichte
+Radstand mm
+1.812
+1.812
+1.812
+Spurweite vorn mm
+1,285
+1.285
+1.285
+Länge mm
+2.500
+2.500
+2.500
+Breite mm
+coupé 1.515
+cabrio 1.537
+coupé 1.515
+cabrio 1.537
+coupé 1.515
+cabrio 1.537
+Höhe mm
+1.549
+1.549
+1.549
+Wendekreis m
+8,7
+8,7
+8,7
+Kofferraum-
+Volumen l
+150 / 260
+150 / 260
+150 / 260
+Gewicht ohne
+Fahrer kg
+coupé - Benzin - 720
+coupé: CDI - 730
+cabrio - Benzin - 730
+cabrio: CDI - 740
+coupé - Benzin - 720
+coupé: CDI - 730
+cabrio - Benzin - 730
+cabrio: CDI - 740
+coupé - Benzin - 720
+coupé: CDI - 730
+cabrio - Benzin - 730
+cabrio: CDI - 740
+Nutzlast kg
+coupé: 260
+cabrio: 250
+coupé: 260
+cabrio: 250
+coupé: 260
+cabrio: 250
+Zul. Gesamt-
+gewicht kg
+coupé: 980
+cabrio: 980
+CDI: 990
+coupé: 980
+cabrio: 980
+CDI: 990
+coupé: 980
+cabrio: 980
+CDI: 990
+Tankinhalt
+inkl. Reserve l
+22 / 5
+22 / 5
+22 / 5
+Motor:
+pure
+pulse
+passion
+Fahrleistungen
+Benziner
+Beschleunigung
+0-100 km/h (s)
+pure: 18,9
+pure+:
+17,2
+(SOFTIP)
+17,5
+(SOFTOUCH)
+16,8
+(SOFTIP)
+17,1
+(SOFTOUCH)
+17,2
+(SOFTIP)
+17,5
+(SOFTOUCH)
+Vmax
+135 km/h
+135 km/h
+135 km/h
+Kraftstoffverbrauch (l / 100 km)
+städtisch
+6,1 (SOFTIP)
+6,3 (SOFTOUCH)
+ausserstädtisch
+4,3 (SOFTIP)
+4,4 (SOFTOUCH)
+4,3 (SOFTIP)
+4,5 (SOFTOUCH)
+4,3 (SOFTIP)
+4,4 (SOFTOUCH)
+kombiniert
+4,9 (SOFTIP)
+5,1 (SOFTOUCH)
+CO
+2
+-Emission (g/km)
+118 (SOFTIP)
+122 (SOFTOUCH)
+Schadstoff-
+klasse
+Euro3
+Euro3
+Euro3
+Fahrleistungen
+Diesel
+Beschleunigung
+0-100 km/h (s)
+19,8
+(SOFTIP)
+20,8
+(SOFTOUCH)
+Vmax
+135 km/h
+135 km/h
+135 km/h
+Kraftstoffverbrauch (l / 100 km)
+städtisch
+3,8
+ausserstädtisch
+3,2
+kombiniert
+3,4
+CO
+2
+-Emission (g/km)
+90
+Schadstoff-
+klasse
+Euro3
+Euro3
+Euro3
+zurück zur Technik-Hauptseite
+Neue Seite 1
+Kostenübersicht
+FIN
+Datenschutz
+Forenregeln/Disclaimer
+Cookie
