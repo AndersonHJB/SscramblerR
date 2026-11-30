@@ -1,0 +1,450 @@
+https://it.smart.com/it/models/hashtag-two/specifications/
+Scheda tecnica della smart #2 | smart
+Informazioni generali
+Pure
+Pure+
+Premium
+Couture Edition
+Prezzo di partenza
+€ 19.990¹
+€ 20.990¹
+€ 24.490¹
+€ 25.690¹
+Colori esterni
+3 combinazioni
+3 combinazioni
+12 combinazioni
+1 combinazione
+Colori interni
+1 combinazione
+1 combinazione
+3 combinazione
+1 combinazione
+Batteria & ricarica⁴ ⁶
+Pure
+Pure+
+Premium
+Couture Edition
+Tipo batteria
+LFP
+LFP
+LFP
+LFP
+Dimensione batteria (kWh)⁶
+35,8
+35,8
+35,8
+35,8
+Autonomia WLTP ciclo combinato⁴
+290
+290
+290
+290
+Consumo combinato WLTP (kWh/100km)⁶
+13,6
+13,6
+13,6
+13,6
+Capacità di ricarica AC (kW)⁶
+7.4
+11.0
+11.0
+11.0
+Tempo di ricarica corrente alternata (10–80%)⁶
+5 h
+3 h
+3 h
+3 h
+Potenza di carica CC (65kW)⁶
+✓
+✓
+✓
+✓
+Tempo di ricarica corrente continua (65kW, 10~80%)⁶
+≤ 20 mins
+≤ 20 mins
+≤ 20 mins
+≤ 20 mins
+Funzione V2L (Vehicle-to-Load)
+✓
+✓
+✓
+✓
+Potenza & trasmissione⁴ ⁸
+Pure
+Pure+
+Premium
+Couture Edition
+Velocità massima (km/h)⁸
+140
+140
+140
+140
+Accelerazione (0-100 km/h) (s)⁸
+11,6
+11,6
+11,6
+11,6
+Coppia di picco (Nm)⁸
+130
+130
+130
+130
+Massima potenza (kW)⁸
+60
+60
+60
+60
+Massima potenza costante (cv)⁸
+82
+82
+82
+82
+Trazione
+RWD
+RWD
+RWD
+RWD
+Sicurezza e sistemi di assistenza alla guida (ADAS)
+Pure
+Pure+
+Premium
+Couture Edition
+smart Pilot Assist
+✓
+✓
+✓
+✓
+Regolatore di velocità adattivo con Stop & Go
+✓
+✓
+✓
+✓
+Sistema di prevenzione dell’uscita dalla corsia (LDP)
+✓
+✓
+✓
+✓
+Rilevamento dell’angolo cieco (BSD)
+✓
+✓
+✓
+✓
+Riconoscimento della segnaletica stradale (TSR)
+✓
+✓
+✓
+✓
+Assistente automatico agli abbaglianti
+✓
+✓
+✓
+✓
+Dimensioni
+Pure
+Pure+
+Premium
+Couture Edition
+Lunghezza (mm)
+2746
+2746
+2746
+2764
+Larghezza senza specchietti (mm)
+1760
+1760
+1760
+1760
+Larghezza con specchietti (mm)
+1939
+1939
+1939
+1939
+Altezza (mm)
+1555
+1555
+1555
+1555
+Passo (mm)
+1875
+1875
+1875
+1875
+Cerchi
+15" Aero — 165/65 R15 (anteriori) / 185/60 R15 (posteriori)
+15" Aero — 165/65 R15 (anteriori) / 185/60 R15 (posteriori)
+16" Xora — 185/50 R16 (anteriori) / 205/45 R16 (posteriori)
+16" Lyra — 185/50 R16 (anteriori) / 205/45 R16 (posteriori)
+Pesi & volumi
+Pure
+Pure+
+Premium
+Couture Edition
+Capacità del bagagliaio (L)
+305
+305
+305
+305
+Capacità del bagagliaio (sedili posteriori ripiegati) (L)
+527
+527
+527
+527
+Carico utile (kg)
+205
+205
+205
+205
+Peso a vuoto (kg)
+1140
+1140
+1140
+1140
+Peso totale (kg)
+1345
+1345
+1345
+1345
+Comfort
+Pure
+Pure+
+Premium
+Couture Edition
+Volante riscaldato
+–
+–
+✓
+✓
+Telecamera posteriore per il parcheggio
+–
+–
+✓
+✓
+Sedile del conducente riscaldato
+–
+✓
+✓
+✓
+Sedile del passeggero anteriore riscaldato
+–
+–
+✓
+✓
+Sedile del conducente regolabile in 6 posizioni
+Manuale
+Manuale
+Elettrica
+Elettrica
+Tetto panoramico Halo con tendina manuale
+–
+–
+✓
+✓
+Materiali degli interni
+Tessuto
+Tessuto
+Pelle sintetica
+Pelle sintetica
+Specchietti retrovisori esterni
+Regolabili elettricamente
+Regolabili elettricamente
+Regolabili e ripiegabili elettricamente, riscaldati
+Regolabili e ripiegabili elettricamente, riscaldati
+Specchietti di cortesia illuminati
+–
+–
+✓
+✓
+Illuminazione ambientale a 256 colori
+–
+–
+✓
+✓
+smart Strap
+–
+–
+✓
+✓
+Infotainment e connettività
+Pure
+Pure+
+Premium
+Couture Edition
+Bluetooth®
+✓
+✓
+✓
+✓
+Quadro strumenti TFT da 8,8 pollici
+✓
+✓
+✓
+✓
+Display centrale da 10,1 pollici
+✓
+✓
+✓
+✓
+Navigation Basic
+–
+–
+✓
+✓
+Sistema audio
+Sistema audio con 2 altoparlanti
+Sistema audio con 2 altoparlanti
+Sistema audio Sennheiser® con 7 altoparlanti
+Sistema audio Sennheiser® con 7 altoparlanti
+Apple CarPlay & Android Auto
+✓
+✓
+✓
+✓
+Ricarica wireless
+–
+–
+✓
+✓
+Garanzia¹⁷
+Pure
+Pure+
+Premium
+Couture Edition
+Garanzia del veicolo
+Tre anni*
+Tre anni*
+Tre anni*
+Tre anni*
+Garanzia della batteria ad alta tensione
+8 anni, 200.000km, 70% SoH.
+8 anni, 200.000km, 70% SoH.
+8 anni, 200.000km, 70% SoH.
+8 anni, 200.000km, 70% SoH.
+Garanzia dei componenti specifici del veicolo per la trazione elettrica
+8 anni, 160.000 km
+8 anni, 160.000 km.
+8 anni, 160.000 km
+8 anni, 160.000 km
+Rimani al passo con le ultime novità smart.
+Iscriviti oggi stesso alla nostra newsletter. Nessuna spam, solo informazioni esclusive sui nuovi prodotti e sulle offerte speciali.
+Vai all'iscrizione
+Modelli e accessori
+smart #1
+smart #2
+·
+Nuovo
+smart #3
+smart #5
+smart fortwo
+Auto disponibili
+Accessori smart
+smart per le aziende
+Informazioni e assistenza
+Assistenza stradale
+Trova un agente smart
+Connettività e app
+Guida elettrica
+Download
+Portale PASS
+Annulla contratti
+Informazioni su smart
+Chi siamo
+Domande frequenti
+Contatti
+Ricerca e sviluppo
+I nostri premi
+Normative & Smaltimento
+Lavora con noi
+Media e notizie
+Italy
+Hai bisogno di assistenza?
+Contattaci
+o chiamaci: +39 06 94503682.
+© 2026 smart Europe GmbH
+Termini e Condizioni
+Informativa sulla Privacy
+Avviso del Data Act
+Note legali
+Dichiarazione di accessibilità
+GARANZIA LEGALE
+Accetta i Cookie
+Cliccando su “Accetta tutti i cookie”, acconsenti alla memorizzazione dei cookie sul tuo dispositivo per migliorare la navigazione del sito, analizzare l'utilizzo del sito e supportare le nostre attività di marketing, compresa la pubblicità personalizzata. Puoi revocare il tuo consenso in qualsiasi momento nelle impostazioni dei cookie.
+Dichiarazione sulla Privacy
+Note legali
+Impostazioni sulla privacy
+Accetta tutti i cookie
+
+逐表各列（制表符分隔）
+	Pure	Pure+	Premium	Couture Edition
+Prezzo di partenza	€ 19.990¹	€ 20.990¹	€ 24.490¹	€ 25.690¹
+Colori esterni	3 combinazioni	3 combinazioni	12 combinazioni	1 combinazione
+Colori interni	1 combinazione	1 combinazione	3 combinazione	1 combinazione
+
+	Pure	Pure+	Premium	Couture Edition
+Tipo batteria	LFP	LFP	LFP	LFP
+Dimensione batteria (kWh)⁶	35,8	35,8	35,8	35,8
+Autonomia WLTP ciclo combinato⁴	290	290	290	290
+Consumo combinato WLTP (kWh/100km)⁶	13,6	13,6	13,6	13,6
+Capacità di ricarica AC (kW)⁶	7.4	11.0	11.0	11.0
+Tempo di ricarica corrente alternata (10–80%)⁶	5 h	3 h	3 h	3 h
+Potenza di carica CC (65kW)⁶	✓	✓	✓	✓
+Tempo di ricarica corrente continua (65kW, 10~80%)⁶	≤ 20 mins	≤ 20 mins	≤ 20 mins	≤ 20 mins
+Funzione V2L (Vehicle-to-Load)	✓	✓	✓	✓
+
+	Pure	Pure+	Premium	Couture Edition
+Velocità massima (km/h)⁸	140	140	140	140
+Accelerazione (0-100 km/h) (s)⁸	11,6	11,6	11,6	11,6
+Coppia di picco (Nm)⁸	130	130	130	130
+Massima potenza (kW)⁸	60	60	60	60
+Massima potenza costante (cv)⁸	82	82	82	82
+Trazione	RWD	RWD	RWD	RWD
+
+	Pure	Pure+	Premium	Couture Edition
+smart Pilot Assist	✓	✓	✓	✓
+Regolatore di velocità adattivo con Stop & Go	✓	✓	✓	✓
+Sistema di prevenzione dell’uscita dalla corsia (LDP)	✓	✓	✓	✓
+Rilevamento dell’angolo cieco (BSD)	✓	✓	✓	✓
+Riconoscimento della segnaletica stradale (TSR)	✓	✓	✓	✓
+Assistente automatico agli abbaglianti	✓	✓	✓	✓
+
+	Pure	Pure+	Premium	Couture Edition
+Lunghezza (mm)	2746	2746	2746	2764
+Larghezza senza specchietti (mm)	1760	1760	1760	1760
+Larghezza con specchietti (mm)	1939	1939	1939	1939
+Altezza (mm)	1555	1555	1555	1555
+Passo (mm)	1875	1875	1875	1875
+Cerchi	15" Aero — 165/65 R15 (anteriori) / 185/60 R15 (posteriori)	15" Aero — 165/65 R15 (anteriori) / 185/60 R15 (posteriori)	16" Xora — 185/50 R16 (anteriori) / 205/45 R16 (posteriori)	16" Lyra — 185/50 R16 (anteriori) / 205/45 R16 (posteriori)
+
+	Pure	Pure+	Premium	Couture Edition
+Capacità del bagagliaio (L)	305	305	305	305
+Capacità del bagagliaio (sedili posteriori ripiegati) (L)	527	527	527	527
+Carico utile (kg)	205	205	205	205
+Peso a vuoto (kg)	1140	1140	1140	1140
+Peso totale (kg)	1345	1345	1345	1345
+
+	Pure	Pure+	Premium	Couture Edition
+Volante riscaldato	–	–	✓	✓
+Telecamera posteriore per il parcheggio	–	–	✓	✓
+Sedile del conducente riscaldato	–	✓	✓	✓
+Sedile del passeggero anteriore riscaldato	–	–	✓	✓
+Sedile del conducente regolabile in 6 posizioni	Manuale	Manuale	Elettrica	Elettrica
+Tetto panoramico Halo con tendina manuale	–	–	✓	✓
+Materiali degli interni	Tessuto	Tessuto	Pelle sintetica	Pelle sintetica
+Specchietti retrovisori esterni	Regolabili elettricamente	Regolabili elettricamente	Regolabili e ripiegabili elettricamente, riscaldati	Regolabili e ripiegabili elettricamente, riscaldati
+Specchietti di cortesia illuminati	–	–	✓	✓
+Illuminazione ambientale a 256 colori	–	–	✓	✓
+smart Strap	–	–	✓	✓
+
+	Pure	Pure+	Premium	Couture Edition
+Bluetooth®	✓	✓	✓	✓
+Quadro strumenti TFT da 8,8 pollici	✓	✓	✓	✓
+Display centrale da 10,1 pollici	✓	✓	✓	✓
+Navigation Basic	–	–	✓	✓
+Sistema audio	Sistema audio con 2 altoparlanti	Sistema audio con 2 altoparlanti	Sistema audio Sennheiser® con 7 altoparlanti	Sistema audio Sennheiser® con 7 altoparlanti
+Apple CarPlay & Android Auto	✓	✓	✓	✓
+Ricarica wireless	–	–	✓	✓
+
+	Pure	Pure+	Premium	Couture Edition
+Garanzia del veicolo	Tre anni*	Tre anni*	Tre anni*	Tre anni*
+Garanzia della batteria ad alta tensione	8 anni, 200.000km, 70% SoH.	8 anni, 200.000km, 70% SoH.	8 anni, 200.000km, 70% SoH.	8 anni, 200.000km, 70% SoH.
+Garanzia dei componenti specifici del veicolo per la trazione elettrica	8 anni, 160.000 km	8 anni, 160.000 km.	8 anni, 160.000 km	8 anni, 160.000 km

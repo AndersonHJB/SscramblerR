@@ -1,0 +1,358 @@
+https://se.smart.com/sv/models/hashtag-five/specifications/
+Tekniska data för smart #5 | smart
+Effekt & drivlina⁴ ⁸
+Pro+
+Pro+ Black Collection
+Premium
+Premium AWD
+BRABUS
+Toppfart (km/h)⁸
+200
+200
+200
+200
+210
+Acceleration (0-100 km/h) (s)⁸
+6,5
+6,5
+6,5
+4,9
+3,8
+Vridmoment Nm⁸
+373
+373
+373
+643
+710
+Maximal kraft⁸
+267
+267
+267
+432
+475
+Max. konstant effekt⁸
+363
+363
+363
+588
+646
+Drivning
+RWD
+RWD
+RWD
+AWD
+AWD
+Drivlina
+BEV
+BEV
+BEV
+BEV
+BEV
+Överföringstyp
+Enstegad automatlåda
+Enstegad automatlåda
+Enstegad automatlåda
+Enstegad automatlåda
+Enstegad automatlåda
+Batteri & laddning⁴ ⁶
+Pro+
+Pro+ Black Collection
+Premium
+Premium AWD
+BRABUS
+Batterityp
+NCM
+NCM
+NCM
+NCM
+NCM
+Batteristorlek (kWh)⁶
+100/94
+100/94
+100/94
+100/94
+100/94
+Räckvidd WLTP blandad⁴
+590
+590
+590
+540
+540
+Räckvidd WLTP stad⁴
+778
+778
+778
+701
+701
+Förbrukning WLTP blandad (kWh/100km)⁴
+18,4
+18,4
+18,4
+18,9
+19,9
+AC laddningsström (11kW)⁶
+-
+-
+-
+-
+-
+Max. AC laddningsström (22kW)⁶
+Ja
+Ja
+Ja
+Ja
+Ja
+AC-laddningstid (11kW, 10-100%)⁶
+-
+-
+-
+-
+-
+AC-laddningstid (22kW, 10-80%)⁶
+< 5,5 h
+< 5,5 h
+< 5,5 h
+< 5,5 h
+< 5,5 h
+DC Laddningseffekt (150kW)⁶
+-
+-
+-
+-
+-
+DC Laddningseffekt (400kW)⁶
+Ja
+Ja
+Ja
+Ja
+Ja
+DC-laddningstid (150kW, 10~80%)⁶
+-
+-
+-
+-
+-
+DC-laddningstid (400kW, 10~80%)⁶
+18 mins
+18 mins
+18 mins
+18 mins
+18 mins
+Dimension
+Pro+
+Pro+ Black Collection
+Premium
+Premium AWD
+BRABUS
+Längd
+4695
+4695
+4695
+4695
+4695
+Bredd med ytterbackspegel (mm)
+1920
+1920
+1920
+1920
+1920
+Bredd utan ytterbackspegel (mm)
+2169
+2169
+2169
+2169
+2169
+Höjd (mm)
+1705
+1705
+1705
+1705
+1705
+Hjulbas (mm)
+2900
+2900
+2900
+2900
+2900
+Markfrigång curb0 (mm)
+190/165
+190/165
+197/175
+197/175
+197/175
+Vikter & volymer
+Pro+
+Pro+ Black Collection
+Premium
+Premium AWD
+BRABUS
+Totalt antal säten
+5
+5
+5
+5
+5
+Lastkapacitet bagageutrymme
+630
+630
+630
+630
+630
+Lastkapacitet bagageutrymme med baksäte nedfällt
+1530
+1530
+1530
+1530
+1530
+Volym frunk (L)
+72
+72
+72
+47
+47
+Vikt nyttolast
+500
+500
+500
+500
+502
+Begränsad släpvagnsvikt
+1600
+1600
+1600
+1600
+1600
+Tjänstevikt (kg)
+2260
+2260
+2260
+2345
+2378
+Total maxvikt (kg)
+2760
+2760
+2760
+2845
+2845
+Garanti¹⁷
+Pro+
+Pro+ Black Collection
+Premium
+Premium AWD
+BRABUS
+Fordonsgaranti
+Tre år*
+Tre år*
+Tre år*
+Tre år*
+Tre år*
+Garanti för högvoltsbatteriet
+8 år, 200 000 km, 70 % SoH
+8 år, 200 000 km, 70 % SoH
+8 år, 200 000 km, 70 % SoH
+8 år, 200 000 km, 70 % SoH
+8 år, 200 000 km, 70 % SoH
+Garanti för fordonsspecifika elektriska drivlinekomponenter
+8 år, 160 000 km
+8 år, 160 000 km
+8 år, 160 000 km
+8 år, 160 000 km
+8 år, 160 000 km
+Håll dig uppdaterad med de senaste nyheterna från smart.
+Prenumerera på vårt nyhetsbrev idag. Ingen spam, bara exklusiv information om nya produkter och specialerbjudanden.
+Till registreringen
+Modeller & Accessoarer
+smart #1
+smart #2
+·
+Ny
+smart #3
+smart #5
+smart fortwo
+Bilar i lager
+Tillbehör
+smart för företag
+Information & Tjänster
+Vägassistans
+Serviceverkstäder
+App & uppkoppling
+Att köra elbil
+Nedladdningar
+PASS Portal
+Säg upp avtal
+Om smart
+Om oss
+Vanliga frågor
+Kontakt
+Forskning och utveckling
+Våra utmärkelser
+Reglering och avfallshantering
+Karriär
+Betalningsförfarande
+Nyheter & media
+Sweden
+Behöver du hjälp?
+Kontakta oss
+eller ring: +46 85 512 2321.
+© 2026 smart Europe GmbH
+Allmänna Villkor
+Integritetspolicy
+Data Act-meddelande
+Rättsligt meddelande/juridisk information
+Tillgänglighetsförklaring
+REKLAMATIONSRÄTT
+Cookies
+Genom att klicka på ”Acceptera alla cookies” samtycker du till att cookies lagras på din enhet för att förbättra sidnavigeringen, analysera hur webbplatsen används och stödja våra marknadsföringsinsatser, inklusive personanpassad reklam. Du kan när som helst återkalla ditt samtycke i cookie-inställningarna.
+Integritetspolicy
+Rättsligt meddelande
+Center för integritetsinställningar
+Acceptera alla cookies
+
+逐表各列（制表符分隔）
+	Pro+	Pro+ Black Collection	Premium	Premium AWD	BRABUS
+Toppfart (km/h)⁸	200	200	200	200	210
+Acceleration (0-100 km/h) (s)⁸	6,5	6,5	6,5	4,9	3,8
+Vridmoment Nm⁸	373	373	373	643	710
+Maximal kraft⁸	267	267	267	432	475
+Max. konstant effekt⁸	363	363	363	588	646
+Drivning	RWD	RWD	RWD	AWD	AWD
+Drivlina	BEV	BEV	BEV	BEV	BEV
+Överföringstyp	Enstegad automatlåda	Enstegad automatlåda	Enstegad automatlåda	Enstegad automatlåda	Enstegad automatlåda
+
+	Pro+	Pro+ Black Collection	Premium	Premium AWD	BRABUS
+Batterityp	NCM	NCM	NCM	NCM	NCM
+Batteristorlek (kWh)⁶	100/94	100/94	100/94	100/94	100/94
+Räckvidd WLTP blandad⁴	590	590	590	540	540
+Räckvidd WLTP stad⁴	778	778	778	701	701
+Förbrukning WLTP blandad (kWh/100km)⁴	18,4	18,4	18,4	18,9	19,9
+AC laddningsström (11kW)⁶	-	-	-	-	-
+Max. AC laddningsström (22kW)⁶	Ja	Ja	Ja	Ja	Ja
+AC-laddningstid (11kW, 10-100%)⁶	-	-	-	-	-
+AC-laddningstid (22kW, 10-80%)⁶	< 5,5 h	< 5,5 h	< 5,5 h	< 5,5 h	< 5,5 h
+DC Laddningseffekt (150kW)⁶	-	-	-	-	-
+DC Laddningseffekt (400kW)⁶	Ja	Ja	Ja	Ja	Ja
+DC-laddningstid (150kW, 10~80%)⁶	-	-	-	-	-
+DC-laddningstid (400kW, 10~80%)⁶	18 mins	18 mins	18 mins	18 mins	18 mins
+
+	Pro+	Pro+ Black Collection	Premium	Premium AWD	BRABUS
+Längd	4695	4695	4695	4695	4695
+Bredd med ytterbackspegel (mm)	1920	1920	1920	1920	1920
+Bredd utan ytterbackspegel (mm)	2169	2169	2169	2169	2169
+Höjd (mm)	1705	1705	1705	1705	1705
+Hjulbas (mm)	2900	2900	2900	2900	2900
+Markfrigång curb0 (mm)	190/165	190/165	197/175	197/175	197/175
+
+	Pro+	Pro+ Black Collection	Premium	Premium AWD	BRABUS
+Totalt antal säten	5	5	5	5	5
+Lastkapacitet bagageutrymme	630	630	630	630	630
+Lastkapacitet bagageutrymme med baksäte nedfällt	1530	1530	1530	1530	1530
+Volym frunk (L)	72	72	72	47	47
+Vikt nyttolast	500	500	500	500	502
+Begränsad släpvagnsvikt	1600	1600	1600	1600	1600
+Tjänstevikt (kg)	2260	2260	2260	2345	2378
+Total maxvikt (kg)	2760	2760	2760	2845	2845
+
+	Pro+	Pro+ Black Collection	Premium	Premium AWD	BRABUS
+Fordonsgaranti	Tre år*	Tre år*	Tre år*	Tre år*	Tre år*
+Garanti för högvoltsbatteriet	8 år, 200 000 km, 70 % SoH	8 år, 200 000 km, 70 % SoH	8 år, 200 000 km, 70 % SoH	8 år, 200 000 km, 70 % SoH	8 år, 200 000 km, 70 % SoH
+Garanti för fordonsspecifika elektriska drivlinekomponenter	8 år, 160 000 km	8 år, 160 000 km	8 år, 160 000 km	8 år, 160 000 km	8 år, 160 000 km

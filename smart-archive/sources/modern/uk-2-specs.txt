@@ -1,0 +1,382 @@
+https://uk.smart.com/en/models/hashtag-two/specifications/
+Specifications of the smart #2 | smart
+General Information
+Pure
+Premium
+Couture Edition
+Starting Price
+-
+-
+-
+Exterior Colors
+3 Combinations
+12 Combinations
+1 Combination
+Interior Colors
+1 Combination
+3 Combinations
+1 Combination
+Battery & Charging⁴ ⁶
+Pure
+Premium
+Couture Edition
+Battery type
+LFP
+LFP
+LFP
+Battery capacity (kWh)⁶
+35.8
+35.8
+35.8
+WLTP range (km)⁴
+290
+290
+290
+Consumption WLTP Combined (kWh/100km)⁴
+13.6
+13.6
+13.6
+AC charge power (kW)⁶
+7.4
+11.0
+11.0
+AC charging time (10–80%)⁶
+5 h
+3 h
+3 h
+DC charge power (65kW)⁶
+✓
+✓
+✓
+DC super charging time (65kW, 10–80%)⁶
+≤ 20 mins
+≤ 20 mins
+≤ 20 mins
+V2L Capability
+✓
+✓
+✓
+Power & Drivetrain⁴ ⁸
+Pure
+Premium
+Couture Edition
+Top Speed (mph)⁸
+87
+87
+87
+0–62 mph acceleration time (s)⁸
+11.6
+11.6
+11.6
+Torque (Nm)⁸
+130
+130
+130
+E-motor peak power (kW)⁸
+60
+60
+60
+E-motor peak power (hp)⁸
+82
+82
+82
+Driveline
+RWD
+RWD
+RWD
+Safety & ADAS
+Pure
+Premium
+Couture Edition
+smart Pilot Assist
+✓
+✓
+✓
+Adaptive Cruise Control with Stop & Go
+✓
+✓
+✓
+Lane Departure Prevention (LDP)
+✓
+✓
+✓
+Blind Spot Detection (BSD)
+✓
+✓
+✓
+Traffic Sign Recognition (TSR)
+✓
+✓
+✓
+Automatic High Beam Assist
+✓
+✓
+✓
+Dimensions
+Pure
+Premium
+Couture Edition
+Length (mm)
+2746
+2746
+2764
+Width (folded mirror) (mm)
+1760
+1760
+1760
+Width (with mirror) (mm)
+1939
+1939
+1939
+Height (mm)
+1555
+1555
+1555
+Wheelbase (mm)
+1875
+1875
+1875
+Rims
+15" Aero — 165/65 R15 (front) / 185/60 R15 (rear)
+16" Xora — 185/50 R16 (front) / 205/45 R16 (rear)
+16" Lyra — 185/50 R16 (front) / 205/45 R16 (rear)
+Weights & Volumes
+Pure
+Premium
+Couture Edition
+Trunk size min (L)
+305
+305
+305
+Trunk capacity max (L)
+527
+527
+527
+Payload (kg)
+205
+205
+205
+Kerb weight (kg)
+1140
+1140
+1140
+Gross vehicle weight (kg)
+1345
+1345
+1345
+Comfort
+Pure
+Premium
+Couture Edition
+Heated steering wheel
+-
+✓
+✓
+Rear parking camera
+-
+✓
+✓
+Heated driver seat
+-
+✓
+✓
+Heated passenger seat
+-
+✓
+✓
+Driver seat, 6-way adjustable
+Manual
+Powered
+Powered
+Panoramic Halo roof with manual blind
+–
+✓
+✓
+Interior Materials
+Fabric
+Man-made leather
+Man-made leather
+Door mirrors
+Electrically adjustable
+Electrically adjustable, heated with powered folding
+Electrically adjustable, heated with powered folding
+Illuminated vanity mirrors
+-
+✓
+✓
+Ambient lighting, 256 colors
+-
+✓
+✓
+smart Strap
+-
+✓
+✓
+Infotainment & Connectivity
+Pure
+Premium
+Couture Edition
+Bluetooth®
+✓
+✓
+✓
+8.8-inch TFT instrument cluster
+✓
+✓
+✓
+10.1-inch central display
+✓
+✓
+✓
+Navigation Basic
+-
+✓
+✓
+Sound system
+Audio system with 2 speakers
+Sennheiser® sound system with 7 speakers
+Sennheiser® sound system with 7 speakers
+Apple CarPlay & Android Auto
+✓
+✓
+✓
+Wireless Charging
+-
+✓
+✓
+Warranty¹⁷
+Pure
+Premium
+Couture Edition
+Vehicle warranty
+Three years*
+Three years*
+Three years*
+Warranty for HV Battery
+8 years, 125,000 miles, 70% SoH.
+8 years, 125,000 miles, 70% SoH.
+8 years, 125,000 miles, 70% SoH.
+Warranty for electric vehicle unique components
+8 years, 100,000 miles
+8 years, 100,000 miles
+8 years, 100,000 miles
+Stay up to speed with the latest smart news.
+Sign up for our newsletter today. No spam, just exclusive information about the new products and special offers.
+Go to sign-up
+Models & Accessories
+smart #1
+smart #2
+·
+New
+smart #3
+smart #5
+smart fortwo
+Available Vehicles
+smart Accessories
+Info & Services
+Roadside assistance
+Locate smart Partners
+Connectivity & App
+Electric Driving
+smart Resources
+SED Portal
+About smart
+About us
+FAQ
+Contact
+Research and Development
+Our awards
+Regulatory & Recycling
+Careers
+Media & News
+United Kingdom
+Need support?
+Contact us
+or call +44 1908 086062
+© 2026 smart Europe GmbH
+Terms and Conditions
+Privacy Statement
+Data Act Notice
+Legal Notes/ Imprint
+Accessibility declaration
+Cookies
+By clicking “Accept All Cookies”, you agree to the storing of cookies on your device to enhance site navigation, analyse site usage, and assist in our marketing efforts including personalised advertising. You can revoke your consent at any time in the cookie settings.
+Privacy Statement
+Legal Notes
+Privacy Settings
+Accept All Cookies
+
+逐表各列（制表符分隔）
+	Pure	Premium	Couture Edition
+Starting Price	-	-	-
+Exterior Colors	3 Combinations	12 Combinations	1 Combination
+Interior Colors	1 Combination	3 Combinations	1 Combination
+
+	Pure	Premium	Couture Edition
+Battery type	LFP	LFP	LFP
+Battery capacity (kWh)⁶	35.8	35.8	35.8
+WLTP range (km)⁴	290	290	290
+Consumption WLTP Combined (kWh/100km)⁴	13.6	13.6	13.6
+AC charge power (kW)⁶	7.4	11.0	11.0
+AC charging time (10–80%)⁶	5 h	3 h	3 h
+DC charge power (65kW)⁶	✓	✓	✓
+DC super charging time (65kW, 10–80%)⁶	≤ 20 mins	≤ 20 mins	≤ 20 mins
+V2L Capability	✓	✓	✓
+
+	Pure	Premium	Couture Edition
+Top Speed (mph)⁸	87	87	87
+0–62 mph acceleration time (s)⁸	11.6	11.6	11.6
+Torque (Nm)⁸	130	130	130
+E-motor peak power (kW)⁸	60	60	60
+E-motor peak power (hp)⁸	82	82	82
+Driveline	RWD	RWD	RWD
+
+	Pure	Premium	Couture Edition
+smart Pilot Assist	✓	✓	✓
+Adaptive Cruise Control with Stop & Go	✓	✓	✓
+Lane Departure Prevention (LDP)	✓	✓	✓
+Blind Spot Detection (BSD)	✓	✓	✓
+Traffic Sign Recognition (TSR)	✓	✓	✓
+Automatic High Beam Assist	✓	✓	✓
+
+	Pure	Premium	Couture Edition
+Length (mm)	2746	2746	2764
+Width (folded mirror) (mm)	1760	1760	1760
+Width (with mirror) (mm)	1939	1939	1939
+Height (mm)	1555	1555	1555
+Wheelbase (mm)	1875	1875	1875
+Rims	15" Aero — 165/65 R15 (front) / 185/60 R15 (rear)	16" Xora — 185/50 R16 (front) / 205/45 R16 (rear)	16" Lyra — 185/50 R16 (front) / 205/45 R16 (rear)
+
+	Pure	Premium	Couture Edition
+Trunk size min (L)	305	305	305
+Trunk capacity max (L)	527	527	527
+Payload (kg)	205	205	205
+Kerb weight (kg)	1140	1140	1140
+Gross vehicle weight (kg)	1345	1345	1345
+
+	Pure	Premium	Couture Edition
+Heated steering wheel	-	✓	✓
+Rear parking camera	-	✓	✓
+Heated driver seat	-	✓	✓
+Heated passenger seat	-	✓	✓
+Driver seat, 6-way adjustable	Manual	Powered	Powered
+Panoramic Halo roof with manual blind	–	✓	✓
+Interior Materials	Fabric	Man-made leather	Man-made leather
+Door mirrors	Electrically adjustable	Electrically adjustable, heated with powered folding	Electrically adjustable, heated with powered folding
+Illuminated vanity mirrors	-	✓	✓
+Ambient lighting, 256 colors	-	✓	✓
+smart Strap	-	✓	✓
+
+	Pure	Premium	Couture Edition
+Bluetooth®	✓	✓	✓
+8.8-inch TFT instrument cluster	✓	✓	✓
+10.1-inch central display	✓	✓	✓
+Navigation Basic	-	✓	✓
+Sound system	Audio system with 2 speakers	Sennheiser® sound system with 7 speakers	Sennheiser® sound system with 7 speakers
+Apple CarPlay & Android Auto	✓	✓	✓
+Wireless Charging	-	✓	✓
+
+	Pure	Premium	Couture Edition
+Vehicle warranty	Three years*	Three years*	Three years*
+Warranty for HV Battery	8 years, 125,000 miles, 70% SoH.	8 years, 125,000 miles, 70% SoH.	8 years, 125,000 miles, 70% SoH.
+Warranty for electric vehicle unique components	8 years, 100,000 miles	8 years, 100,000 miles	8 years, 100,000 miles

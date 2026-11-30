@@ -1,0 +1,397 @@
+https://uk.smart.com/en/models/hashtag-five/specifications/
+Specifications of the smart #5 | smart
+Power & Drivetrain⁴ ⁸
+Pro
+Pro+
+Premium
+Pulse
+Summit Edition
+BRABUS
+Top Speed (mph)⁸
+124
+124
+124
+124
+124
+130
+Acceleration (0-62 mph) (s)⁸
+6.9
+6.5
+6.5
+4.9
+4.9
+3.8
+Torque N·m⁸
+373
+373
+373
+643
+643
+710
+E-motor peak power (kW)⁸
+250
+267
+267
+432
+432
+475
+E-motor peak power (hp)⁸
+340
+363
+363
+588
+646
+646
+Driveline
+RWD
+RWD
+RWD
+AWD
+AWD
+AWD
+Powertrain
+BEV
+BEV
+BEV
+BEV
+BEV
+BEV
+Transmission
+Single-speed automatic
+Single-speed automatic
+Single-speed automatic
+Single-speed automatic
+Single-speed automatic
+Single-speed automatic
+Battery & Charging⁴ ⁶
+Pro
+Pro+
+Premium
+Pulse
+Summit Edition
+BRABUS
+Battery type
+LFP
+NCM
+NCM
+NCM
+NCM
+NCM
+Battery capacity (gross/net) (kWh)⁶
+76/74.4
+100/94
+100/94
+100/94
+100/94
+100/94
+WLTP range (km)⁴
+465
+590
+590
+540
+540
+540
+WLTP city range (km)⁴
+655
+778
+778
+701
+701
+709
+Consumption WLTP Combined (kWh/100km)⁴
+18.5
+18.4
+18.4
+19.9
+19.9
+19.9
+AC charge power (11kW)⁶
+Yes
+-
+-
+-
+-
+-
+AC charge power (22kW)⁶
+-
+Yes
+Yes
+Yes
+Yes
+Yes
+AC charging time (11kW, 10-100%)⁶
+< 8.5 h
+-
+-
+-
+-
+-
+AC charging time (22kW, 10-80%)⁶
+-
+< 5.5 h
+< 5.5 h
+< 5.5 h
+< 5.5 h
+< 5.5 h
+DC charge power (150kW)⁶
+Yes
+-
+-
+-
+-
+-
+DC charge power (400kW)⁶
+-
+Yes
+Yes
+Yes
+Yes
+Yes
+DC super charging time (150kW, 10~80%)⁶
+30 mins
+-
+-
+-
+-
+-
+DC super charging time (400kW, 10~80%)⁶
+-
+18 mins
+18 mins
+18 mins
+18 mins
+18 mins
+Dimensions
+Pro
+Pro+
+Premium
+Pulse
+Summit Edition
+BRABUS
+Length (mm)
+4695
+4695
+4695
+4695
+4695
+4695
+Width w/o mirror (mm)
+1920
+1920
+1920
+1920
+1920
+1920
+Width with mirror (mm)
+2169
+2169
+2169
+2169
+2169
+2169
+Height (mm)
+1705
+1705
+1705
+1705
+1705
+1705
+Wheelbase (mm)
+2900
+2900
+2900
+2900
+2900
+2900
+Ground Clearance curb 0/5 (mm)
+190/165
+190/165
+197/175
+197/175
+197/175
+197/175
+Weights & Volumes
+Pro
+Pro+
+Premium
+Pulse
+Summit Edition
+BRABUS
+Number of seats
+5
+5
+5
+5
+5
+5
+Trunk size (L)
+630
+630
+630
+630
+630
+630
+Trunk capacity rear seat folded (L)
+1530
+1530
+1530
+1530
+1530
+1530
+Frunk size (L)
+72
+72
+72
+47
+47
+47
+Payload (kg)
+500
+500
+500
+500
+475
+502
+Towing capacity (kg) - braked
+1600
+1600
+1600
+1600
+1600
+1600
+Kerb weight (kg)
+2200
+2260
+2260
+2345
+2370
+2378
+Gross vehicle weight (kg)
+2700
+2760
+2760
+2845
+2845
+2880
+Warranty¹⁷
+Pro
+Pro+
+Premium
+Pulse
+Summit Edition
+BRABUS
+Vehicle warranty
+Three years*
+Three years*
+Three years*
+Three years*
+Three years*
+Three years*
+Warranty for HV Battery
+8 years, 100,000 miles, 70% SoH.
+8 years, 100,000 miles, 70% SoH.
+8 years, 100,000 miles, 70% SoH.
+8 years, 100,000 miles, 70% SoH.
+8 years, 100,000 miles, 70% SoH.
+8 years, 100,000 miles, 70% SoH.
+Warranty for electric vehicle unique components
+8 years, 125,000 miles
+8 years, 125,000 miles
+8 years, 125,000 miles
+8 years, 125,000 miles
+8 years, 125,000 miles
+8 years, 125,000 miles
+Stay up to speed with the latest smart news.
+Sign up for our newsletter today. No spam, just exclusive information about the new products and special offers.
+Go to sign-up
+Models & Accessories
+smart #1
+smart #2
+·
+New
+smart #3
+smart #5
+smart fortwo
+Available Vehicles
+smart Accessories
+Info & Services
+Roadside assistance
+Locate smart Partners
+Connectivity & App
+Electric Driving
+smart Resources
+SED Portal
+About smart
+About us
+FAQ
+Contact
+Research and Development
+Our awards
+Regulatory & Recycling
+Careers
+Media & News
+United Kingdom
+Need support?
+Contact us
+or call +44 1908 086062
+© 2026 smart Europe GmbH
+Terms and Conditions
+Privacy Statement
+Data Act Notice
+Legal Notes/ Imprint
+Accessibility declaration
+Cookies
+By clicking “Accept All Cookies”, you agree to the storing of cookies on your device to enhance site navigation, analyse site usage, and assist in our marketing efforts including personalised advertising. You can revoke your consent at any time in the cookie settings.
+Privacy Statement
+Legal Notes
+Privacy Settings
+Accept All Cookies
+
+逐表各列（制表符分隔）
+	Pro	Pro+	Premium	Pulse	Summit Edition	BRABUS
+Top Speed (mph)⁸	124	124	124	124	124	130
+Acceleration (0-62 mph) (s)⁸	6.9	6.5	6.5	4.9	4.9	3.8
+Torque N·m⁸	373	373	373	643	643	710
+E-motor peak power (kW)⁸	250	267	267	432	432	475
+E-motor peak power (hp)⁸	340	363	363	588	646	646
+Driveline	RWD	RWD	RWD	AWD	AWD	AWD
+Powertrain	BEV	BEV	BEV	BEV	BEV	BEV
+Transmission	Single-speed automatic	Single-speed automatic	Single-speed automatic	Single-speed automatic	Single-speed automatic	Single-speed automatic
+
+	Pro	Pro+	Premium	Pulse	Summit Edition	BRABUS
+Battery type	LFP	NCM	NCM	NCM	NCM	NCM
+Battery capacity (gross/net) (kWh)⁶	76/74.4	100/94	100/94	100/94	100/94	100/94
+WLTP range (km)⁴	465	590	590	540	540	540
+WLTP city range (km)⁴	655	778	778	701	701	709
+Consumption WLTP Combined (kWh/100km)⁴	18.5	18.4	18.4	19.9	19.9	19.9
+AC charge power (11kW)⁶	Yes	-	-	-	-	-
+AC charge power (22kW)⁶	-	Yes	Yes	Yes	Yes	Yes
+AC charging time (11kW, 10-100%)⁶	< 8.5 h	-	-	-	-	-
+AC charging time (22kW, 10-80%)⁶	-	< 5.5 h	< 5.5 h	< 5.5 h	< 5.5 h	< 5.5 h
+DC charge power (150kW)⁶	Yes	-	-	-	-	-
+DC charge power (400kW)⁶	-	Yes	Yes	Yes	Yes	Yes
+DC super charging time (150kW, 10~80%)⁶	30 mins	-	-	-	-	-
+DC super charging time (400kW, 10~80%)⁶	-	18 mins	18 mins	18 mins	18 mins	18 mins
+
+	Pro	Pro+	Premium	Pulse	Summit Edition	BRABUS
+Length (mm)	4695	4695	4695	4695	4695	4695
+Width w/o mirror (mm)	1920	1920	1920	1920	1920	1920
+Width with mirror (mm)	2169	2169	2169	2169	2169	2169
+Height (mm)	1705	1705	1705	1705	1705	1705
+Wheelbase (mm)	2900	2900	2900	2900	2900	2900
+Ground Clearance curb 0/5 (mm)	190/165	190/165	197/175	197/175	197/175	197/175
+
+	Pro	Pro+	Premium	Pulse	Summit Edition	BRABUS
+Number of seats	5	5	5	5	5	5
+Trunk size (L)	630	630	630	630	630	630
+Trunk capacity rear seat folded (L)	1530	1530	1530	1530	1530	1530
+Frunk size (L)	72	72	72	47	47	47
+Payload (kg)	500	500	500	500	475	502
+Towing capacity (kg) - braked	1600	1600	1600	1600	1600	1600
+Kerb weight (kg)	2200	2260	2260	2345	2370	2378
+Gross vehicle weight (kg)	2700	2760	2760	2845	2845	2880
+
+	Pro	Pro+	Premium	Pulse	Summit Edition	BRABUS
+Vehicle warranty	Three years*	Three years*	Three years*	Three years*	Three years*	Three years*
+Warranty for HV Battery	8 years, 100,000 miles, 70% SoH.	8 years, 100,000 miles, 70% SoH.	8 years, 100,000 miles, 70% SoH.	8 years, 100,000 miles, 70% SoH.	8 years, 100,000 miles, 70% SoH.	8 years, 100,000 miles, 70% SoH.
+Warranty for electric vehicle unique components	8 years, 125,000 miles	8 years, 125,000 miles	8 years, 125,000 miles	8 years, 125,000 miles	8 years, 125,000 miles	8 years, 125,000 miles

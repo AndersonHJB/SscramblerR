@@ -1,0 +1,451 @@
+https://se.smart.com/sv/models/hashtag-two/specifications/
+Tekniska data för smart #2 | smart
+Allmän information
+Pure
+Pure+
+Premium
+Couture Edition
+Frånpris
+259,900 SEK¹
+269,900 SEK¹
+309,900 SEK¹
+323,225 SEK¹
+Exteriörfärger
+3 kombinationer
+3 kombinationer
+12 kombinationer
+1 kombination
+Interiörfärger
+1 kombination
+1 kombination
+3 kombinationer
+1 kombination
+Batteri & laddning⁴ ⁶
+Pure
+Pure+
+Premium
+Couture Edition
+Batterityp
+LFP
+LFP
+LFP
+LFP
+Batteristorlek (kWh)⁶
+35,8
+35,8
+35,8
+35,8
+Räckvidd WLTP blandad⁴
+290
+290
+290
+290
+Förbrukning WLTP blandad (kWh/100km)⁴
+13,6
+13,6
+13,6
+13,6
+AC laddningsström (kW)⁶
+7,4
+11,0
+11,0
+11,0
+AC-laddningstid (10–80%)⁶
+5 h
+3 h
+3 h
+3 h
+DC Laddningseffekt (65kW)⁶
+✓
+✓
+✓
+✓
+DC-laddningstid (65kW, 10~80%)⁶
+≤ 20 mins
+≤ 20 mins
+≤ 20 mins
+≤ 20 mins
+V2L-funktion (Vehicle-to-Load)⁶
+✓
+✓
+✓
+✓
+Effekt & drivlina⁴ ⁸
+Pure
+Pure+
+Premium
+Couture Edition
+Toppfart (km/h)⁸
+140
+140
+140
+140
+Acceleration (0-100 km/h) (s)⁸
+11,6
+11,6
+11,6
+11,6
+Vridmoment Nm⁸
+130
+130
+130
+130
+Maximal kraft (kW)⁸
+60
+60
+60
+60
+Max. konstant effekt (hp)⁸
+82
+82
+82
+82
+Drivning
+RWD
+RWD
+RWD
+RWD
+Säkerhet och förarassistanssystem (ADAS)
+Pure
+Pure+
+Premium
+Couture Edition
+smart Pilot Assist
+✓
+✓
+✓
+✓
+Adaptiv farthållare med Stop & Go
+✓
+✓
+✓
+✓
+System för att förhindra oavsiktlig körfältsavvikelse (LDP)
+✓
+✓
+✓
+✓
+Dödavinkeldetektor (BSD)
+✓
+✓
+✓
+✓
+Trafikskyltigenkänning (TSR)
+✓
+✓
+✓
+✓
+Automatisk helljusassistent
+✓
+✓
+✓
+✓
+Dimension
+Pure
+Pure+
+Premium
+Couture Edition
+Längd (mm)
+2746
+2746
+2746
+2764
+Bredd utan ytterbackspegel (mm)
+1760
+1760
+1760
+1760
+Bredd med ytterbackspegel (mm)
+1939
+1939
+1939
+1939
+Höjd (mm)
+1555
+1555
+1555
+1555
+Hjulbas (mm)
+1875
+1875
+1875
+1875
+Fälgar
+15" Aero — 165/65 R15 (fram) / 185/60 R15 (bak)
+15" Aero — 165/65 R15 (fram) / 185/60 R15 (bak)
+16" Xora — 185/50 R16 (fram) / 205/45 R16 (bak)
+16" Lyra — 185/50 R16 (fram) / 205/45 R16 (bak)
+Vikter & volymer
+Pure
+Pure+
+Premium
+Couture Edition
+Lastkapacitet bagageutrymme (L)
+305
+305
+305
+305
+Lastkapacitet bagageutrymme med baksäte nedfällt (L)
+527
+527
+527
+527
+Vikt nyttolast (kg)
+205
+205
+205
+205
+Tjänstevikt (kg)Total maxvikt (kg)
+1140
+1140
+1140
+1140
+Total maxvikt (kg)
+1345
+1345
+1345
+1345
+Komfort
+Pure
+Pure+
+Premium
+Couture Edition
+Uppvärmd ratt
+–
+–
+✓
+✓
+Backkamera
+–
+–
+✓
+✓
+Uppvärmt förarsäte
+–
+✓
+✓
+✓
+Uppvärmt passagerarsäte
+–
+–
+✓
+✓
+Förarsäte, justerbart i 6 lägen
+Manuell
+Manuell
+Elektrisk
+Elektrisk
+Panoramatak Halo med manuell solgardin
+–
+–
+✓
+✓
+Interiörmaterial
+Tyg
+Tyg
+Konstläder
+Konstläder
+Ytterbackspeglar
+Elektriskt justerbara
+Elektriskt justerbara
+Elektriskt justerbara, uppvärmda och elektriskt infällbara
+Elektriskt justerbara, uppvärmda och elektriskt infällbara
+Belysta sminkspeglar
+–
+–
+✓
+✓
+Stämningsbelysning med 256 färger
+–
+–
+✓
+✓
+smart Strap
+–
+–
+✓
+✓
+Infotainment och uppkoppling
+Pure
+Pure+
+Premium
+Couture Edition
+Bluetooth®
+✓
+✓
+✓
+✓
+8,8-tums TFT-instrumentpanel
+✓
+✓
+✓
+✓
+10,1-tums mittdisplay
+✓
+✓
+✓
+✓
+Navigation Basic
+-
+-
+✓
+✓
+Ljudsystem
+Ljudsystem med 2 högtalare
+Ljudsystem med 2 högtalare
+Sennheiser®-ljudsystem med 7 högtalare
+Sennheiser®-ljudsystem med 7 högtalare
+Apple CarPlay & Android Auto
+✓
+✓
+✓
+✓
+Trådlös laddning
+-
+-
+✓
+✓
+Garanti¹⁷
+Pure
+Pure+
+Premium
+Couture Edition
+Fordonsgaranti
+Tre år*
+Tre år*
+Tre år*
+Tre år*
+Garanti för högvoltsbatteriet
+8 år, 200 000 km, 70 % SoH
+8 år, 200 000 km, 70 % SoH
+8 år, 200 000 km, 70 % SoH
+8 år, 200 000 km, 70 % SoH
+Garanti för fordonsspecifika elektriska drivlinekomponenter
+8 år, 160 000 km
+8 år, 160 000 km
+8 år, 160 000 km
+8 år, 160 000 km
+Håll dig uppdaterad med de senaste nyheterna från smart.
+Prenumerera på vårt nyhetsbrev idag. Ingen spam, bara exklusiv information om nya produkter och specialerbjudanden.
+Till registreringen
+Modeller & Accessoarer
+smart #1
+smart #2
+·
+Ny
+smart #3
+smart #5
+smart fortwo
+Bilar i lager
+Tillbehör
+smart för företag
+Information & Tjänster
+Vägassistans
+Serviceverkstäder
+App & uppkoppling
+Att köra elbil
+Nedladdningar
+PASS Portal
+Säg upp avtal
+Om smart
+Om oss
+Vanliga frågor
+Kontakt
+Forskning och utveckling
+Våra utmärkelser
+Reglering och avfallshantering
+Karriär
+Betalningsförfarande
+Nyheter & media
+Sweden
+Behöver du hjälp?
+Kontakta oss
+eller ring: +46 85 512 2321.
+© 2026 smart Europe GmbH
+Allmänna Villkor
+Integritetspolicy
+Data Act-meddelande
+Rättsligt meddelande/juridisk information
+Tillgänglighetsförklaring
+REKLAMATIONSRÄTT
+Cookies
+Genom att klicka på ”Acceptera alla cookies” samtycker du till att cookies lagras på din enhet för att förbättra sidnavigeringen, analysera hur webbplatsen används och stödja våra marknadsföringsinsatser, inklusive personanpassad reklam. Du kan när som helst återkalla ditt samtycke i cookie-inställningarna.
+Integritetspolicy
+Rättsligt meddelande
+Center för integritetsinställningar
+Acceptera alla cookies
+
+逐表各列（制表符分隔）
+	Pure	Pure+	Premium	Couture Edition
+Frånpris	259,900 SEK¹	269,900 SEK¹	309,900 SEK¹	323,225 SEK¹
+Exteriörfärger	3 kombinationer	3 kombinationer	12 kombinationer	1 kombination
+Interiörfärger	1 kombination	1 kombination	3 kombinationer	1 kombination
+
+	Pure	Pure+	Premium	Couture Edition
+Batterityp	LFP	LFP	LFP	LFP
+Batteristorlek (kWh)⁶	35,8	35,8	35,8	35,8
+Räckvidd WLTP blandad⁴	290	290	290	290
+Förbrukning WLTP blandad (kWh/100km)⁴	13,6	13,6	13,6	13,6
+AC laddningsström (kW)⁶	7,4	11,0	11,0	11,0
+AC-laddningstid (10–80%)⁶	5 h	3 h	3 h	3 h
+DC Laddningseffekt (65kW)⁶	✓	✓	✓	✓
+DC-laddningstid (65kW, 10~80%)⁶	≤ 20 mins	≤ 20 mins	≤ 20 mins	≤ 20 mins
+V2L-funktion (Vehicle-to-Load)⁶	✓	✓	✓	✓
+
+	Pure	Pure+	Premium	Couture Edition
+Toppfart (km/h)⁸	140	140	140	140
+Acceleration (0-100 km/h) (s)⁸	11,6	11,6	11,6	11,6
+Vridmoment Nm⁸	130	130	130	130
+Maximal kraft (kW)⁸	60	60	60	60
+Max. konstant effekt (hp)⁸	82	82	82	82
+Drivning	RWD	RWD	RWD	RWD
+
+	Pure	Pure+	Premium	Couture Edition
+smart Pilot Assist	✓	✓	✓	✓
+Adaptiv farthållare med Stop & Go	✓	✓	✓	✓
+System för att förhindra oavsiktlig körfältsavvikelse (LDP)	✓	✓	✓	✓
+Dödavinkeldetektor (BSD)	✓	✓	✓	✓
+Trafikskyltigenkänning (TSR)	✓	✓	✓	✓
+Automatisk helljusassistent	✓	✓	✓	✓
+
+	Pure	Pure+	Premium	Couture Edition
+Längd (mm)	2746	2746	2746	2764
+Bredd utan ytterbackspegel (mm)	1760	1760	1760	1760
+Bredd med ytterbackspegel (mm)	1939	1939	1939	1939
+Höjd (mm)	1555	1555	1555	1555
+Hjulbas (mm)	1875	1875	1875	1875
+Fälgar	15" Aero — 165/65 R15 (fram) / 185/60 R15 (bak)	15" Aero — 165/65 R15 (fram) / 185/60 R15 (bak)	16" Xora — 185/50 R16 (fram) / 205/45 R16 (bak)	16" Lyra — 185/50 R16 (fram) / 205/45 R16 (bak)
+
+	Pure	Pure+	Premium	Couture Edition
+Lastkapacitet bagageutrymme (L)	305	305	305	305
+Lastkapacitet bagageutrymme med baksäte nedfällt (L)	527	527	527	527
+Vikt nyttolast (kg)	205	205	205	205
+Tjänstevikt (kg)Total maxvikt (kg)	1140	1140	1140	1140
+Total maxvikt (kg)	1345	1345	1345	1345
+
+	Pure	Pure+	Premium	Couture Edition
+Uppvärmd ratt	–	–	✓	✓
+Backkamera	–	–	✓	✓
+Uppvärmt förarsäte	–	✓	✓	✓
+Uppvärmt passagerarsäte	–	–	✓	✓
+Förarsäte, justerbart i 6 lägen	Manuell	Manuell	Elektrisk	Elektrisk
+Panoramatak Halo med manuell solgardin	–	–	✓	✓
+Interiörmaterial	Tyg	Tyg	Konstläder	Konstläder
+Ytterbackspeglar	Elektriskt justerbara	Elektriskt justerbara	Elektriskt justerbara, uppvärmda och elektriskt infällbara	Elektriskt justerbara, uppvärmda och elektriskt infällbara
+Belysta sminkspeglar	–	–	✓	✓
+Stämningsbelysning med 256 färger	–	–	✓	✓
+smart Strap	–	–	✓	✓
+
+	Pure	Pure+	Premium	Couture Edition
+Bluetooth®	✓	✓	✓	✓
+8,8-tums TFT-instrumentpanel	✓	✓	✓	✓
+10,1-tums mittdisplay	✓	✓	✓	✓
+Navigation Basic	-	-	✓	✓
+Ljudsystem	Ljudsystem med 2 högtalare	Ljudsystem med 2 högtalare	Sennheiser®-ljudsystem med 7 högtalare	Sennheiser®-ljudsystem med 7 högtalare
+Apple CarPlay & Android Auto	✓	✓	✓	✓
+Trådlös laddning	-	-	✓	✓
+
+	Pure	Pure+	Premium	Couture Edition
+Fordonsgaranti	Tre år*	Tre år*	Tre år*	Tre år*
+Garanti för högvoltsbatteriet	8 år, 200 000 km, 70 % SoH	8 år, 200 000 km, 70 % SoH	8 år, 200 000 km, 70 % SoH	8 år, 200 000 km, 70 % SoH
+Garanti för fordonsspecifika elektriska drivlinekomponenter	8 år, 160 000 km	8 år, 160 000 km	8 år, 160 000 km	8 år, 160 000 km

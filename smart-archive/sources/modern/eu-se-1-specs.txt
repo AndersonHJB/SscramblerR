@@ -1,0 +1,401 @@
+https://se.smart.com/sv/models/hashtag-one/specifications/
+Tekniska data för smart #1 | smart
+Effekt & drivlina⁴ ⁸
+Pure
+Pro
+Pro +
+Pro+ Black Collection
+Premium
+BRABUS
+Toppfart (km/h)⁸
+180
+180
+180
+180
+180
+180
+Acceleration (0-100 km/h) (s)⁸
+6,7
+6,7
+6,7
+6,7
+6,7
+3,9
+Vridmoment Nm⁸
+343
+343
+343
+343
+343
+543
+Maximal kraft (kW)⁸
+200
+200
+200
+200
+200
+315
+Max. konstant effekt (hp)⁸
+272
+272
+272
+272
+272
+428
+Drivning
+RWD
+RWD
+RWD
+RWD
+RWD
+AWD
+Drivlina
+BEV
+BEV
+BEV
+BEV
+BEV
+BEV
+Överföringstyp
+Enstegad automatlåda
+Enstegad automatlåda
+Enstegad automatlåda
+Enstegad automatlåda
+Enstegad automatlåda
+Enstegad automatlåda
+Batteri & laddning⁴ ⁶
+Pure
+Pro
+Pro +
+Pro+ Black Collection
+Premium
+BRABUS
+Batterityp
+LFP
+LFP
+NCM
+NCM
+NCM
+NCM
+Batteristorlek (kWh)⁶
+49/47
+49/47
+66/62
+66/62
+66/62
+66/62
+Räckvidd WLTP blandad⁴
+310
+310
+420
+420
+440
+400
+Räckvidd WLTP stad⁴
+427
+427
+584
+584
+643
+532
+Förbrukning WLTP blandad (kWh/100km)⁴
+18.1
+18.1
+17.4
+17,4
+16,8
+18,2
+Max. AC laddningsström (7.4kW)⁶
+Ja
+Ja
+-
+-
+-
+-
+Max. AC laddningsström (22kW)⁶
+-
+-
+Ja
+Ja
+Ja
+Ja
+AC-laddningstid (7.4kW, 10-80%)⁶
+5.5 h
+5.5 h
+-
+-
+-
+-
+AC-laddningstid (22kW, 10-80%)⁶
+-
+-
+3h
+3h
+3h
+3h
+DC Laddningseffekt (130kW)⁶
+Ja
+Ja
+-
+-
+-
+-
+DC Laddningseffekt (150kW)⁶
+-
+-
+Ja
+Ja
+Ja
+Ja
+DC-laddningstid (150kW, 10~80%)⁶
+-
+-
+30 min
+30 min
+30 min
+30 min
+DC-laddningstid (130kW, 10~80%)⁶
+30 mins
+30 mins
+-
+-
+-
+-
+Dimension
+Pure
+Pro
+Pro+
+Pro+ Black Collection
+Premium
+BRABUS
+Längd (mm)
+4270
+4270
+4270
+4270
+4270
+4300
+Bredd med ytterbackspegel (mm)
+1822
+1822
+1822
+1822
+1822
+1822
+Bredd utan ytterbackspegel (mm)
+2025
+2025
+2025
+2025
+2025
+2025
+Höjd (mm)
+1636
+1636
+1636
+1636
+1636
+1636
+Hjulbas (mm)
+2750
+2750
+2750
+2750
+2750
+2750
+Markfrigång curb0 (mm)
+181
+182
+182
+182
+182
+182
+Vikter & volymer
+Pure
+Pro
+Pro+
+Pro+ Black Collection
+Premium
+BRABUS
+Totalt antal säten
+5
+5
+5
+5
+5
+5
+Lastkapacitet bagageutrymme (L)
+323
+323
+323
+323
+313
+313
+Lastkapacitet bagageutrymme med baksäte nedfällt (L)
+986
+986
+986
+986
+976
+976
+Volym frunk (L)
+15
+15
+15
+15
+15
+15
+Vikt nyttolast (kg)
+425
+425
+470
+470
+470
+470
+Begränsad släpvagnsvikt (kg)
+-
+-
+1600
+1600
+1600
+1600
+Tjänstevikt (kg)Total maxvikt (kg)
+1780
+1780
+1788
+1788
+1800
+1900
+Total maxvikt (kg)
+2205
+2205
+2258
+2258
+2270
+2370
+Garanti¹⁷
+Pure
+Pro
+Pro+
+Pro+ Black Collection
+Premium
+BRABUS
+Fordonsgaranti
+Tre år*
+Tre år*
+Tre år*
+Tre år*
+Tre år*
+Tre år*
+Garanti för högvoltsbatteriet
+8 år, 200 000 km, 70 % SoH
+8 år, 200 000 km, 70 % SoH
+8 år, 200 000 km, 70 % SoH
+8 år, 200 000 km, 70 % SoH
+8 år, 200 000 km, 70 % SoH
+8 år, 200 000 km, 70 % SoH
+Garanti för fordonsspecifika elektriska drivlinekomponenter
+8 år, 160 000 km
+8 år, 160 000 km
+8 år, 160 000 km
+8 år, 160 000 km
+8 år, 160 000 km
+8 år, 160 000 km
+Håll dig uppdaterad med de senaste nyheterna från smart.
+Prenumerera på vårt nyhetsbrev idag. Ingen spam, bara exklusiv information om nya produkter och specialerbjudanden.
+Till registreringen
+Modeller & Accessoarer
+smart #1
+smart #2
+·
+Ny
+smart #3
+smart #5
+smart fortwo
+Bilar i lager
+Tillbehör
+smart för företag
+Information & Tjänster
+Vägassistans
+Serviceverkstäder
+App & uppkoppling
+Att köra elbil
+Nedladdningar
+PASS Portal
+Säg upp avtal
+Om smart
+Om oss
+Vanliga frågor
+Kontakt
+Forskning och utveckling
+Våra utmärkelser
+Reglering och avfallshantering
+Karriär
+Betalningsförfarande
+Nyheter & media
+Sweden
+Behöver du hjälp?
+Kontakta oss
+eller ring: +46 85 512 2321.
+© 2026 smart Europe GmbH
+Allmänna Villkor
+Integritetspolicy
+Data Act-meddelande
+Rättsligt meddelande/juridisk information
+Tillgänglighetsförklaring
+REKLAMATIONSRÄTT
+Cookies
+Genom att klicka på ”Acceptera alla cookies” samtycker du till att cookies lagras på din enhet för att förbättra sidnavigeringen, analysera hur webbplatsen används och stödja våra marknadsföringsinsatser, inklusive personanpassad reklam. Du kan när som helst återkalla ditt samtycke i cookie-inställningarna.
+Integritetspolicy
+Rättsligt meddelande
+Center för integritetsinställningar
+Acceptera alla cookies
+
+逐表各列（制表符分隔）
+	Pure	Pro	Pro +	Pro+ Black Collection	Premium	BRABUS
+Toppfart (km/h)⁸	180	180	180	180	180	180
+Acceleration (0-100 km/h) (s)⁸	6,7	6,7	6,7	6,7	6,7	3,9
+Vridmoment Nm⁸	343	343	343	343	343	543
+Maximal kraft (kW)⁸	200	200	200	200	200	315
+Max. konstant effekt (hp)⁸	272	272	272	272	272	428
+Drivning	RWD	RWD	RWD	RWD	RWD	AWD
+Drivlina	BEV	BEV	BEV	BEV	BEV	BEV
+Överföringstyp	Enstegad automatlåda	Enstegad automatlåda	Enstegad automatlåda	Enstegad automatlåda	Enstegad automatlåda	Enstegad automatlåda
+
+	Pure	Pro	Pro +	Pro+ Black Collection	Premium	BRABUS
+Batterityp	LFP	LFP	NCM	NCM	NCM	NCM
+Batteristorlek (kWh)⁶	49/47	49/47	66/62	66/62	66/62	66/62
+Räckvidd WLTP blandad⁴	310	310	420	420	440	400
+Räckvidd WLTP stad⁴	427	427	584	584	643	532
+Förbrukning WLTP blandad (kWh/100km)⁴	18.1	18.1	17.4	17,4	16,8	18,2
+Max. AC laddningsström (7.4kW)⁶	Ja	Ja	-	-	-	-
+Max. AC laddningsström (22kW)⁶	-	-	Ja	Ja	Ja	Ja
+AC-laddningstid (7.4kW, 10-80%)⁶	5.5 h	5.5 h	-	-	-	-
+AC-laddningstid (22kW, 10-80%)⁶	-	-	3h	3h	3h	3h
+DC Laddningseffekt (130kW)⁶	Ja	Ja	-	-	-	-
+DC Laddningseffekt (150kW)⁶	-	-	Ja	Ja	Ja	Ja
+DC-laddningstid (150kW, 10~80%)⁶	-	-	30 min	30 min	30 min	30 min
+DC-laddningstid (130kW, 10~80%)⁶	30 mins	30 mins	-	-	-	-
+
+	Pure	Pro	Pro+	Pro+ Black Collection	Premium	BRABUS
+Längd (mm)	4270	4270	4270	4270	4270	4300
+Bredd med ytterbackspegel (mm)	1822	1822	1822	1822	1822	1822
+Bredd utan ytterbackspegel (mm)	2025	2025	2025	2025	2025	2025
+Höjd (mm)	1636	1636	1636	1636	1636	1636
+Hjulbas (mm)	2750	2750	2750	2750	2750	2750
+Markfrigång curb0 (mm)	181	182	182	182	182	182
+
+	Pure	Pro	Pro+	Pro+ Black Collection	Premium	BRABUS
+Totalt antal säten	5	5	5	5	5	5
+Lastkapacitet bagageutrymme (L)	323	323	323	323	313	313
+Lastkapacitet bagageutrymme med baksäte nedfällt (L)	986	986	986	986	976	976
+Volym frunk (L)	15	15	15	15	15	15
+Vikt nyttolast (kg)	425	425	470	470	470	470
+Begränsad släpvagnsvikt (kg)	-	-	1600	1600	1600	1600
+Tjänstevikt (kg)Total maxvikt (kg)	1780	1780	1788	1788	1800	1900
+Total maxvikt (kg)	2205	2205	2258	2258	2270	2370
+
+	Pure	Pro	Pro+	Pro+ Black Collection	Premium	BRABUS
+Fordonsgaranti	Tre år*	Tre år*	Tre år*	Tre år*	Tre år*	Tre år*
+Garanti för högvoltsbatteriet	8 år, 200 000 km, 70 % SoH	8 år, 200 000 km, 70 % SoH	8 år, 200 000 km, 70 % SoH	8 år, 200 000 km, 70 % SoH	8 år, 200 000 km, 70 % SoH	8 år, 200 000 km, 70 % SoH
+Garanti för fordonsspecifika elektriska drivlinekomponenter	8 år, 160 000 km	8 år, 160 000 km	8 år, 160 000 km	8 år, 160 000 km	8 år, 160 000 km	8 år, 160 000 km

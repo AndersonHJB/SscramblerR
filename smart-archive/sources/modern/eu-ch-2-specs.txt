@@ -1,0 +1,451 @@
+https://ch.smart.com/de/models/hashtag-two/specifications/
+Technische Daten des smart #2 | smart
+Allgemeine Informationen
+Pure
+Pure+
+Premium
+Couture Edition
+Startpreis
+CHF 18’990.-¹
+CHF 19’990.-¹
+CHF 22’990.-¹
+CHF 24’120.-¹
+Aussenfarben
+3 Kombinationen
+3 Kombinationen
+12 Kombinationen
+1 Kombination
+Innenraumfarben
+1 Kombination
+1 Kombination
+3 Kombinationen
+1 Kombination
+Batterie & Laden⁴ ⁶
+Pure
+Pure+
+Premium
+Couture Edition
+Batterietyp
+LFP
+LFP
+LFP
+LFP
+Batteriegröße (kWh)⁶
+35,8
+35,8
+35,8
+35,8
+WLTP kombinierte Reichweite (km)⁴
+290
+290
+290
+290
+Verbrauch WLTP kombiniert (kWh/100km)⁴
+13,6
+13,6
+13,6
+13,6
+AC-Ladeleistung (kW)⁶
+7.4
+11.0
+11.0
+11.0
+AC-Ladezeit (10–80%)⁶
+5 h
+3 h
+3 h
+3 h
+Wechselstrom-Ladezeit (7.4kW, 10-80%)⁶
+✓
+✓
+✓
+✓
+Wechselstrom-Ladezeit (11kW, 10-80%)⁶
+≤ 20 mins
+≤ 20 mins
+≤ 20 mins
+≤ 20 mins
+DC-Ladeleistung (65kW)⁶
+✓
+✓
+✓
+✓
+Leistung & Antrieb⁴ ⁸
+Pure
+Pure+
+Premium
+Couture Edition
+Höchstgeschwindigkeit  (km/h)⁸
+140
+140
+140
+140
+Beschleunigung (0-100 km/h) (s)⁸
+11,6
+11,6
+11,6
+11,6
+Drehmoment (Nm)⁸
+130
+130
+130
+130
+Maximale Leistung (kW)⁸
+60
+60
+60
+60
+Maximale konstante Leistung (PS)⁸
+82
+82
+82
+82
+Antrieb
+RWD
+RWD
+RWD
+RWD
+Sicherheit & Fahrerassistenzsysteme (ADAS)
+Pure
+Pure+
+Premium
+Couture Edition
+smart Pilot Assist
+✓
+✓
+✓
+✓
+Adaptive Geschwindigkeitsregelung (ACC) mit Stop & Go-Funktionen
+✓
+✓
+✓
+✓
+Spurhalteassistent
+✓
+✓
+✓
+✓
+Totwinkelerfassung
+✓
+✓
+✓
+✓
+Verkehrszeichenerkennung
+✓
+✓
+✓
+✓
+Fernlichtassistent
+✓
+✓
+✓
+✓
+Abmessungen
+Pure
+Pure+
+Premium
+Couture Edition
+Länge (mm)
+2746
+2746
+2746
+2764
+Breite ohne Spiegel (mm)
+1760
+1760
+1760
+1760
+Breite inkl. Spiegel (mm)
+1939
+1939
+1939
+1939
+Höhe (mm)
+1555
+1555
+1555
+1555
+Radstand (mm)
+1875
+1875
+1875
+1875
+Felgen
+15" Aero — 165/65 R15 (vorne) / 185/60 R15 (hinten)
+15" Aero — 165/65 R15 (vorne) / 185/60 R15 (hinten)
+16" Xora — 185/50 R16 (vorne) / 205/45 R16 (hinten)
+16" Lyra — 185/50 R16 (vorne) / 205/45 R16 (hinten)
+Gewichte & Volumen
+Pure
+Pure+
+Premium
+Couture Edition
+Kofferraumvolumen (L)
+305
+305
+305
+305
+Kofferraumvolumen (Rücksitze umgeklappt) (L)
+527
+527
+527
+527
+Nutzlast (kg)
+205
+205
+205
+205
+Leergewicht (kg)
+1140
+1140
+1140
+1140
+Gesamtgewicht (kg)
+1345
+1345
+1345
+1345
+Komfort
+Pure
+Pure+
+Premium
+Couture Edition
+Lenkradheizung
+–
+–
+✓
+✓
+Rückfahrkamera
+–
+–
+✓
+✓
+Beheizter Fahrersitz
+–
+✓
+✓
+✓
+Beheizter Beifahrersitz
+–
+–
+✓
+✓
+Fahrersitz, 6-fach verstellbar
+Manuell
+Manuell
+Elektrisch
+Elektrisch
+Panorama-Halo-Dach mit manuellem Rollo
+–
+–
+✓
+✓
+Sitzmaterial
+Stoff
+Stoff
+Kunstleder
+Kunstleder
+Außenspiegel
+Elektrisch verstellbar
+Elektrisch verstellbar
+Elektrisch verstellbar, beheizbar und elektrisch anklappbar
+Elektrisch verstellbar, beheizbar und elektrisch anklappbar
+Beleuchtete Make-up Spiegel
+–
+–
+✓
+✓
+Ambientebeleuchtung, 256 Farben
+–
+–
+✓
+✓
+smart Strap
+–
+–
+✓
+✓
+Infotainment & Konnektivität
+Pure
+Pure+
+Premium
+Couture Edition
+Bluetooth®
+✓
+✓
+✓
+✓
+8,8-Zoll-TFT-Instrumenteneinheit
+✓
+✓
+✓
+✓
+10,1-Zoll-Zentralbildschirm
+✓
+✓
+✓
+✓
+Navigation Basic
+–
+–
+✓
+✓
+Soundsystem
+Audiosystem mit 2 Lautsprechern
+Audiosystem mit 2 Lautsprechern
+Sennheiser® Soundsystem mit 7 Lautsprechern
+Sennheiser® Soundsystem mit 7 Lautsprechern
+Apple CarPlay und Android Auto
+✓
+✓
+✓
+✓
+Induktionsladen für Mobiltelefone
+–
+–
+✓
+✓
+Garantie¹⁷
+Pure
+Pure+
+Premium
+Couture Edition
+Neuwagengarantie
+SWISS PLUS: 3 Jahre Herstellergarantie + 5 Jahre Anschlussgarantie (bis zu 160.000 km)
+SWISS PLUS: 3 Jahre Herstellergarantie + 5 Jahre Anschlussgarantie (bis zu 160.000 km)
+SWISS PLUS: 3 Jahre Herstellergarantie + 5 Jahre Anschlussgarantie (bis zu 160.000 km)
+SWISS PLUS: 3 Jahre Herstellergarantie + 5 Jahre Anschlussgarantie (bis zu 160.000 km)
+Garantie für die Hochvoltbatterie
+8 Jahre, 200.000km, 70% SoH.
+8 Jahre, 200.000km, 70% SoH.
+8 Jahre, 200.000km, 70% SoH.
+8 Jahre, 200.000km, 70% SoH.
+Garantie auf fahrzeugspezifische Elektrokomponenten
+8 Jahre, 160.000km
+8 Jahre, 160.000km
+8 Jahre, 160.000km
+8 Jahre, 160.000km
+Bleib immer auf dem Laufenden.
+Melde dich noch heute für unseren smart Newsletter an. Ohne Spam, dafür mit vielen exklusiven Infos zu den Produktneuheiten und besonderen Angeboten.
+Jetzt registrieren
+Modelle & Zubehör
+smart #1
+smart #2
+·
+Neu
+smart #3
+smart #5
+smart fortwo
+Verfügbare Modelle
+smart Zubehör
+smart für Unternehmen
+Info & Services
+Pannenservice
+Service vor Ort
+Konnektivität & App
+Elektrisches Fahren
+Technische Downloads
+PASS-Portal
+Über smart
+Über uns
+FAQ
+Kontakt
+Forschung & Entwicklung
+Unsere Auszeichnungen
+Regulatorik & Entsorgung
+Karriere
+Medien & News
+Switzerland
+Français
+Deutsch
+Italiano
+Benötigst du Hilfe?
+Kontaktiere uns
+oder ruf uns an +41 43 5081946.
+© 2026 smart Europe GmbH
+Allgemeine Geschäftsbedingungen
+Datenschutzerklärung
+Data Act Hinweis
+Rechtliche Hinweise/Impressum
+Barrierefreiheitserklärung
+Cookie Einstellungen
+Wenn Sie auf „Alle Cookies akzeptieren“ klicken, stimmen Sie der Speicherung von Cookies auf Ihrem Gerät zu, um die Websitenavigation zu verbessern, die Websitenutzung zu analysieren und unsere Marketingaktivitäten einschließlich personalisierter Werbung zu unterstützen. Sie können Ihre Einwilligung jederzeit in den Cookie-Einstellungen widerrufen.
+Datenschutzerklärung
+Rechtliche Hinweise
+Privatsphäre-Einstellungen
+Alle Cookies akzeptieren
+
+逐表各列（制表符分隔）
+	Pure	Pure+	Premium	Couture Edition
+Startpreis	CHF 18’990.-¹	CHF 19’990.-¹	CHF 22’990.-¹	CHF 24’120.-¹
+Aussenfarben	3 Kombinationen	3 Kombinationen	12 Kombinationen	1 Kombination
+Innenraumfarben	1 Kombination	1 Kombination	3 Kombinationen	1 Kombination
+
+	Pure	Pure+	Premium	Couture Edition
+Batterietyp	LFP	LFP	LFP	LFP
+Batteriegröße (kWh)⁶	35,8	35,8	35,8	35,8
+WLTP kombinierte Reichweite (km)⁴	290	290	290	290
+Verbrauch WLTP kombiniert (kWh/100km)⁴	13,6	13,6	13,6	13,6
+AC-Ladeleistung (kW)⁶	7.4	11.0	11.0	11.0
+AC-Ladezeit (10–80%)⁶	5 h	3 h	3 h	3 h
+Wechselstrom-Ladezeit (7.4kW, 10-80%)⁶	✓	✓	✓	✓
+Wechselstrom-Ladezeit (11kW, 10-80%)⁶	≤ 20 mins	≤ 20 mins	≤ 20 mins	≤ 20 mins
+DC-Ladeleistung (65kW)⁶	✓	✓	✓	✓
+
+	Pure	Pure+	Premium	Couture Edition
+Höchstgeschwindigkeit  (km/h)⁸	140	140	140	140
+Beschleunigung (0-100 km/h) (s)⁸	11,6	11,6	11,6	11,6
+Drehmoment (Nm)⁸	130	130	130	130
+Maximale Leistung (kW)⁸	60	60	60	60
+Maximale konstante Leistung (PS)⁸	82	82	82	82
+Antrieb	RWD	RWD	RWD	RWD
+
+	Pure	Pure+	Premium	Couture Edition
+smart Pilot Assist	✓	✓	✓	✓
+Adaptive Geschwindigkeitsregelung (ACC) mit Stop & Go-Funktionen	✓	✓	✓	✓
+Spurhalteassistent	✓	✓	✓	✓
+Totwinkelerfassung	✓	✓	✓	✓
+Verkehrszeichenerkennung	✓	✓	✓	✓
+Fernlichtassistent	✓	✓	✓	✓
+
+	Pure	Pure+	Premium	Couture Edition
+Länge (mm)	2746	2746	2746	2764
+Breite ohne Spiegel (mm)	1760	1760	1760	1760
+Breite inkl. Spiegel (mm)	1939	1939	1939	1939
+Höhe (mm)	1555	1555	1555	1555
+Radstand (mm)	1875	1875	1875	1875
+Felgen	15" Aero — 165/65 R15 (vorne) / 185/60 R15 (hinten)	15" Aero — 165/65 R15 (vorne) / 185/60 R15 (hinten)	16" Xora — 185/50 R16 (vorne) / 205/45 R16 (hinten)	16" Lyra — 185/50 R16 (vorne) / 205/45 R16 (hinten)
+
+	Pure	Pure+	Premium	Couture Edition
+Kofferraumvolumen (L)	305	305	305	305
+Kofferraumvolumen (Rücksitze umgeklappt) (L)	527	527	527	527
+Nutzlast (kg)	205	205	205	205
+Leergewicht (kg)	1140	1140	1140	1140
+Gesamtgewicht (kg)	1345	1345	1345	1345
+
+	Pure	Pure+	Premium	Couture Edition
+Lenkradheizung	–	–	✓	✓
+Rückfahrkamera	–	–	✓	✓
+Beheizter Fahrersitz	–	✓	✓	✓
+Beheizter Beifahrersitz	–	–	✓	✓
+Fahrersitz, 6-fach verstellbar	Manuell	Manuell	Elektrisch	Elektrisch
+Panorama-Halo-Dach mit manuellem Rollo	–	–	✓	✓
+Sitzmaterial	Stoff	Stoff	Kunstleder	Kunstleder
+Außenspiegel	Elektrisch verstellbar	Elektrisch verstellbar	Elektrisch verstellbar, beheizbar und elektrisch anklappbar	Elektrisch verstellbar, beheizbar und elektrisch anklappbar
+Beleuchtete Make-up Spiegel	–	–	✓	✓
+Ambientebeleuchtung, 256 Farben	–	–	✓	✓
+smart Strap	–	–	✓	✓
+
+	Pure	Pure+	Premium	Couture Edition
+Bluetooth®	✓	✓	✓	✓
+8,8-Zoll-TFT-Instrumenteneinheit	✓	✓	✓	✓
+10,1-Zoll-Zentralbildschirm	✓	✓	✓	✓
+Navigation Basic	–	–	✓	✓
+Soundsystem	Audiosystem mit 2 Lautsprechern	Audiosystem mit 2 Lautsprechern	Sennheiser® Soundsystem mit 7 Lautsprechern	Sennheiser® Soundsystem mit 7 Lautsprechern
+Apple CarPlay und Android Auto	✓	✓	✓	✓
+Induktionsladen für Mobiltelefone	–	–	✓	✓
+
+	Pure	Pure+	Premium	Couture Edition
+Neuwagengarantie	SWISS PLUS: 3 Jahre Herstellergarantie + 5 Jahre Anschlussgarantie (bis zu 160.000 km)	SWISS PLUS: 3 Jahre Herstellergarantie + 5 Jahre Anschlussgarantie (bis zu 160.000 km)	SWISS PLUS: 3 Jahre Herstellergarantie + 5 Jahre Anschlussgarantie (bis zu 160.000 km)	SWISS PLUS: 3 Jahre Herstellergarantie + 5 Jahre Anschlussgarantie (bis zu 160.000 km)
+Garantie für die Hochvoltbatterie	8 Jahre, 200.000km, 70% SoH.	8 Jahre, 200.000km, 70% SoH.	8 Jahre, 200.000km, 70% SoH.	8 Jahre, 200.000km, 70% SoH.
+Garantie auf fahrzeugspezifische Elektrokomponenten	8 Jahre, 160.000km	8 Jahre, 160.000km	8 Jahre, 160.000km	8 Jahre, 160.000km

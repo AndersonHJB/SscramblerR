@@ -1,0 +1,716 @@
+                   TEST RESULTS
+
+
+
+                             smart #5                                             2025
+                             Standard Safety Equipment
+
+
+                                                         Adult Occupant              Child Occupant
+
+
+
+                                                                          88%                             93%
+
+
+                                                         Vulnerable Road Users       Safety Assist
+
+
+
+                                                                          84%                             92%
+
+
+
+                 SPECIFICATION
+
+                 Tested Model                                              smart #5 Pro
+
+                 Body Type                                                 - 5 door SUV
+
+                 Year Of Publication                                       2025
+
+                 Kerb Weight                                               2200kg
+
+                 VIN From Which Rating Applies                             - all smart #5
+
+                 Class                                                     Large SUV
+
+
+
+
+Version 280825
+
+
+
+
+                                                                                    Euro NCAP © smart #5 Sept 2025 1/14
+                   TEST RESULTS
+
+
+                 SAFETY EQUIPMENT
+
+
+                                                                         Driver       Passenger           Rear
+
+                 FRONTAL CRASH PROTECTION
+
+                                                      Frontal airbag
+
+                                                  Belt pretensioner
+
+                                                     Belt loadlimiter
+
+                                                        Knee airbag
+
+                 LATERAL CRASH PROTECTION
+
+                                                   Side head airbag
+
+                                                   Side chest airbag
+
+                                                   Side pelvis airbag
+
+                                                      Centre Airbag
+
+
+
+                                                                         Driver       Passenger           Rear
+
+                 CHILD PROTECTION
+
+                                                         Isofix/i-Size
+
+                                                    Integrated CRS
+
+                                               Airbag cut-off switch
+
+                                            Child presence detection
+
+                 SAFETY ASSIST
+
+                                                Seat Belt Reminder
+
+
+
+
+Version 280825
+
+
+
+
+                                                                                  Euro NCAP © smart #5 Sept 2025 2/14
+                     TEST RESULTS
+
+
+
+                 SAFETY EQUIPMENT (NEXT)
+
+
+                  OTHER SYSTEMS
+
+                                                                       Active Bonnet
+
+                                                         AEB Vulnerable Road Users
+
+                                                           AEB Pedestrian - Reverse
+
+
+                                                           Cyclist Dooring Prevention
+
+                                                                    AEB Motorcyclist
+
+                                                                       AEB Car-to-Car
+
+                                                                    Speed Assistance
+
+                                                                 Lane Assist System
+
+                                                      Fatigue / Distraction Detection
+
+
+                 Note: Other equipment may be available on the vehicle but was not considered in the test year.
+                     Fitted to the vehicle as standard         Fitted to the vehicle as part of the safety pack
+                     Not fitted to the test vehicle but available as option or as part of the safety pack         Not available        Not applicable
+
+
+
+
+Version 280825
+
+
+
+
+                                                                                                                             Euro NCAP © smart #5 Sept 2025 3/14
+                   TEST RESULTS
+
+
+
+                    ADULT OCCUPANT                                                                               Total 35.5 Pts / 88%
+
+
+
+                          GOOD             ADEQUATE                 MARGINAL                 WEAK             POOR
+
+
+                 Frontal Impact                                                                                          12.7 / 16 Pts
+
+
+
+
+                                     Mobile Progressive Deformable Barrier                          Full Width Rigid Barrier
+
+
+
+                 Lateral Impact                                                                                          14.9 / 16 Pts
+
+
+
+
+                    Side Mobile Barrier          Side Pole              Far-Side Excursion          Occupant Interaction
+
+
+
+
+                 Rear Impact                                                                                                3.9 / 4 Pts
+
+
+
+
+                                                        Rear Seat              Front Seat
+
+
+
+
+Version 280825
+
+
+
+
+                                                                                                        Euro NCAP © smart #5 Sept 2025 4/14
+                   TEST RESULTS
+
+
+
+                    ADULT OCCUPANT                                                                                                     Total 35.5 Pts / 88%
+
+
+
+                           GOOD                   ADEQUATE                      MARGINAL                     WEAK                   POOR
+
+
+                 Rescue and Extrication                                                                                                          4.0 / 4 Pts
+
+                                                             Rescue Sheet      Available, ISO compliant
+
+                                                            Advanced eCall     Available
+
+                                                       Multi Collision Brake   Available
+
+                                                       Submergence Check       Compliant
+
+
+
+
+                 Comments
+
+
+                 The passenger compartment of the smart #5 remained stable in the frontal offset test. Dummy readings indicated good protection of the
+                 knees and femurs of both the driver and the front seat passenger. smart showed that a similar level of protection would be provided to
+                 occupants of different sizes and to those sitting in different positions. Protection of the driver’s chest was rated as marginal, based on
+                 dummy readings of compression. Analysis of the deceleration of the impact trolley during the test, and analysis of the deformable barrier
+                 after the test, revealed that the smart #5 would be a benign impact partner in a frontal collision. In the full-width rigid barrier test,
+                 protection was good for all critical body regions of the driver but that of the rear passenger’s chest was rated as marginal, based on
+                 compression. In the side barrier test, the smart #5 provided good protection to all critical body areas and scored maximum points.
+                 However, in the more severe side pole impact, dummy readings of rib compression indicated weak protection for the chest. Control of
+                 excursion (the extent to which a body is thrown to the other side of the vehicle when it is hit from the far side) was found to be adequate
+                 The smart #5 has a countermeasure to mitigate against occupant-to-occupant injuries in such impacts. The airbag performed well in Euro
+                 NCAP’s tests with dummy readings indicating good protection for both the driver and passenger. Tests on the front seats and head
+                 restraints demonstrated good protection against whiplash injuries in the event of a rear-end collision. A geometric analysis of the rear
+                 seats also indicated good whiplash protection. The car has an advanced eCall system which alerts the emergency services in the event of
+                 a crash, and a system to prevent secondary impacts after the car has been in a collision. smart demonstrated that the doors and windows
+                 would be openable to allow occupants to escape in the event of vehicle submergence.
+
+
+
+
+Version 280825
+
+
+
+
+                                                                                                                             Euro NCAP © smart #5 Sept 2025 5/14
+                     TEST RESULTS
+
+
+
+                       CHILD OCCUPANT                                                                                                        Total 46.0 Pts / 93%
+
+
+
+                             GOOD                   ADEQUATE                     MARGINAL                       WEAK                      POOR
+
+
+                 Crash Test Performance based on 6 & 10 year old children                                                                           24.0 / 24 Pts
+
+                  Frontal Impact                                              16 Pts         Lateral Impact                                                     8 Pts
+
+
+
+
+                 Restraint for 6 year old child: Britax Römer Kidfix i-Size
+                 Restraint for 10 year old child: Graco Booster Basic R129
+
+                 Safety Features                                                                                                                    10.0 / 13 Pts
+
+                                                                                                                         Front           2nd row          2nd row
+                                                                                                                       Passenger         outboard          center
+
+                                                                                                           Isofix
+
+                                                                                                           i-Size
+
+                                                                                               Integrated CRS
+
+                                                                                                   Top tether
+
+                                                                                      Child Presence Detection
+
+
+                      Fitted to test car as standard         Not on test car but available as option                Not available
+
+
+                 CRS Installation Check                                                                                                             12.0 / 12 Pts
+
+
+                                  i-Size                                                           Seat Position
+
+                                                                     Front                                                    2nd row
+
+
+                                                                                                    Left                     center                     Right
+
+
+
+
+Version 280825
+                     Easy          Difficult       Safety critical        Not allowed
+
+                       Airbag ON Rearward facing restraint installation not allowed          Airbag OFF
+
+
+
+                                                                                                                                    Euro NCAP © smart #5 Sept 2025 6/14
+                 TEST RESULTS
+
+
+
+                  CHILD OCCUPANT                                                                                              Total 46.0 Pts / 93%
+
+
+
+                             Isofix                                                     Seat Position
+
+                                                                Front                                           2nd row
+
+
+                                                                                         Left                   center                  Right
+
+
+
+
+                 Easy        Difficult        Safety critical        Not allowed
+
+                  Airbag ON Rearward facing restraint installation not allowed     Airbag OFF
+
+
+
+
+                          Seatbelt Attached                                                     Seat Position
+
+                                                                           Front                                    2nd row
+
+
+                                                                                                Left                center               Right
+
+
+
+
+Version 280825
+                 Easy        Difficult        Safety critical        Not allowed
+
+                  Airbag ON Rearward facing restraint installation not allowed     Airbag OFF
+
+
+
+                                                                                                                    Euro NCAP © smart #5 Sept 2025 7/14
+                   TEST RESULTS
+
+
+
+                     CHILD OCCUPANT                                                                                                         Total 46.0 Pts / 93%
+
+
+
+                 Comments
+
+
+                 In both the frontal offset and the side barrier tests protection was good for all critical body areas for the 6 and 10 year dummies, and the
+                 smart #5 scored maximum points in this part of the assessment. The front passenger airbag can be disabled to allow a rearward-facing
+                 child restraint to be used in that seating position. Clear information is provided to the driver regarding the status of the airbag and the
+                 system was rewarded. The smart #5 is equipped with a direct 'child presence detection' system, which issues a warning when it detects
+                 that a child or infant has been left in the car. All of the child restraint types for which the smart #5 is designed could be properly installed
+                 and accommodated in the car.
+
+
+
+
+Version 280825
+
+
+
+
+                                                                                                                                  Euro NCAP © smart #5 Sept 2025 8/14
+                     TEST RESULTS
+
+
+
+                       VULNERABLE ROAD USERS                                                                                              Total 53.2 Pts / 84%
+
+
+
+                               GOOD                     ADEQUATE                    MARGINAL                     WEAK                   POOR
+
+
+                 VRU Impact Protection                                                                                                           27.2 / 36 Pts
+
+
+
+                                                                                             Pedestrian & Cyclist Head                        12.8 Pts
+
+
+                                                                                             Pelvis                                             1.1 Pts
+
+
+                                                                                             Femur                                              4.5 Pts
+
+
+                                                                                             Knee & Tibia                                       8.8 Pts
+
+
+                 VRU Impact Mitigation                                                                                                           26.1 / 27 Pts
+
+                                                                             System Name    CMSF
+
+                                                                                    Type    Auto-Brake with Forward Collision Warning
+
+                                                                         Operational From   5 km/h
+
+                  PERFORMANCE |
+
+
+                 AEB Pedestrian                                                                                                                      9.0 / 9 Pts
+
+                                                              Scenario                                                Day time                  Night time
+
+                  Car reversing into adult or child
+
+                  Adult crossing a road into which a car is turning
+
+                  Adult crossing the road
+
+                  Child running from behind parked vehicles
+
+                  Adult along the roadside
+
+
+                      Currently not tested
+
+
+                 AEB Cyclist                                                                                                                         7.8 / 8 Pts
+
+                                                                         Scenario                                                                Day time
+
+                  Approaching cyclist crossing from behind parked vehicles
+
+                  Turning across path of an oncoming cyclist
+
+
+
+
+Version 280825
+                  Approaching a crossing cyclist
+
+                  Approaching a cyclist along the roadside
+
+
+
+
+                                                                                                                                 Euro NCAP © smart #5 Sept 2025 9/14
+                     TEST RESULTS
+
+
+
+                      VULNERABLE ROAD USERS                                                                                                Total 53.2 Pts / 84%
+
+
+
+
+                              GOOD                     ADEQUATE                      MARGINAL                 WEAK                      POOR
+
+
+                 Cyclist Dooring Prevention                                                                                                         0.8 / 1 Pts
+
+                                                   Scenario
+
+                  Dooring a passing cyclist                                                                         warning, all side doors"
+
+
+                 AEB Motorcyclist                                                                                                                   6.0 / 6 Pts
+
+                                               Scenario                                   Autobrake function only                  Driver reacts to warning
+
+                  Approaching a stationary motorcyclist
+
+                  Approaching a braking motorcyclist
+
+                  Turn across the path of an oncoming motorcyclist
+
+
+                      Currently not tested
+
+
+                 Lane Support Motorcyclist                                                                                                          2.5 / 3 Pts
+
+                                                                          Scenario                                                               Day time
+
+                  Changing lane across the path of an oncoming motorcyclist
+
+                  Changing lane across the path of an overtaking motorcyclist
+
+
+
+                  Comments
+
+
+                  Protection of the head of a struck pedestrian or cyclist was largely good or adequate, with poor results recorded on the stiff windscreen
+                  pillars and at the base and top of the screen. Protection of the pelvis was mixed. Protection of the femur was good at all test locations,
+                  while that of the knee and tibia was at least adequate. The autonomous emergency braking system of the smart #5 responds to
+                  vulnerable road users such as pedestrians and cyclists, as well as to other vehicles. In tests of its response to pedestrians, the system
+                  performed well. However, the system does not respond to those to the rear of the car. The system performed well in tests of its reaction to
+                  cyclists, including the ‘dooring’ scenarios, in which a door is opened into the path of a cyclist approaching from behind. The system’s
+                  response to motorcyclists was good.
+
+
+
+
+Version 280825
+
+
+
+
+                                                                                                                               Euro NCAP © smart #5 Sept 2025 10/14
+                    TEST RESULTS
+
+
+
+                     SAFETY ASSIST                                                                                                        Total 16.7 Pts / 92%
+
+
+
+                          GOOD             ADEQUATE                         MARGINAL                            WEAK                  POOR
+
+
+                 Speed Assistance                                                                                                                   2.7 / 3 Pts
+
+                                                                   System Name          TSI
+
+                                                Speed Limit Information Function        Camera & Map, subsigns supported
+
+                                                       Speed Limitation Function        Intelligent ACC (accurate to 5km/h)
+
+
+
+
+                 Occupant Status Monitoring                                                                                                         2.4 / 3 Pts
+
+                  > Seatbelt Reminder                                                                                                            1.0 / 1 Pts
+
+                                                    Applies To                                          Front and rear seats
+
+                                                      Warning             Driver Seat                   Front Passenger(s)              Rear Passenger(s)
+
+
+                                                        Visual
+
+
+                                                       Audible
+
+
+                                           Occupant Detection
+
+
+                       Pass         Fail      Not available
+
+
+
+                  > Driver Monitoring                                                                                                            1.4 / 2 Pts
+
+                                                                   System Name          DMS
+
+                                                                             Type       Direct eye monitoring
+
+                                                                 Operational From       10 km/h
+
+
+
+
+Version 280825
+                                                                          Fatigue       Drowsiness, Microsleep and Sleep
+
+                                                                       Distraction      Long & Short Distraction and Phone Use
+
+
+
+
+                                                                                                                               Euro NCAP © smart #5 Sept 2025 11/14
+                     TEST RESULTS
+
+
+
+                      SAFETY ASSIST                                                                                                      Total 16.7 Pts / 92%
+
+
+                 Lane Support                                                                                                                       3.0 / 3 Pts
+
+                                                                         System Name       LKA
+
+                                                                                 Type      LKA and ELK
+
+                                                                      Operational From     60 km/h
+
+                  PERFORMANCE
+
+                                                               Emergency Lane Keeping                GOOD
+
+                                                                     Lane Keep Assist                GOOD
+
+                                                               Human Machine Interface               GOOD
+
+
+                 AEB Car-to-Car                                                                                                                     8.6 / 9 Pts
+
+                                                                         System Name       CMSF
+
+                                                                                 Type      Autonomous emergency braking and forward collision warning
+
+                                                                      Operational From     5 km/h
+
+                                                                          Sensor Used      camera
+
+
+
+                                              Scenario                                   Autobrake function only                 Driver reacts to warning
+
+                  Approaching a car crossing a junction
+
+                  Approaching a car head-on
+
+                  Turning across the path of an oncoming car
+
+                  Approaching a stationary car
+
+                  Approaching a slower moving car
+
+                  Approaching a braking car
+
+
+                      Currently not tested
+
+
+
+
+Version 280825
+
+
+
+
+                                                                                                                              Euro NCAP © smart #5 Sept 2025 12/14
+                   TEST RESULTS
+
+
+
+                    SAFETY ASSIST                                                                                                         Total 16.7 Pts / 92%
+
+
+
+
+                 Comments
+
+
+                 Overall, the performance of the autonomous emergency braking (AEB) system was good in tests of its reaction to other vehicles. A
+                 seatbelt reminder system is fitted as standard to the front and rear seats. The car has a direct driver status monitoring system as
+                 standard, detecting driver fatigue and some types of distraction. The lane support system gently corrects the vehicle’s path if it is drifting
+                 out of lane and also intervenes in some more critical situations. The speed assistance system identifies the local speed limit. The driver
+                 can choose to allow the limiter to be set automatically by the system.
+
+
+
+
+Version 280825
+
+
+
+
+                                                                                                                              Euro NCAP © smart #5 Sept 2025 13/14
+                      TEST RESULTS
+
+
+
+                 RATING VALIDITY
+
+
+                 Variants of Model Range
+
+
+                          Body Type                    Engine                   Model Name/Code   Drivetrain         Rating Applies
+
+
+                                                                                                                   LHD          RHD
+
+                                                                        Pro *
+
+                                                                        Pro+
+
+                                                                        Pulse+
+                  5 door SUV               Battery Electric                                         4x2
+                                                                        Premium+
+
+                                                                        Performance
+
+                                                                        Edition
+
+
+
+                 * Tested variant
+
+
+
+
+                 Annual Reviews and Facelifts
+
+
+                                    Date                        Event                             Outcome
+
+
+                  September 2025                   Rating Published               2025
+
+
+
+
+Version 280825
+
+
+
+
+                                                                                                      Euro NCAP © smart #5 Sept 2025 14/14
+

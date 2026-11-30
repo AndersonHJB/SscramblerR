@@ -1,0 +1,456 @@
+https://nl.smart.com/nl/models/hashtag-two/specifications/
+Specificaties van de smart #2 | smart
+Algemene informatie
+Pure
+Pure+
+Premium
+Couture Edition
+Vanafprijs
+€ 19.990¹
+€ 20.990¹
+€ 24.490¹
+€ 25.690¹
+Exterieurkleuren
+3 combinaties
+3 combinaties
+12 combinaties
+1 combinatie
+Interieurkleuren
+1 combinatie
+1 combinatie
+3 combinaties
+1 combinatie
+Vermogen & aandrijving⁴ ⁶
+Pure
+Pure+
+Premium
+Couture Edition
+Type batterij
+LFP
+LFP
+LFP
+LFP
+formaat batterij (kWh)⁶
+35,8
+35,8
+35,8
+35,8
+Range WLTP gecombineerd⁴
+290
+290
+290
+290
+Gecombineerd verbruik WLTP (kWh/100km)⁴
+13,6
+13,6
+13,6
+13,6
+AC-laadvermogen (kW)⁶
+7,4
+11,0
+11,0
+11,0
+AC-laadtijd (10–80%)⁶
+5 h
+3 h
+3 h
+3 h
+DC-laadvermogen (65kW)⁶
+✓
+✓
+✓
+✓
+DC-laadtijd (65kW, 10~80%)⁶
+≤ 20 mins
+≤ 20 mins
+≤ 20 mins
+≤ 20 mins
+V2L-functionaliteit (Vehicle-to-Load)⁶
+✓
+✓
+✓
+✓
+Vermogen & aandrijving⁴ ⁸
+Pure
+Pure+
+Premium
+Couture Edition
+Topsnelheid (km/h)⁸
+140
+140
+140
+140
+Versnelling (0-100 km/h) (s)⁸
+11,6
+11,6
+11,6
+11,6
+Koppel Nm⁸
+130
+130
+130
+130
+Maximale kracht Kw (kW)⁸
+60
+60
+60
+60
+Maximaal vermogen Pk (hp)⁸
+82
+82
+82
+82
+Aandrijving
+RWD
+RWD
+RWD
+RWD
+Veiligheid en rijhulpsystemen (ADAS)
+Pure
+Pure+
+Premium
+Couture Edition
+smart Pilot Assist
+✓
+✓
+✓
+✓
+Adaptieve cruisecontrol met Stop & Go
+✓
+✓
+✓
+✓
+Systeem ter voorkoming van onbedoeld verlaten van de rijstrook (LDP)
+✓
+✓
+✓
+✓
+Dodehoekdetectie (BSD)
+✓
+✓
+✓
+✓
+Verkeersbordherkenning (TSR)
+✓
+✓
+✓
+✓
+Automatische grootlichtassistent
+✓
+✓
+✓
+✓
+Afmetingen
+Pure
+Pure+
+Premium
+Couture Edition
+Lengte (mm)
+2746
+2746
+2746
+2764
+Breedte exclusief spiegels (mm)
+1760
+1760
+1760
+1760
+Breedte incl. spiegels (mm)
+1939
+1939
+1939
+1939
+Hoogte (mm)
+1555
+1555
+1555
+1555
+Wielbasis (mm)
+1875
+1875
+1875
+1875
+Velgen
+15" Aero — 165/65 R15 (voor) / 185/60 R15 (achter)
+15" Aero — 165/65 R15 (voor) / 185/60 R15 (achter)
+16" Xora — 185/50 R16 (voor) / 205/45 R16 (achter)
+16" Lyra — 185/50 R16 (voor) / 205/45 R16 (achter)
+Gewichten & volumes
+Pure
+Pure+
+Premium
+Couture Edition
+Kofferbakinhoud (L)
+305
+305
+305
+305
+kofferbakruimte (gemaximaliseerd) (L)
+527
+527
+527
+527
+Laadvermogen (kg)
+205
+205
+205
+205
+Leeggewicht (kg)
+1140
+1140
+1140
+1140
+Technisch toelaatbare massa (kg)
+1345
+1345
+1345
+1345
+Comfort
+Pure
+Pure+
+Premium
+Couture Edition
+Stoelverwarming
+–
+–
+✓
+✓
+Stuurverwarming
+–
+–
+✓
+✓
+Achteruitrijcamera
+–
+–
+✓
+✓
+Verwarmde bestuurdersstoel
+–
+✓
+✓
+✓
+Verwarmde passagiersstoel
+–
+–
+✓
+✓
+Bestuurdersstoel, 6-voudig verstelbaar
+Handmatig
+Handmatig
+Elektrisch
+Elektrisch
+Panoramisch Halo-dak met handmatig zonnescherm
+–
+–
+✓
+✓
+Interieurmaterialen
+Stof
+Stof
+Kunstleer
+Kunstleer
+Buitenspiegels
+Elektrisch verstelbaar
+Elektrisch verstelbaar
+Elektrisch verstelbaar, verwarmd en elektrisch inklapbaar
+Elektrisch verstelbaar, verwarmd en elektrisch inklapbaar
+Verlichte make-upspiegels
+–
+–
+✓
+✓
+Sfeerverlichting met 256 kleuren
+–
+–
+✓
+✓
+smart Strap
+–
+–
+✓
+✓
+Infotainment en connectiviteit
+Pure
+Pure+
+Premium
+Couture Edition
+Bluetooth®
+✓
+✓
+✓
+✓
+8,8-inch TFT-instrumentenpaneel
+✓
+✓
+✓
+✓
+10,1-inch centraal display
+✓
+✓
+✓
+✓
+Navigation Basic
+–
+–
+✓
+✓
+Audiosysteem
+Audiosysteem met 2 luidsprekers
+Audiosysteem met 2 luidsprekers
+Sennheiser®-audiosysteem met 7 luidsprekers
+Sennheiser®-audiosysteem met 7 luidsprekers
+Apple CarPlay & Android Auto
+✓
+✓
+✓
+✓
+Draadloos opladen
+–
+–
+✓
+✓
+Garantie¹⁷
+Pure
+Pure+
+Premium
+Couture Edition
+Voertuiggarantie
+Drie jaar*
+Drie jaar*
+Drie jaar*
+Drie jaar*
+Garantie op de hoogspanningsaccu
+8 jaar, 200.000 km, 70% SoH
+8 jaar, 200.000 km, 70% SoH
+8 jaar, 200.000 km, 70% SoH
+8 jaar, 200.000 km, 70% SoH
+Garantie op voertuigspecifieke elektrische aandrijfcomponenten
+8 jaar, 160.000 km
+8 jaar, 160.000 km
+8 jaar, 160.000 km
+8 jaar, 160.000 km
+Blijf op de hoogte van het laatste smart-nieuws.
+Meld je vandaag nog aan voor onze nieuwsbrief. Geen spam, alleen exclusieve informatie over nieuwe producten en speciale aanbiedingen.
+Ga naar aanmelden
+Modellen en accessoires
+smart #1
+smart #2
+·
+Nieuw
+smart #3
+smart #5
+smart fortwo
+Beschikbare modellen
+smart accessoires
+smart voor bedrijven
+Info en services
+Hulp bij pech onderweg
+Lokale service
+Connectiviteit en app
+Elektrisch rijden
+Downloads
+PASS Portal
+Contracten annuleren
+Over smart
+Over ons
+Veelgestelde vragen
+Contactgegevens
+Research & Development
+Onze onderscheidingen
+Regelgeving en Verwijdering
+Vacatures
+Media en nieuws
+Netherlands
+Hulp nodig?
+Neem contact
+met ons op: +31 30 8081521.
+© 2026 smart Europe GmbH
+Algemene voorwaarden
+Privacyverklaring
+Data Act-kennisgeving
+Wettelijke Opmerkingen
+Toegankelijkheidsverklaring
+WETTELIJKE GARANTIE
+Cookies
+Door op “Alle cookies accepteren” te klikken gaat u akkoord met het opslaan van cookies op uw apparaat voor het verbeteren van websitenavigatie, het analyseren van websitegebruik en om ons te helpen bij onze marketinginspanningen, inclusief gepersonaliseerde advertenties. Je kunt je toestemming op elk moment intrekken in de cookie-instellingen.
+Privacyverklaring
+Wettelijke Opmerkingen
+Privacy-instellingen
+Alle cookies accepteren
+
+逐表各列（制表符分隔）
+	Pure	Pure+	Premium	Couture Edition
+Vanafprijs	€ 19.990¹	€ 20.990¹	€ 24.490¹	€ 25.690¹
+Exterieurkleuren	3 combinaties	3 combinaties	12 combinaties	1 combinatie
+Interieurkleuren	1 combinatie	1 combinatie	3 combinaties	1 combinatie
+
+	Pure	Pure+	Premium	Couture Edition
+Type batterij	LFP	LFP	LFP	LFP
+formaat batterij (kWh)⁶	35,8	35,8	35,8	35,8
+Range WLTP gecombineerd⁴	290	290	290	290
+Gecombineerd verbruik WLTP (kWh/100km)⁴	13,6	13,6	13,6	13,6
+AC-laadvermogen (kW)⁶	7,4	11,0	11,0	11,0
+AC-laadtijd (10–80%)⁶	5 h	3 h	3 h	3 h
+DC-laadvermogen (65kW)⁶	✓	✓	✓	✓
+DC-laadtijd (65kW, 10~80%)⁶	≤ 20 mins	≤ 20 mins	≤ 20 mins	≤ 20 mins
+V2L-functionaliteit (Vehicle-to-Load)⁶	✓	✓	✓	✓
+
+	Pure	Pure+	Premium	Couture Edition
+Topsnelheid (km/h)⁸	140	140	140	140
+Versnelling (0-100 km/h) (s)⁸	11,6	11,6	11,6	11,6
+Koppel Nm⁸	130	130	130	130
+Maximale kracht Kw (kW)⁸	60	60	60	60
+Maximaal vermogen Pk (hp)⁸	82	82	82	82
+Aandrijving	RWD	RWD	RWD	RWD
+
+	Pure	Pure+	Premium	Couture Edition
+smart Pilot Assist	✓	✓	✓	✓
+Adaptieve cruisecontrol met Stop & Go	✓	✓	✓	✓
+Systeem ter voorkoming van onbedoeld verlaten van de rijstrook (LDP)	✓	✓	✓	✓
+Dodehoekdetectie (BSD)	✓	✓	✓	✓
+Verkeersbordherkenning (TSR)	✓	✓	✓	✓
+Automatische grootlichtassistent	✓	✓	✓	✓
+
+	Pure	Pure+	Premium	Couture Edition
+Lengte (mm)	2746	2746	2746	2764
+Breedte exclusief spiegels (mm)	1760	1760	1760	1760
+Breedte incl. spiegels (mm)	1939	1939	1939	1939
+Hoogte (mm)	1555	1555	1555	1555
+Wielbasis (mm)	1875	1875	1875	1875
+Velgen	15" Aero — 165/65 R15 (voor) / 185/60 R15 (achter)	15" Aero — 165/65 R15 (voor) / 185/60 R15 (achter)	16" Xora — 185/50 R16 (voor) / 205/45 R16 (achter)	16" Lyra — 185/50 R16 (voor) / 205/45 R16 (achter)
+
+	Pure	Pure+	Premium	Couture Edition
+Kofferbakinhoud (L)	305	305	305	305
+kofferbakruimte (gemaximaliseerd) (L)	527	527	527	527
+Laadvermogen (kg)	205	205	205	205
+Leeggewicht (kg)	1140	1140	1140	1140
+Technisch toelaatbare massa (kg)	1345	1345	1345	1345
+
+	Pure	Pure+	Premium	Couture Edition
+Stoelverwarming	–	–	✓	✓
+Stuurverwarming	–	–	✓	✓
+Achteruitrijcamera	–	–	✓	✓
+Verwarmde bestuurdersstoel	–	✓	✓	✓
+Verwarmde passagiersstoel	–	–	✓	✓
+Bestuurdersstoel, 6-voudig verstelbaar	Handmatig	Handmatig	Elektrisch	Elektrisch
+Panoramisch Halo-dak met handmatig zonnescherm	–	–	✓	✓
+Interieurmaterialen	Stof	Stof	Kunstleer	Kunstleer
+Buitenspiegels	Elektrisch verstelbaar	Elektrisch verstelbaar	Elektrisch verstelbaar, verwarmd en elektrisch inklapbaar	Elektrisch verstelbaar, verwarmd en elektrisch inklapbaar
+Verlichte make-upspiegels	–	–	✓	✓
+Sfeerverlichting met 256 kleuren	–	–	✓	✓
+smart Strap	–	–	✓	✓
+
+	Pure	Pure+	Premium	Couture Edition
+Bluetooth®	✓	✓	✓	✓
+8,8-inch TFT-instrumentenpaneel	✓	✓	✓	✓
+10,1-inch centraal display	✓	✓	✓	✓
+Navigation Basic	–	–	✓	✓
+Audiosysteem	Audiosysteem met 2 luidsprekers	Audiosysteem met 2 luidsprekers	Sennheiser®-audiosysteem met 7 luidsprekers	Sennheiser®-audiosysteem met 7 luidsprekers
+Apple CarPlay & Android Auto	✓	✓	✓	✓
+Draadloos opladen	–	–	✓	✓
+
+	Pure	Pure+	Premium	Couture Edition
+Voertuiggarantie	Drie jaar*	Drie jaar*	Drie jaar*	Drie jaar*
+Garantie op de hoogspanningsaccu	8 jaar, 200.000 km, 70% SoH	8 jaar, 200.000 km, 70% SoH	8 jaar, 200.000 km, 70% SoH	8 jaar, 200.000 km, 70% SoH
+Garantie op voertuigspecifieke elektrische aandrijfcomponenten	8 jaar, 160.000 km	8 jaar, 160.000 km	8 jaar, 160.000 km	8 jaar, 160.000 km
