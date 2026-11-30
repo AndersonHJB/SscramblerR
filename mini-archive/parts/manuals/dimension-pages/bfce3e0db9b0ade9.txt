@@ -1,0 +1,83 @@
+[PDF page 306]
+REFERENCE                         Technical data
+
+
+Technical data
+Vehicle features and options                     in your vehicle, e.g., due to the selected op-
+                                                 tions or country versions. This also applies
+                                                 to safety-related functions and systems.
+This chapter describes all standard, country-    When using these functions and systems,
+specific and optional features offered with      the applicable laws and regulations must be
+the series. It also describes features and       observed.
+functions that are not necessarily available
+
+
+General information
+The technical data and specifications in the     values can be found in the approval docu-
+Owner's Manual are used as guidance val-         ments, on labels on the vehicle or can be ob-
+ues. The vehicle-specific data can deviate       tained from a dealer’s service center or an-
+from this, for instance due to the selected      other qualified service center or repair
+special equipment, country version or coun-      shop.
+try-specific measurement method. Detailed
+
+
+Dimensions
+The dimensions can vary depending on the         tenna, roof racks or spoiler. The heights can
+model version, equipment or country-spe-         deviate, for instance due to the selected
+cific measurement method.                        special equipment, tires, load and chassis
+The specified heights do not take into ac-       version.
+count attached parts, for instance a roof an-
+MINI 3-door
+Width with mirrors                              in/mm              75.9-76.1/1,928-1,932
+Width without mirrors                           in/mm              68-69.4/1,727-1,762
+Height                                          in/mm              55.7-55.9/1,414-1,420
+Length                                          in/mm              151.1-152.7/3,837-3,879
+Wheelbase                                       in/mm              98.2/2,495
+Smallest turning radius diam.                   ft/m               35.4-35.8/10.8-10.9
+
+
+
+
+306
+                        Online Edition for Part no. 01405A1E4E3 - II/20
+
+[PDF page 307]
+                                         Technical data                     REFERENCE
+
+
+MINI 5-door
+Width with mirrors                          in/mm             76.1/1,932
+Width without mirrors                       in/mm             68/1,727
+Height                                      in/mm             56.1/1,425
+Length                                      in/mm             157.4-158/3,998-4,013
+Wheelbase                                   in/mm             101.1/2,567
+Smallest turning radius diam.               ft/m              36.1/11.0
+
+
+Weights
+
+MINI Cooper, 3-door
+Approved gross vehicle weight
+Manual transmission                                lbs/kg            3,627/1,645
+Steptronic transmission                            lbs/kg            3,627/1,645
+Load
+Manual transmission                                lbs/kg            818/371
+Steptronic transmission                            lbs/kg            763/346
+Approved front axle load
+Manual transmission                                lbs/kg            1,962/890
+Steptronic transmission                            lbs/kg            2,028/920
+Approved rear axle load
+Manual transmission                                lbs/kg            1,731/785
+Steptronic transmission                            lbs/kg            1,687/765
+
+
+MINI Cooper, 5-door
+Approved gross vehicle weight
+Manual transmission                                lbs/kg            3,814/1,730
+Steptronic transmission                            lbs/kg            3,814/1,730
+Load
+Manual transmission                                lbs/kg            884/401
+
+
+                                                                                   307
+                   Online Edition for Part no. 01405A1E4E3 - II/20

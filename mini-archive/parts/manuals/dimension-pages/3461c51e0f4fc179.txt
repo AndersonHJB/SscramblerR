@@ -1,0 +1,85 @@
+[PDF page 352]
+      REFERENCE                   Technical data
+
+
+Technical data
+Vehicle features and options                     this, for instance due to the optional equip-
+                                                 ment chosen, national-market version, or
+                                                 country-specific measuring process. More
+This chapter describes model-specific            specific values can be obtained in appro-
+equipment, systems, and functions that are       val documents, on the vehicle info label,
+currently available, or may become available     or from an authorized service center or
+in the future, even if they are not present in   another qualified service center or repair
+the vehicle.                                     shop.
+Additional information:
+Vehicle equipment, refer to page 8.
+                                                 Dimensions
+General information                              The dimensions can vary depending on the
+                                                 model version, equipment version or coun-
+The technical data and specifications in the     try-specific measurement procedure.
+Owner's Manual are used as guidance val-         The height of the vehicle can also differ,
+ues. Vehicle-specific data may deviate from      e.g., due to tires and vehicle load.
+
+
+Detailed technical data
+MINI 5-door model
+Dimensions
+Width with mirrors                                      in                  77.6
+                                                        mm                  1,970
+Width without mirrors                                   in                  68.7
+                                                        mm                  1,744
+Height                                                  in                  57.6
+                                                        mm                  1,464
+Length                                                  in                  158.9
+                                                        mm                  4,037
+Wheelbase                                               in                  101.1
+                                                        mm                  2,567
+Turning circle Ø                                        ft                  37.4
+
+
+
+352
+                        Online Edition for Part no. 01405B45817 - VI/24
+
+[PDF page 353]
+                                           Technical data              REFERENCE
+
+
+MINI 5-door model
+Dimensions
+                                                      m                11.4
+Fuel tank, approx.                                    US gal           11.6
+                                                      Liters           44
+
+
+MINI Cooper S, 5-door model
+Weight
+Maximum permissible payload                           lb               941
+                                                      kg               427
+Maximum permissible total weight                      lb               4,079
+                                                      kg               1,850
+Maximum permissible front axle load                   lb               2,315
+                                                      kg               1,050
+Maximum permissible rear axle load                    lb               2,006
+                                                      kg               910
+
+
+MINI 3-door model
+Dimensions
+Width with mirrors                                    in               77.6
+                                                      mm               1,970
+Width without mirrors                                 in               68.7
+                                                      mm               1,744
+Height                                                in               57.2
+                                                      mm               1,452
+Length                                                in               152.6
+                                                      mm               3,877
+Wheelbase                                             in               98.2
+                                                      mm               2,495
+Turning circle Ø                                      ft               36.4
+                                                      m                11.1
+
+
+
+                                                                                   353
+                     Online Edition for Part no. 01405B45817 - VI/24

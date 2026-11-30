@@ -1,0 +1,120 @@
+[PDF page 260]
+          REFERENCE                  Technical data
+
+
+
+
+Technical data
+Vehicle equipment                                     special equipment or the country version. This
+                                                      also applies to safety-related functions and sys‐
+This chapter describes all series equipment as        tems.
+well as country-specific and special equipment        When using the features and systems described
+offered for this model series. Therefore, it also     here, adhere to local regulations.
+describes equipment that may not be found in
+your vehicle, for instance due to the selected
+
+
+
+Note
+The technical data and specifications in this         found in the approval documents, on informa‐
+Owner's Manual are used as guidance values.           tion signs on the vehicle or can be obtained
+The vehicle-specific data can deviate from this,      from the service center.
+for example, due to the selected special equip‐       The information in the vehicle documents al‐
+ment, country version or country-specific             ways has priority.
+measurement method. Detailed values can be
+
+
+
+Dimensions
+The dimensions can vary depending on the              roof racks or spoiler. The heights can deviate,
+model version, equipment or country-specific          for example, due to the selected special equip‐
+measurement method.                                   ment, tires, load and chassis version.
+The specified heights do not take into account
+attached parts, for example, a roof antenna,
+
+MINI Countryman
+
+MINI Countryman                                 Cooper            Cooper S           John Cooper Works
+
+Width with mirrors                inches/mm     78.6/1,996        78.6/1,996         78.6/1,996
+
+Width without mirrors             inches/mm     70.4/1,789        70.4/1,789         70.4/1,789
+
+Height                            inches/mm     61.7/1,566        61.7/1,566         61.4/1,560
+
+Length                            inches/mm     161.7/4,107       162.2/4,119        163.1/4,143
+With aerodynamic bumper           inches/mm     -                 163.2/4,144
+
+Wheelbase                         inches/mm     102.2/2,595       102.2/2,595        102.2/2,595
+
+Smallest turning circle dia.      ft/m          38.1/11.6         38.1/11.6          38.1/11.6
+
+
+
+
+258
+                            Online Edition for Part no. 01 40 2 961 110 - II/15
+
+[PDF page 261]
+                                                      Technical data                  REFERENCE
+
+
+
+MINI Paceman
+
+MINI Paceman                                     Cooper                 Cooper S            John Cooper Works
+
+Width with mirrors               inches/mm       78.6/1,996             78.6/1,996          78.6/1,996
+
+Width without mirrors            inches/mm       70.3/1,786             70.3/1,786          70.3/1,786
+
+Height                           inches/mm       60.4/1,533             60.4/1,533          60.1/1,527
+
+Length                           inches/mm       162.2/4,119            162.4/4,124         162.8/4,134
+With aerodynamic bumper          inches/mm       -                      162.8/4,134
+
+Wheelbase                        inches/mm       102.2/2,596            102.2/2,596         102.2/2,596
+
+Smallest turning circle dia.     ft/m            38.1/11.6              38.1/11.6           38.1/11.6
+
+
+Weights
+Never exceed either the approved axle loads or
+the gross vehicle weight.
+
+MINI Countryman
+
+                                                        Cooper                       Cooper S
+
+Approved gross vehicle weight
+
+Manual transmission                     lbs/kg          3,860/1,751                  3,990/1,810
+
+Steptronic transmission                 lbs/kg          3,925/1,780                  4,035/1,830
+
+Load                                    lbs/kg          830/376                      830/376
+
+Approved front axle load
+
+Manual transmission                     lbs/kg          2,060/934                    2,145/973
+
+Steptronic transmission                 lbs/kg          2,125/964                    2,200/998
+
+Approved rear axle load                 lbs/kg          1,920/871                    1,920/871
+
+Approved roof load capacity             lbs/kg          165/75                       165/75
+
+Cargo area capacity                     cu ft/liter     17.5-42.2/ 350–1,170         17.5-42.2/ 350–1,170
+
+
+                                                        Cooper S ALL4                John Cooper Works
+
+Approved gross vehicle weight
+
+Manual transmission                     lbs/kg          4,100/1,860                  4,155/1,885
+
+
+
+
+                                                                                                          259
+                        Online Edition for Part no. 01 40 2 961 110 - II/15

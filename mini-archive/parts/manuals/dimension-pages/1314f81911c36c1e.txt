@@ -1,0 +1,118 @@
+[PDF page 256]
+          REFERENCE                 Technical data
+
+
+
+
+Technical data
+Vehicle features and op‐                             necessarily available in your vehicle, e. g., due
+                                                     to the selected options or country versions. This
+tions                                                also applies to safety-related functions and sys‐
+This chapter describes all standard, country-        tems. When using these functions and systems,
+specific and optional features offered with the      the applicable laws and regulations must be
+series. It also describes features that are not      observed.
+
+
+
+General information
+The technical data and specifications in this        the vehicle or can be obtained from a dealer’s
+Owner's Manual are used as guidance values.          service center or another qualified service cen‐
+The vehicle-specific data can deviate from this,     ter or repair shop.
+for instance due to the selected special equip‐      The information in the vehicle documents al‐
+ment, country version or country-specific            ways has priority over the information in this
+measurement method. Detailed values can be           Owner's Manual.
+found in the approval documents, on labels on
+
+
+
+Dimensions
+The dimensions can vary depending on the             roof racks or spoiler. The heights can deviate,
+model version, equipment or country-specific         for instance due to the selected special equip‐
+measurement method.                                  ment, tires, load and chassis version.
+The specified heights do not take into account
+attached parts, for instance a roof antenna,
+MINI 3-door
+
+Width with mirrors                                 inches/mm            76.1/1,932
+
+Width without mirrors                              inches/mm            68/1,727
+
+Height                                             inches/mm            55.7/1,414
+
+Length                                             inches/mm            151.1-152.5/3,837-3,874
+
+Wheelbase                                          inches/mm            98.2/2,495
+
+Smallest turning radius diam.                      ft/m                 35.5/10.8
+
+
+
+
+256
+                            Online Edition for Part no. 01402983336 - X/17
+
+[PDF page 257]
+                                                 Technical data             REFERENCE
+
+
+
+MINI 5-door
+
+Width with mirrors                                 inches/mm          76.1/1,932
+
+Width without mirrors                              inches/mm          68/1,727
+
+Height                                             inches/mm          56.1/1,425
+
+Length                                             inches/mm          157.4-158/3,998-4,013
+
+Wheelbase                                          inches/mm          101.1/2,567
+
+Smallest turning radius diam.                      ft/m               36.1/11.0
+
+
+
+Weights
+
+MINI Cooper, 3-door
+
+Approved gross vehicle weight
+
+Manual transmission                                       lbs/kg           3,620/1,642
+
+Steptronic transmission                                   lbs/kg           3,620/1,642
+
+Load
+
+Manual transmission                                       lbs/kg           789/358
+
+Steptronic transmission                                   lbs/kg           725/329
+
+Approved front axle load
+
+Manual transmission                                       lbs/kg           1,940/880
+
+Steptronic transmission                                   lbs/kg           2,006/910
+
+Approved rear axle load
+
+Manual transmission                                       lbs/kg           1,733/786
+
+Steptronic transmission                                   lbs/kg           1,684/764
+
+Approved roof load capacity                               lbs/kg           132/60
+
+
+MINI Cooper, 5-door
+
+Approved gross vehicle weight
+
+Manual transmission                                       lbs/kg           3,814/1,730
+
+Steptronic transmission                                   lbs/kg           3,814/1,730
+
+
+
+
+                                                                                              257
+                          Online Edition for Part no. 01402983336 - X/17

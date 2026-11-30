@@ -1,0 +1,65 @@
+[PDF page 267]
+                                                 Technical data                 Reference
+
+
+
+MINI Coupe                                     Cooper             Cooper S         John Cooper Works
+
+Track width, front               inches/mm     57.4/1,459         57.2/1,453       57.2/1,453
+
+Track width, rear                inches/mm     57.8/1,467         57.5/1,461       57.5/1,461
+
+Wheelbase                        inches/mm     97.1/2,467         97.1/2,467       97.1/2,467
+
+Smallest turning circle dia.     ft/m          35/10.7            35/10.7          35/10.7
+
+
+MINI Roadster
+
+MINI Roadster                                  Cooper             Cooper S         John Cooper Works
+
+Width with mirrors               inches/mm     74.5/1,892         74.5/1,892       74.5/1,892
+
+Width without mirrors            inches/mm     66.3/1,683         66.3/1,683       66.3/1,683
+
+Height without roof antenna      inches/mm     54.5/1,384         54.7/1,390       54.8/1,391
+
+Length                           inches/mm     146.8/3,728        147.0/3,734      148.0/3,758
+
+Track width, front               inches/mm     57.4/1,459         57.2/1,453       57.2/1,453
+
+Track width, rear                inches/mm     57.8/1,467         57.5/1,461       57.5/1,461
+
+Wheelbase                        inches/mm     97.1/2,467         97.1/2,467       97.1/2,467
+
+Smallest turning circle dia.     ft/m          35/10.7            35/10.7          35/10.7
+
+
+MINI Convertible
+
+MINI Convertible                               Cooper             Cooper S         John Cooper Works
+
+Width with mirrors               inches/mm     75.3/1,913         75.3/1,913       75.3/1,913
+
+Width without mirrors            inches/mm     66.3/1,683         66.3/1,683       66.3/1,683
+
+Height without roof antenna      inches/mm     55.7/1,414         55.7/1,414       55.7/1,414
+
+Length                           inches/mm     146.6/3,723        146.8/3,729      148.0/3,758
+
+Track width, front               inches/mm     57.4/1,459         57.2/1,453       57.2/1,453
+
+Track width, rear                inches/mm     57.8/1,467         57.5/1,461       57.5/1,461
+
+Wheelbase                        inches/mm     97.1/2,467         97.1/2,467       97.1/2,467
+
+Smallest turning circle dia.     ft/m          35/10.7            35/10.7          35/10.7
+
+
+Weights
+Never exceed either the approved axle loads or
+the gross vehicle weight.
+
+
+                                                                                                 267
+                        Online Edition for Part no. 01 40 2 911 498 - VI/13
