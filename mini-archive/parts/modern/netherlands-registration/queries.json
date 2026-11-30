@@ -1,0 +1,62 @@
+[
+  {
+    "retrieved_on": "2026-11-25",
+    "source_url": "https://opendata.rdw.nl/resource/m9d7-ebf2.json?%24select=handelsbenaming%2Ctype%2Cvariant%2Cuitvoering%2Ctypegoedkeuringsnummer%2Cinrichting%2Caantal_deuren%2Ccilinderinhoud%2Clengte%2Cbreedte%2Choogte_voertuig%2Cwielbasis%2Cmin%28datum_eerste_toelating%29+as+earliest_first_admission%2Cmax%28datum_eerste_toelating%29+as+latest_first_admission%2Ccount%28%2A%29+as+registrations&%24where=merk%3D%27MINI%27+AND+voertuigsoort%3D%27Personenauto%27+AND+datum_eerste_toelating+%3E%3D+20010101&%24group=handelsbenaming%2Ctype%2Cvariant%2Cuitvoering%2Ctypegoedkeuringsnummer%2Cinrichting%2Caantal_deuren%2Ccilinderinhoud%2Clengte%2Cbreedte%2Choogte_voertuig%2Cwielbasis&%24limit=50000&%24order=handelsbenaming%2Ctype%2Cvariant%2Cuitvoering%2Ctypegoedkeuringsnummer%2Cinrichting%2Caantal_deuren%2Ccilinderinhoud%2Clengte%2Cbreedte%2Choogte_voertuig%2Cwielbasis",
+    "dataset_url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+    "official_licence_url": "https://data.overheid.nl/dataset/11441-open-data-rdw--gekentekende-voertuigen",
+    "licence": "CC0 1.0",
+    "source_owner": "RDW",
+    "groups": 10508,
+    "registrations": 158192,
+    "with_nonzero_length_width_height": 4364,
+    "distinct_reported_trade_names": 279,
+    "query": {
+      "$select": "handelsbenaming,type,variant,uitvoering,typegoedkeuringsnummer,inrichting,aantal_deuren,cilinderinhoud,lengte,breedte,hoogte_voertuig,wielbasis,min(datum_eerste_toelating) as earliest_first_admission,max(datum_eerste_toelating) as latest_first_admission,count(*) as registrations",
+      "$where": "merk='MINI' AND voertuigsoort='Personenauto' AND datum_eerste_toelating >= 20010101",
+      "$group": "handelsbenaming,type,variant,uitvoering,typegoedkeuringsnummer,inrichting,aantal_deuren,cilinderinhoud,lengte,breedte,hoogte_voertuig,wielbasis",
+      "$limit": "50000",
+      "$order": "handelsbenaming,type,variant,uitvoering,typegoedkeuringsnummer,inrichting,aantal_deuren,cilinderinhoud,lengte,breedte,hoogte_voertuig,wielbasis"
+    },
+    "csv": "passenger.csv",
+    "crosscheck_count_url": "https://opendata.rdw.nl/resource/m9d7-ebf2.json?%24where=merk%3D%27MINI%27+AND+voertuigsoort%3D%27Personenauto%27+AND+datum_eerste_toelating+%3E%3D+20010101&%24select=count%28%2A%29+as+vehicles",
+    "crosscheck_count": 158192,
+    "units": {
+      "lengte": "cm",
+      "breedte": "cm",
+      "hoogte_voertuig": "cm",
+      "wielbasis": "cm",
+      "cilinderinhoud": "cm3"
+    },
+    "documentation_url": "https://www.rdw.nl/over-rdw/dienstverlening/open-data/handleidingen"
+  },
+  {
+    "retrieved_on": "2026-11-25",
+    "source_url": "https://opendata.rdw.nl/resource/m9d7-ebf2.json?%24select=handelsbenaming%2Ctype%2Cvariant%2Cuitvoering%2Ctypegoedkeuringsnummer%2Cinrichting%2Caantal_deuren%2Ccilinderinhoud%2Clengte%2Cbreedte%2Choogte_voertuig%2Cwielbasis%2Cmin%28datum_eerste_toelating%29+as+earliest_first_admission%2Cmax%28datum_eerste_toelating%29+as+latest_first_admission%2Ccount%28%2A%29+as+registrations&%24where=merk%3D%27MINI%27+AND+voertuigsoort%3D%27Bedrijfsauto%27+AND+datum_eerste_toelating+%3E%3D+20010101&%24group=handelsbenaming%2Ctype%2Cvariant%2Cuitvoering%2Ctypegoedkeuringsnummer%2Cinrichting%2Caantal_deuren%2Ccilinderinhoud%2Clengte%2Cbreedte%2Choogte_voertuig%2Cwielbasis&%24limit=50000&%24order=handelsbenaming%2Ctype%2Cvariant%2Cuitvoering%2Ctypegoedkeuringsnummer%2Cinrichting%2Caantal_deuren%2Ccilinderinhoud%2Clengte%2Cbreedte%2Choogte_voertuig%2Cwielbasis",
+    "dataset_url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+    "official_licence_url": "https://data.overheid.nl/dataset/11441-open-data-rdw--gekentekende-voertuigen",
+    "licence": "CC0 1.0",
+    "source_owner": "RDW",
+    "groups": 10,
+    "registrations": 15,
+    "with_nonzero_length_width_height": 2,
+    "distinct_reported_trade_names": 6,
+    "query": {
+      "$select": "handelsbenaming,type,variant,uitvoering,typegoedkeuringsnummer,inrichting,aantal_deuren,cilinderinhoud,lengte,breedte,hoogte_voertuig,wielbasis,min(datum_eerste_toelating) as earliest_first_admission,max(datum_eerste_toelating) as latest_first_admission,count(*) as registrations",
+      "$where": "merk='MINI' AND voertuigsoort='Bedrijfsauto' AND datum_eerste_toelating >= 20010101",
+      "$group": "handelsbenaming,type,variant,uitvoering,typegoedkeuringsnummer,inrichting,aantal_deuren,cilinderinhoud,lengte,breedte,hoogte_voertuig,wielbasis",
+      "$limit": "50000",
+      "$order": "handelsbenaming,type,variant,uitvoering,typegoedkeuringsnummer,inrichting,aantal_deuren,cilinderinhoud,lengte,breedte,hoogte_voertuig,wielbasis"
+    },
+    "csv": "commercial.csv",
+    "crosscheck_count_url": "https://opendata.rdw.nl/resource/m9d7-ebf2.json?%24where=merk%3D%27MINI%27+AND+voertuigsoort%3D%27Bedrijfsauto%27+AND+datum_eerste_toelating+%3E%3D+20010101&%24select=count%28%2A%29+as+vehicles",
+    "crosscheck_count": 15,
+    "units": {
+      "lengte": "cm",
+      "breedte": "cm",
+      "hoogte_voertuig": "cm",
+      "wielbasis": "cm",
+      "cilinderinhoud": "cm3"
+    },
+    "documentation_url": "https://www.rdw.nl/over-rdw/dienstverlening/open-data/handleidingen"
+  }
+]
