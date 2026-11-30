@@ -1,0 +1,19 @@
+{
+  "checked_utc": "2026-11-25T15:01:00.436871+00:00",
+  "candidate_files": 6647,
+  "selected_photos": 472,
+  "source_categories": 231,
+  "categories_with_selected_photos": 215,
+  "file_statuses": {
+    "saved_preview": 6175,
+    "saved_selected": 472
+  },
+  "files_checked": 6647,
+  "total_image_bytes": 283382401,
+  "hash": "SHA-256",
+  "geometry_check": "JPEG SOF header",
+  "full_decode_tool": "ImageMagick resize to 1x1",
+  "missing_creator": 0,
+  "missing_license": 0,
+  "issues": []
+}
