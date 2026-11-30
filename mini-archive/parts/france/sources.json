@@ -1,0 +1,785 @@
+{
+  "published_current_dataset": "https://data.ademe.fr/datasets/ademe-car-labelling",
+  "query": "https://data.ademe.fr/data-fair/api/v1/datasets/ademe-car-labelling/lines?qs=Marque%3A%22MINI%22&size=1000",
+  "count_verified": 373,
+  "schema": [
+    {
+      "key": "Marque",
+      "x-originalName": "Marque",
+      "type": "string",
+      "x-cardinality": 37,
+      "description": "Marque du véhicule",
+      "x-refersTo": "http://www.w3.org/2000/01/rdf-schema#label",
+      "x-concept": {
+        "id": "label",
+        "title": "Libellé",
+        "primary": true
+      },
+      "x-capabilities": {
+        "textAgg": true
+      },
+      "enum": [
+        "B.M.W.",
+        "MINI",
+        "RENAULT",
+        "KIA",
+        "FORD",
+        "VOLKSWAGEN",
+        "PORSCHE",
+        "SKODA",
+        "PEUGEOT",
+        "ALFA ROMEO",
+        "FIAT",
+        "HYUNDAI",
+        "CITROEN",
+        "TOYOTA",
+        "NISSAN",
+        "DACIA",
+        "DS",
+        "OPEL",
+        "JEEP",
+        "MERCEDES",
+        "SUZUKI",
+        "AUDI",
+        "HONDA",
+        "VOLVO",
+        "ALPINE",
+        "LEXUS",
+        "CUPRA",
+        "LAMBORGHIN",
+        "MASERATI",
+        "MAZDA",
+        "FERRARI",
+        "M.G.",
+        "LAND ROVER",
+        "MITSUBISHI",
+        "TESLA",
+        "ROLLS ROYC",
+        "SUBARU"
+      ]
+    },
+    {
+      "key": "Libellé_modèle",
+      "x-originalName": "Libellé modèle",
+      "type": "string",
+      "x-cardinality": 187,
+      "description": "Libellé du modèle",
+      "x-capabilities": {
+        "textAgg": true
+      }
+    },
+    {
+      "key": "Modèle",
+      "x-originalName": "Modèle",
+      "type": "string",
+      "x-cardinality": 178,
+      "description": "Modèle du véhicule",
+      "x-capabilities": {
+        "textAgg": true
+      }
+    },
+    {
+      "key": "Groupe",
+      "x-originalName": "Groupe",
+      "type": "string",
+      "x-cardinality": 13,
+      "description": "Groupe industriel du véhicule",
+      "x-capabilities": {
+        "textAgg": true
+      },
+      "enum": [
+        "AUTRES",
+        "VGF",
+        "RENAULT",
+        "B.M.W.",
+        "STELLANTIS",
+        "HYUNDAI",
+        "FORD",
+        "TOYOTA",
+        "NISSAN",
+        "SUZUKI",
+        "GEELY",
+        "MITSUBISHI",
+        "TATA"
+      ]
+    },
+    {
+      "key": "Description_Commerciale",
+      "x-originalName": "Description Commerciale",
+      "type": "string",
+      "x-cardinality": 617,
+      "x-refersTo": "http://schema.org/description",
+      "description": "Description commerciale du véhicule",
+      "x-concept": {
+        "id": "description",
+        "title": "Description",
+        "primary": true
+      },
+      "x-capabilities": {
+        "textAgg": true
+      }
+    },
+    {
+      "key": "Energie",
+      "x-originalName": "Energie",
+      "type": "string",
+      "x-cardinality": 9,
+      "description": "Type d'énergie",
+      "x-capabilities": {
+        "textAgg": true
+      },
+      "enum": [
+        "ESSENCE",
+        "GAZOLE",
+        "GAZ+ELEC HNR",
+        "ESS+ELEC HNR",
+        "ELEC+ESSENC HR",
+        "ELECTRIC",
+        "SUPERETHANOL",
+        "ESS+G.P.L.",
+        "ELEC+GAZOLE HR"
+      ]
+    },
+    {
+      "key": "Carrosserie",
+      "x-originalName": "Carrosserie",
+      "type": "string",
+      "x-cardinality": 10,
+      "description": "Type de carrosserie",
+      "x-capabilities": {
+        "textAgg": true
+      },
+      "enum": [
+        "TS TERRAINS/CHEMINS",
+        "BERLINE",
+        "BREAK",
+        "COUPE",
+        "CABRIOLET",
+        "COMBISPACE",
+        "MINIBUS",
+        "MONOSPACE COMPACT",
+        "MONOSPACE",
+        "MINISPACE"
+      ]
+    },
+    {
+      "key": "Cylindrée",
+      "x-originalName": "Cylindrée",
+      "type": "integer",
+      "x-cardinality": 58,
+      "description": "Cylindrée du véhicule"
+    },
+    {
+      "key": "Gamme",
+      "x-originalName": "Gamme",
+      "type": "string",
+      "x-cardinality": 6,
+      "description": "Type de gamme",
+      "x-capabilities": {
+        "textAgg": true
+      },
+      "enum": [
+        "INFERIEURE",
+        "MOYENNE SUPERIEURE",
+        "MOYENNE INFERIEURE",
+        "SUPERIEURE",
+        "LUXE",
+        "ECONOMIQUE"
+      ]
+    },
+    {
+      "key": "Puissance_fiscale",
+      "x-originalName": "Puissance fiscale",
+      "type": "integer",
+      "x-cardinality": 41,
+      "description": "Puissance en CV fiscaux",
+      "enum": [
+        7,
+        10,
+        8,
+        5,
+        6,
+        9,
+        4,
+        17,
+        22,
+        11,
+        26,
+        19,
+        13,
+        41,
+        21,
+        3,
+        16,
+        14,
+        37,
+        34,
+        33,
+        12,
+        24,
+        61,
+        49,
+        27,
+        57,
+        15,
+        44,
+        51,
+        83,
+        2,
+        32,
+        53,
+        72,
+        87,
+        25,
+        58,
+        81,
+        86,
+        91
+      ]
+    },
+    {
+      "key": "Puissance_maximale",
+      "x-originalName": "Puissance maximale",
+      "type": "number",
+      "x-cardinality": 106,
+      "description": "Puissance en kW"
+    },
+    {
+      "key": "Puissance_nominale_électrique",
+      "x-originalName": "Puissance nominale électrique",
+      "type": "number",
+      "x-cardinality": 60,
+      "description": "Puissance nominale du moteur électrique, exprimée en kW"
+    },
+    {
+      "key": "Poids_à_vide",
+      "x-originalName": "Poids à vide",
+      "type": "integer",
+      "x-cardinality": 420,
+      "description": "En Kg"
+    },
+    {
+      "key": "Rapport_poids-puissance",
+      "x-originalName": "Rapport poids-puissance",
+      "type": "number",
+      "x-cardinality": 33,
+      "description": "Rapport « Puissance maximale » / « Poids à vide »",
+      "enum": [
+        0.08,
+        0.07,
+        0.06,
+        0.09,
+        0.05,
+        0.11,
+        0,
+        0.12,
+        0.1,
+        0.13,
+        0.14,
+        0.15,
+        0.16,
+        0.04,
+        0.21,
+        0.2,
+        0.22,
+        0.17,
+        0.19,
+        0.23,
+        0.18,
+        0.26,
+        0.29,
+        0.33,
+        0.24,
+        0.28,
+        0.34,
+        0.35,
+        0.36,
+        0.01,
+        0.25,
+        0.3,
+        0.37
+      ]
+    },
+    {
+      "key": "Type_de_boite",
+      "x-originalName": "Type de boite",
+      "type": "string",
+      "x-cardinality": 4,
+      "description": "Type de boite de vitesse ",
+      "x-capabilities": {
+        "textAgg": true
+      },
+      "enum": [
+        "AUTOMATIQUE",
+        "MECANIQUE",
+        "VARIATION ELECTRIQUE",
+        "VARIATION CONTINUE"
+      ]
+    },
+    {
+      "key": "Nombre_rapports",
+      "x-originalName": "Nombre rapports",
+      "type": "integer",
+      "x-cardinality": 8,
+      "description": "Nombre de rapports",
+      "enum": [
+        8,
+        6,
+        7,
+        0,
+        5,
+        1,
+        9,
+        2
+      ]
+    },
+    {
+      "key": "Conso_basse_vitesse_Min",
+      "x-originalName": "Conso basse vitesse Min",
+      "type": "number",
+      "x-cardinality": 365,
+      "description": "Consommation phase basse vitesse - minimum"
+    },
+    {
+      "key": "Conso_basse_vitesse_Max",
+      "x-originalName": "Conso basse vitesse Max",
+      "type": "number",
+      "x-cardinality": 409,
+      "description": "Consommation phase basse vitesse - maximum"
+    },
+    {
+      "key": "Conso_moyenne_vitesse_Min",
+      "x-originalName": "Conso moyenne vitesse Min",
+      "type": "number",
+      "x-cardinality": 365,
+      "description": "Consommation phase  moyenne vitesse - minimum"
+    },
+    {
+      "key": "Conso_moyenne_vitesse_Max",
+      "x-originalName": "Conso moyenne vitesse Max",
+      "type": "number",
+      "x-cardinality": 401,
+      "description": "Consommation phase moyenne vitesse - maximum"
+    },
+    {
+      "key": "Conso_haute_vitesse_Min",
+      "x-originalName": "Conso haute vitesse Min",
+      "type": "number",
+      "x-cardinality": 357,
+      "description": "Consommation phase haute vitesse - minimum"
+    },
+    {
+      "key": "Conso_haute_vitesse_Max",
+      "x-originalName": "Conso haute vitesse Max",
+      "type": "number",
+      "x-cardinality": 393,
+      "description": "Consommation phase haute vitesse - maximum"
+    },
+    {
+      "key": "Conso_T-haute_vitesse_Min",
+      "x-originalName": "Conso T-haute vitesse Min",
+      "type": "number",
+      "x-cardinality": 358,
+      "description": "Consommation phase très haute vitesse - minimum"
+    },
+    {
+      "key": "Conso_T-haute_vitesse_Max",
+      "x-originalName": "Conso T-haute vitesse Max",
+      "type": "number",
+      "x-cardinality": 398,
+      "description": "Consommation phase très haute vitesse - maximum"
+    },
+    {
+      "key": "Conso_vitesse_mixte_Min",
+      "x-originalName": "Conso vitesse mixte Min",
+      "type": "number",
+      "x-cardinality": 389,
+      "description": "Consommation mixte combinée - minimum"
+    },
+    {
+      "key": "Conso_vitesse_mixte_Max",
+      "x-originalName": "Conso vitesse mixte Max",
+      "type": "number",
+      "x-cardinality": 437,
+      "description": "Consommation mixte combinée - maximum"
+    },
+    {
+      "key": "Conso_elec_Min",
+      "x-originalName": "Conso elec Min",
+      "type": "number",
+      "x-cardinality": 65,
+      "description": "Consommation énergie électrique - minimum "
+    },
+    {
+      "key": "Conso_elec_Max",
+      "x-originalName": "Conso elec Max",
+      "type": "number",
+      "x-cardinality": 88,
+      "description": "Consommation énergie électrique - maximum"
+    },
+    {
+      "key": "Autonomie_elec_Min",
+      "x-originalName": "Autonomie elec Min",
+      "type": "number",
+      "x-cardinality": 67,
+      "description": "Autonomie en mode électrique - minimum"
+    },
+    {
+      "key": "Autonomie_elec_Max",
+      "x-originalName": "Autonomie elec Max",
+      "type": "number",
+      "x-cardinality": 82,
+      "description": "Autonomie en mode électrique - maximum"
+    },
+    {
+      "key": "Autonomie_elec_urbain_Min",
+      "x-originalName": "Autonomie elec urbain Min",
+      "type": "number",
+      "x-cardinality": 70,
+      "description": "Autonomie en mode électrique en ville - minimum"
+    },
+    {
+      "key": "Autonomie_elec_urbain_Max",
+      "x-originalName": "Autonomie elec urbain Max",
+      "type": "number",
+      "x-cardinality": 92,
+      "description": "Autonomie en mode électrique en ville - maximum"
+    },
+    {
+      "key": "CO2_basse_vitesse_Min",
+      "x-originalName": "CO2 basse vitesse Min",
+      "type": "number",
+      "x-cardinality": 373,
+      "description": "CO2 phase basse vitesse - minimum"
+    },
+    {
+      "key": "CO2_basse_vitesse_Max",
+      "x-originalName": "CO2 basse vitesse Max",
+      "type": "number",
+      "x-cardinality": 417,
+      "description": "CO2 phase basse vitesse - maximum"
+    },
+    {
+      "key": "CO2_moyenne_vitesse_Min",
+      "x-originalName": "CO2 moyenne vitesse Min",
+      "type": "number",
+      "x-cardinality": 371,
+      "description": "CO2 phase  moyenne vitesse - minimum"
+    },
+    {
+      "key": "CO2_moyenne_vitesse_Max",
+      "x-originalName": "CO2 moyenne vitesse Max",
+      "type": "number",
+      "x-cardinality": 410,
+      "description": "CO2 phase moyenne vitesse - maximum"
+    },
+    {
+      "key": "CO2_haute_vitesse_Min",
+      "x-originalName": "CO2 haute vitesse Min",
+      "type": "number",
+      "x-cardinality": 367,
+      "description": "CO2 phase haute vitesse - minimum"
+    },
+    {
+      "key": "CO2_haute_vitesse_Max",
+      "x-originalName": "CO2 haute vitesse Max",
+      "type": "number",
+      "x-cardinality": 405,
+      "description": "CO2 phase haute vitesse - maximum"
+    },
+    {
+      "key": "CO2_T-haute_vitesse_Min",
+      "x-originalName": "CO2 T-haute vitesse Min",
+      "type": "number",
+      "x-cardinality": 371,
+      "description": "CO2 phase très haute vitesse - minimum"
+    },
+    {
+      "key": "CO2_T-haute_vitesse_Max",
+      "x-originalName": "CO2 T-haute vitesse Max",
+      "type": "number",
+      "x-cardinality": 409,
+      "description": "CO2 phase très haute vitesse - maximum"
+    },
+    {
+      "key": "CO2_vitesse_mixte_Min",
+      "x-originalName": "CO2 vitesse mixte Min",
+      "type": "number",
+      "x-cardinality": 348,
+      "description": "CO2 mixte combiné - minimum"
+    },
+    {
+      "key": "CO2_vitesse_mixte_Max",
+      "x-originalName": "CO2 vitesse mixte Max",
+      "type": "number",
+      "x-cardinality": 395,
+      "description": "CO2 mixte combiné - maximum"
+    },
+    {
+      "key": "Essai_CO2_type_1",
+      "x-originalName": "Essai CO2 type 1",
+      "type": "number",
+      "x-cardinality": 287,
+      "description": "Résultat d’essai de CO type I"
+    },
+    {
+      "key": "Essai_HC",
+      "x-originalName": "Essai HC",
+      "type": "number",
+      "x-cardinality": 50,
+      "description": "Résultat d’essai Hydrocarbure imbrulées",
+      "enum": [
+        0.013,
+        0.016,
+        0.023,
+        0.017,
+        0.012,
+        0.014,
+        0.022,
+        0.019,
+        0.011,
+        0.018,
+        0.02,
+        0.021,
+        0.024,
+        0.028,
+        0.031,
+        0.027,
+        0.009,
+        0.025,
+        0.036,
+        0.015,
+        0.01,
+        0.008,
+        0.034,
+        0.037,
+        0.045,
+        0.007,
+        0.055,
+        0.026,
+        0.039,
+        0.047,
+        0.063,
+        0.029,
+        0.033,
+        0.038,
+        0.048,
+        0.032,
+        0.043,
+        0.049,
+        0.006,
+        0.03,
+        0.044,
+        0.058,
+        0.035,
+        0.054,
+        0.04,
+        0.041,
+        0.046,
+        0.053,
+        0.042,
+        0.051
+      ]
+    },
+    {
+      "key": "Essai_Nox",
+      "x-originalName": "Essai Nox",
+      "type": "number",
+      "x-cardinality": 55,
+      "description": "Résultat d’essai Émissions d'oxydes d'azote"
+    },
+    {
+      "key": "Essai_HCNox",
+      "x-originalName": "Essai HCNox",
+      "type": "number",
+      "x-cardinality": 56,
+      "description": "Résultat d’essai HC+NOX"
+    },
+    {
+      "key": "Essai_particules",
+      "x-originalName": "Essai particules",
+      "type": "number",
+      "x-cardinality": 3,
+      "description": "Résultat d'essai Particules"
+    },
+    {
+      "key": "Masse_OM_Min",
+      "x-originalName": "Masse OM Min",
+      "type": "integer",
+      "x-cardinality": 419,
+      "description": "Masse en ordre de marche mini (en Kg)"
+    },
+    {
+      "key": "Masse_OM_Max",
+      "x-originalName": "Masse OM Max",
+      "type": "integer",
+      "x-cardinality": 425,
+      "description": "Masse en ordre de marche maxi (en Kg)"
+    },
+    {
+      "key": "Bonus-Malus",
+      "x-originalName": "Bonus-Malus",
+      "type": "string",
+      "x-cardinality": 7,
+      "x-capabilities": {
+        "textAgg": true
+      },
+      "enum": [
+        "Malus",
+        "Neutre 0",
+        "Bonus 1000",
+        "Bonus 4000",
+        "Bonus 6000",
+        "Bonus 2000",
+        "AUTRES"
+      ],
+      "description": ""
+    },
+    {
+      "key": "Barème_Bonus-Malus",
+      "x-originalName": "Barème Bonus-Malus",
+      "type": "integer",
+      "x-cardinality": 539,
+      "description": ""
+    },
+    {
+      "key": "Prix_véhicule",
+      "x-originalName": "Prix véhicule",
+      "type": "integer",
+      "x-cardinality": 624,
+      "description": "en euros (si disponible)"
+    },
+    {
+      "x-calculated": true,
+      "key": "_id",
+      "type": "string",
+      "format": "uri-reference",
+      "title": "Identifiant",
+      "description": "Identifiant unique parmi toutes les lignes du jeu de données"
+    },
+    {
+      "x-calculated": true,
+      "key": "_i",
+      "type": "integer",
+      "title": "Numéro de ligne",
+      "description": "Indice de la ligne dans le fichier d'origine"
+    },
+    {
+      "x-calculated": true,
+      "key": "_rand",
+      "type": "integer",
+      "title": "Nombre aléatoire",
+      "description": "Un nombre aléatoire associé à la ligne qui permet d'obtenir un tri aléatoire par exemple"
+    }
+  ],
+  "license": {
+    "title": "Licence Ouverte / Open Licence",
+    "href": "https://www.etalab.gouv.fr/licence-ouverte-open-licence"
+  },
+  "updated": "2026-11-15T00:00:32.326Z",
+  "historical_dataset": "https://www.data.gouv.fr/datasets/emissions-de-co2-et-de-polluants-des-vehicules-commercialises-en-france",
+  "historical_resources": [
+    {
+      "title": "[2015] Emissions de polluants, CO2 et caractéristiques des véhicules commercialisés en France",
+      "url": "https://static.data.gouv.fr/resources/emissions-de-co2-et-de-polluants-des-vehicules-commercialises-en-france/20151015-121340/fic_etiq_edition_40-mars-2015.zip",
+      "id": "bc42c2e3-d24c-4499-a966-d35656c6cfc1",
+      "status": "downloaded"
+    },
+    {
+      "title": "[2014] Emissions de polluants, CO2 et caractéristiques des véhicules commercialisés en France",
+      "url": "https://www.data.gouv.fr/storage/f/2014-07-03T17-44-17/carlab-mars-2014-complete.zip",
+      "id": "da84abee-6038-43ea-b316-cdaea2514f66",
+      "status": "listed resource returned HTTP 404"
+    },
+    {
+      "title": "Dictionnaire des variables",
+      "url": "https://www.data.gouv.fr/storage/f/2014-07-04T11-59-59/carlab-annuaire-variable.xlsx",
+      "id": "e4ed13fe-a8c3-41fb-b9a6-73f73da6dc2b",
+      "status": "listed resource returned HTTP 404"
+    },
+    {
+      "title": "[2013] Emissions de polluants, CO2 et caractéristiques des véhicules commercialisés en France",
+      "url": "https://www.data.gouv.fr/storage/f/2014-07-07T09-51-51/carlab-mars-2013-complete.zip",
+      "id": "6ff09b59-84ca-4346-a8d1-3587ed94da15",
+      "status": "listed resource returned HTTP 404"
+    },
+    {
+      "title": "[2012] Emissions de polluants, CO2 et caractéristiques des véhicules commercialisés en France",
+      "url": "https://www.data.gouv.fr/storage/f/2014-07-07T09-52-28/carlab-mars-2012-complete.zip",
+      "id": "b6c87a29-2df0-4e23-8837-1a71cdf254b9",
+      "status": "listed resource returned HTTP 404"
+    },
+    {
+      "title": "[2011] Emissions de CO2 et caractéristiques des véhicules commercialisés en France",
+      "url": "https://www.data.gouv.fr/storage/f/2014-07-07T09-54-06/carlab-mars-2011-complete.zip",
+      "id": "cd14cf59-c3c2-4e00-beb5-85a92a4e438a",
+      "status": "listed resource returned HTTP 404"
+    },
+    {
+      "title": "[2010] Emissions de CO2 et caractéristiques des véhicules commercialisés en France",
+      "url": "https://www.data.gouv.fr/storage/f/2014-07-07T09-55-04/carlab-mars-2010-complete.zip",
+      "id": "dffe2017-5e55-4ab3-995f-cb5bab905978",
+      "status": "listed resource returned HTTP 404"
+    },
+    {
+      "title": "[2009] Emissions de CO2 et caractéristiques des véhicules commercialisés en France",
+      "url": "https://www.data.gouv.fr/storage/f/2014-07-07T09-55-32/carlab-mars-2009-complete.zip",
+      "id": "5a7ad8be-34c7-491d-ac60-ec0e9d063838",
+      "status": "listed resource returned HTTP 404"
+    },
+    {
+      "title": "[2008] Emissions de CO2 et caractéristiques des véhicules commercialisés en France",
+      "url": "https://www.data.gouv.fr/storage/f/2014-07-07T09-56-53/carlab-mars-2008-complete.zip",
+      "id": "84600896-331d-4553-b1fd-d13abb4a8715",
+      "status": "listed resource returned HTTP 404"
+    },
+    {
+      "title": "[2007] Emissions de CO2 et caractéristiques des véhicules commercialisés en France",
+      "url": "https://www.data.gouv.fr/storage/f/2014-07-07T09-57-17/carlab-mars-2007-complete.zip",
+      "id": "c88e1772-f773-454a-9dd3-73fa15cb11e7",
+      "status": "listed resource returned HTTP 404"
+    },
+    {
+      "title": "[2006] Emissions de CO2 et caractéristiques des véhicules commercialisés en France",
+      "url": "https://www.data.gouv.fr/storage/f/2014-07-07T09-57-45/carlab-mars-2006-complete.zip",
+      "id": "2c204db4-f992-4bae-aa3f-bb76315f745c",
+      "status": "listed resource returned HTTP 404"
+    },
+    {
+      "title": "[2006] Emissions de CO2 et caractéristiques des véhicules commercialisés en France",
+      "url": "https://www.data.gouv.fr/storage/f/2014-07-07T09-58-20/carlab-mars-2006-complete.zip",
+      "id": "ac3d623e-16c2-4f7e-b0e8-88b4913c4ac8",
+      "status": "listed resource returned HTTP 404"
+    },
+    {
+      "title": "[2005] Emissions de CO2 et caractéristiques des véhicules commercialisés en France",
+      "url": "https://www.data.gouv.fr/storage/f/2014-07-07T09-58-58/carlab-mars-2005-complete.zip",
+      "id": "abecde3f-1fb5-4ce0-aed0-e1e747d90a39",
+      "status": "listed resource returned HTTP 404"
+    },
+    {
+      "title": "[2004] Emissions de CO2 et caractéristiques des véhicules commercialisés en France",
+      "url": "https://www.data.gouv.fr/storage/f/2014-07-07T09-59-27/carlab-mars-2004-complete.zip",
+      "id": "5d801a18-965f-4fdb-98de-12f6b3c7237e",
+      "status": "listed resource returned HTTP 404"
+    },
+    {
+      "title": "[2003] Emissions de CO2 et caractéristiques des véhicules commercialisés en France",
+      "url": "https://www.data.gouv.fr/storage/f/2014-07-07T09-59-56/carlab-mars-2003-complete.zip",
+      "id": "9259f32e-09d0-412a-b7b4-8034f7d102e6",
+      "status": "listed resource returned HTTP 404"
+    },
+    {
+      "title": "[2002] Emissions de CO2 et caractéristiques des véhicules commercialisés en France",
+      "url": "https://www.data.gouv.fr/storage/f/2014-07-07T10-00-20/carlab-mars-2002-complete.7z",
+      "id": "33754f80-60a7-4e32-9558-2d568053e1a8",
+      "status": "listed resource returned HTTP 404"
+    },
+    {
+      "title": "[2001] Emissions de CO2 et caractéristiques des véhicules commercialisés en France",
+      "url": "https://www.data.gouv.fr/storage/f/2014-07-07T10-00-47/carlab-mars-2001-complete.zip",
+      "id": "4c5fe711-fe26-4def-81c2-15748ee98fdd",
+      "status": "listed resource returned HTTP 404"
+    }
+  ]
+}
