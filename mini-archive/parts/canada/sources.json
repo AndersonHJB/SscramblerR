@@ -1,0 +1,74 @@
+[
+  {
+    "name": "Understanding the tables",
+    "source_url": "https://open.canada.ca/data/en/dataset/98f1a129-f628-4ce4-b24d-6f16bf24dd64/resource/ec44c747-a640-4481-bcf0-a2ea7ca8f249",
+    "download_url": "https://open.canada.ca/data/dataset/98f1a129-f628-4ce4-b24d-6f16bf24dd64/resource/ec44c747-a640-4481-bcf0-a2ea7ca8f249/download/understanding-the-tables.xlsx",
+    "sha256": "3acd47d4afbeef2ec5e50459e2fb001033c5650421af5a9d72ce014ddcff1384",
+    "license": "https://open.canada.ca/en/open-government-licence-canada",
+    "publisher": "Natural Resources Canada",
+    "local_path": "understanding-the-tables.xlsx"
+  },
+  {
+    "name": "Battery-electric vehicles 2012-2026 (2026-09-29)",
+    "source_url": "https://open.canada.ca/data/en/dataset/98f1a129-f628-4ce4-b24d-6f16bf24dd64/resource/026e45b4-eb63-451f-b34f-d9308ea3a3d9",
+    "download_url": "https://open.canada.ca/data/dataset/98f1a129-f628-4ce4-b24d-6f16bf24dd64/resource/026e45b4-eb63-451f-b34f-d9308ea3a3d9/download/my2012-2026-battery-electric-vehicles.csv",
+    "sha256": "d37f52ee8049e93b37f66ac233b037e6abe0218ef3635ef6cbddf8fb8c675f51",
+    "license": "https://open.canada.ca/en/open-government-licence-canada",
+    "publisher": "Natural Resources Canada",
+    "mini_rows": 9
+  },
+  {
+    "name": "Plug-in hybrid electric vehicles 2012-2026 (2026-09-29)",
+    "source_url": "https://open.canada.ca/data/en/dataset/98f1a129-f628-4ce4-b24d-6f16bf24dd64/resource/8812228b-a6aa-4303-b3d0-66489225120d",
+    "download_url": "https://open.canada.ca/data/dataset/98f1a129-f628-4ce4-b24d-6f16bf24dd64/resource/8812228b-a6aa-4303-b3d0-66489225120d/download/my2012-2026-plug-in-hybrid-electric-vehicles.csv",
+    "sha256": "4093cb5edad631210d7957a84967566b6b1196decdfbbdc0c345dea9a78c5c8a",
+    "license": "https://open.canada.ca/en/open-government-licence-canada",
+    "publisher": "Natural Resources Canada",
+    "mini_rows": 6
+  },
+  {
+    "name": "2026 Fuel Consumption Ratings (2026-10-06)",
+    "source_url": "https://open.canada.ca/data/en/dataset/98f1a129-f628-4ce4-b24d-6f16bf24dd64/resource/9df1b18d-d036-4783-a61c-99f1f75b3ac5",
+    "download_url": "https://open.canada.ca/data/dataset/98f1a129-f628-4ce4-b24d-6f16bf24dd64/resource/9df1b18d-d036-4783-a61c-99f1f75b3ac5/download/my2026-fuel-consumption-ratings.csv",
+    "sha256": "88144b951172df0251b4049ea560ed30c765f418298ed459484f3b906f661991",
+    "license": "https://open.canada.ca/en/open-government-licence-canada",
+    "publisher": "Natural Resources Canada",
+    "mini_rows": 10
+  },
+  {
+    "name": "2025 Fuel Consumption Ratings (2026-07-24)",
+    "source_url": "https://open.canada.ca/data/en/dataset/98f1a129-f628-4ce4-b24d-6f16bf24dd64/resource/d589f2bc-9a85-4f65-be2f-20f17debfcb1",
+    "download_url": "https://open.canada.ca/data/dataset/98f1a129-f628-4ce4-b24d-6f16bf24dd64/resource/d589f2bc-9a85-4f65-be2f-20f17debfcb1/download/my2025-fuel-consumption-ratings.csv",
+    "sha256": "46088cd4853987ef7a684f0b0af86e93e83dfaa378607a4750958c996248639c",
+    "license": "https://open.canada.ca/en/open-government-licence-canada",
+    "publisher": "Natural Resources Canada",
+    "mini_rows": 10
+  },
+  {
+    "name": "2015-2024 Fuel Consumption Ratings (2026-09-15)",
+    "source_url": "https://open.canada.ca/data/en/dataset/98f1a129-f628-4ce4-b24d-6f16bf24dd64/resource/c98b9dc8-b23f-4cd8-8b19-e892da1e4688",
+    "download_url": "https://open.canada.ca/data/dataset/98f1a129-f628-4ce4-b24d-6f16bf24dd64/resource/c98b9dc8-b23f-4cd8-8b19-e892da1e4688/download/my2015-2024-fuel-consumption-ratings.csv",
+    "sha256": "adb157dccde5d954d34b8a068f9dd604ad28b0050d2bb3ba17d26678761d2cb7",
+    "license": "https://open.canada.ca/en/open-government-licence-canada",
+    "publisher": "Natural Resources Canada",
+    "mini_rows": 253
+  },
+  {
+    "name": "1995-2014 Fuel Consumption Ratings",
+    "source_url": "https://open.canada.ca/data/en/dataset/98f1a129-f628-4ce4-b24d-6f16bf24dd64/resource/42495676-28b7-40f3-b0e0-3d7fe005ca56",
+    "download_url": "https://open.canada.ca/data/dataset/98f1a129-f628-4ce4-b24d-6f16bf24dd64/resource/42495676-28b7-40f3-b0e0-3d7fe005ca56/download/my1995-2014-fuel-consumption-ratings-5-cycle.csv",
+    "sha256": "a99334ab5e08f32ad8cb5c378eb6a9620b7a202853259f89ffa655dcf11e0f5a",
+    "license": "https://open.canada.ca/en/open-government-licence-canada",
+    "publisher": "Natural Resources Canada",
+    "mini_rows": 196
+  },
+  {
+    "name": "(Original Fuel Consumption Ratings 1995-2014)",
+    "source_url": "https://open.canada.ca/data/en/dataset/98f1a129-f628-4ce4-b24d-6f16bf24dd64/resource/29bcf157-9297-4d6a-9695-dfd816bc32ca",
+    "download_url": "https://open.canada.ca/data/dataset/98f1a129-f628-4ce4-b24d-6f16bf24dd64/resource/29bcf157-9297-4d6a-9695-dfd816bc32ca/download/original-my1995-2014-fuel-consumption-ratings-2-cycle.csv",
+    "sha256": "bae77ed2d26bf4a3fe9b6eb30b085549b65adaf8c5b234c6a840a001dd5e1b79",
+    "license": "https://open.canada.ca/en/open-government-licence-canada",
+    "publisher": "Natural Resources Canada",
+    "mini_rows": 196
+  }
+]

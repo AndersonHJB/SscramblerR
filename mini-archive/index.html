@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Mini / MINI 车型档案</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="ui/catalog.css">
+  <script defer src="data/browse.js"></script>
+  <script defer src="data/details.js"></script>
+  <script defer src="data/registrations.js"></script>
+  <script defer src="ui/catalog.js"></script>
+</head>
+<body>
+  <header class="mast"><div class="wrap mast-inner"><a href="./index.html" class="brand">Mini <i>/</i> MINI</a><span>车型档案</span><a class="guide" href="README.md">资料说明 ↗</a></div></header>
+  <main class="wrap">
+    <section class="hero">
+      <div class="intro"><p class="date">1959 — 2026</p><h1>Mini 车型档案</h1><p class="lede">从 Austin Seven、Morris Mini-Minor 到电动 MINI。按世代、市场和原厂名称查找车辆，核对照片、尺寸与出处。</p><p id="totals" class="totals" aria-live="polite"></p></div>
+      <figure><button id="hero-photo" aria-label="查看 1959 Morris Mini-Minor 照片、作者及许可"><img src="parts/classic/images/775a040cf7df464191.jpg" alt="英国盖登收藏的 1959 年 Morris Mini-Minor"></button><figcaption>1959 · Morris Mini-Minor　<span>Mark Brown / <a href="https://creativecommons.org/licenses/by-sa/2.0/" target="_blank" rel="noopener">CC BY-SA 2.0</a></span></figcaption></figure>
+    </section>
+    <nav id="tabs" aria-label="资料类型">
+      <button data-mode="families" aria-pressed="true">车系导航</button><button data-mode="models" aria-pressed="false">车型记录</button><button data-mode="media" aria-pressed="false">图片库</button><button data-mode="documents" aria-pressed="false">原始文档</button><button data-mode="registrations" aria-pressed="false">登记数据</button>
+    </nav>
+    <section aria-label="档案检索" id="search-area">
+      <div class="filters"><label class="q"><span class="label">搜索</span><input id="query" type="search" placeholder="输入车型名称、底盘代号或年份" autocomplete="off"></label><label><span class="label" id="group-caption">资料组</span><select id="group"></select></label><label class="toggle" id="dimension-filter" hidden><input type="checkbox" id="has-dim">有尺寸原文</label></div>
+      <div class="results-head"><h2 id="results-label">车系导航</h2><span id="count" role="status"></span></div>
+      <div id="results"></div>
+      <div id="paging"><button id="prev">上一页</button><span id="page"></span><button id="next">下一页</button></div>
+    </section>
+    <footer><h2>数据文件</h2><div class="exports"><a href="data/names.csv">车型名称 CSV</a><a href="data/families.csv">车系导航 CSV</a><a href="data/models.csv">车型记录 CSV</a><a href="data/dimensions.csv">尺寸 CSV</a><a href="data/media.csv">图片索引 CSV</a><a href="data/model_media.csv">车型配图 CSV</a><a href="data/texts.csv">离线文字索引 CSV</a><a href="data/documents.csv">文档索引 CSV</a><a href="data/mini.sqlite">SQLite 数据库</a><a href="README.md">来源与统计口径</a></div></footer>
+  </main>
+  <dialog id="detail"><div class="dialog-head"><span id="detail-type"></span><button id="close" aria-label="关闭详情">关闭 ×</button></div><div id="detail-body"></div></dialog>
+  <noscript>可直接使用页面底部的 CSV 与 SQLite 数据文件。</noscript>
+</body>
+</html>

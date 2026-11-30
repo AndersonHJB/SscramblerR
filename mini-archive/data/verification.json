@@ -1,0 +1,43 @@
+{
+  "as_of": "2026-11-25",
+  "ok": true,
+  "sqlite_integrity": "ok",
+  "foreign_key_violations": 0,
+  "sqlite_table_counts": {
+    "models": 6190,
+    "media": 15710,
+    "model_media": 9169,
+    "families": 81,
+    "family_media": 58,
+    "published_names": 2917,
+    "name_evidence": 6142,
+    "documents": 293,
+    "source_texts": 270,
+    "registrations": 13283,
+    "registration_sources": 4
+  },
+  "model_records_checked_against_own_source_line": 6190,
+  "distinct_local_images_decoded_and_hashed": 14108,
+  "additional_browser_format_previews_decoded": 53,
+  "pdfs_opened_and_hashed": 293,
+  "pdf_collections": {
+    "manuals": 125,
+    "classic": 46,
+    "modern": 26,
+    "china": 1,
+    "specialist": 5,
+    "japan-editions": 9,
+    "regional-releases": 69,
+    "local-variants": 6,
+    "cup-racing": 6
+  },
+  "registration_combinations_with_lwh": 4366,
+  "commons_images_with_credit_rights_original": 6647,
+  "autohome_configurations_checked": 714,
+  "autohome_configurations_with_saved_pictures": 714,
+  "autohome_validated_image_associations": 2603,
+  "us_manual_records_linked_to_engineering_figures": 38,
+  "unindexed_images": [],
+  "unindexed_pdfs": [],
+  "issues": []
+}

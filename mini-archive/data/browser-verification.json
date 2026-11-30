@@ -1,0 +1,36 @@
+{
+  "date": "2026-11-25",
+  "method": "Chromium / Playwright, serving the archive from localhost; links to original sources were not followed.",
+  "checks": [
+    "R56 chassis search and evidence",
+    "Chinese name search and 3858 mm factory spec",
+    "Local Chinese spec sheet PDF signature",
+    "R56 photo decode and source attribution",
+    "Clubman PDF search",
+    "2002 US manual PDF opens at page 123 and associated engineering drawing decodes",
+    "Netherlands registration CSV source",
+    "390px mobile width",
+    "1959 cover photo and photographer credit",
+    "No remote page subresources"
+  ],
+  "observed": {
+    "family_photo_px": [
+      960,
+      694
+    ],
+    "chinese_hits": 9,
+    "chinese_spec_sheet": "parts/china/documents/2026-CN-Best-of-British.pdf",
+    "pixels": [
+      960,
+      690
+    ],
+    "us_manual_page": "parts/manuals/pdf/1fd440c275206a5a.pdf#page=123",
+    "us_manual_figure_px": [
+      472,
+      326
+    ],
+    "rdw_csv": "parts/modern/netherlands-registration/passenger.csv",
+    "mobile_overflow": 0,
+    "external_subresources": []
+  }
+}
