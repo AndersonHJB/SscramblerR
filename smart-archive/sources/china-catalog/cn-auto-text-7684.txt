@@ -1,0 +1,15 @@
+来源 https://car.autohome.com.cn/price/brand-45.html
+品牌总表 https://www.autohome.com.cn/price/bc/brandid_45
+在售 https://car.autohome.com.cn/price/brand-45.html
+{"total": 13, "stopcount": 0, "salecount": 11, "unsalecount": 2}
+75056 | 在售 | smart精灵#5 2026款 120Pro | 18.99万 | https://car.autohome.com.cn/price/brand-45.html
+75431 | 在售 | smart精灵#5 2026款 120Max | 19.99万 | https://car.autohome.com.cn/price/brand-45.html
+75430 | 在售 | smart精灵#5 2026款 252Max | 21.99万 | https://car.autohome.com.cn/price/brand-45.html
+73835 | 在售 | smart精灵#5 2026款 252Ultra | 23.99万 | https://car.autohome.com.cn/price/brand-45.html
+68743 | 在售 | smart精灵#5 2024款 长续航奇旅 标准版 | 23.99万 | https://car.autohome.com.cn/price/brand-45.html
+68744 | 在售 | smart精灵#5 2024款 长续航奇旅 豪华版 | 26.99万 | https://car.autohome.com.cn/price/brand-45.html
+70524 | 在售 | smart精灵#5 2024款 超长续航奇旅 豪华版 | 29.99万 | https://car.autohome.com.cn/price/brand-45.html
+68746 | 在售 | smart精灵#5 2025款 超长续航豪华四驱版 | 31.99万 | https://car.autohome.com.cn/price/brand-45.html
+69690 | 在售 | smart精灵#5 2024款 丛林之境 限量版 | 36.80万 | https://car.autohome.com.cn/price/brand-45.html
+68745 | 在售 | smart精灵#5 2025款 BRABUS 超能版 | 37.99万 | https://car.autohome.com.cn/price/brand-45.html
+78924 | 在售 | smart精灵#5 2027款 BRABUS 超能版 | 37.99万 | https://car.autohome.com.cn/price/brand-45.html

@@ -1,0 +1,7 @@
+来源 https://car.autohome.com.cn/price/brand-45.html
+品牌总表 https://www.autohome.com.cn/price/bc/brandid_45
+在售 https://car.autohome.com.cn/price/brand-45.html
+{"total": 3, "stopcount": 0, "salecount": 3, "unsalecount": 0}
+75938 | 在售 | smart精灵#6 2026款 1675 Pro | 17.99万 | https://car.autohome.com.cn/price/brand-45.html
+77907 | 在售 | smart精灵#6 2026款 1810 Max | 20.99万 | https://car.autohome.com.cn/price/brand-45.html
+77374 | 在售 | smart精灵#6 2026款 1810 Ultra | 22.99万 | https://car.autohome.com.cn/price/brand-45.html

@@ -1,0 +1,21 @@
+来源 https://www.autohome.com.cn/1004/sale.html
+品牌总表 https://www.autohome.com.cn/price/bc/brandid_45
+在售 https://car.autohome.com.cn/price/brand-45.html
+{"total": 17, "stopcount": 17, "salecount": 0, "unsalecount": 0}
+32855 | 停售 | smart forfour 2018款 基本型 |  | https://www.autohome.com.cn/1004/sale.html
+34555 | 停售 | smart forfour 2018款 0.9T 66千瓦风尚型 | 14.58万 | https://www.autohome.com.cn/1004/sale.html
+34942 | 停售 | smart forfour 2018款 1.0L 52千瓦灵动版 | 12.28万 | https://www.autohome.com.cn/1004/sale.html
+34943 | 停售 | smart forfour 2018款 1.0L 52千瓦激情版 | 13.28万 | https://www.autohome.com.cn/1004/sale.html
+34944 | 停售 | smart forfour 2018款 0.9T 66千瓦先锋版 | 15.08万 | https://www.autohome.com.cn/1004/sale.html
+34945 | 停售 | smart forfour 2018款 0.9T 66千瓦锋型版 | 16.98万 | https://www.autohome.com.cn/1004/sale.html
+29166 | 停售 | smart forfour 2017款 0.9T 66千瓦挚爱特别版 | 15.99万 | https://www.autohome.com.cn/1004/sale.html
+29531 | 停售 | smart forfour 2017款  Crosstown Edition |  | https://www.autohome.com.cn/1004/sale.html
+31765 | 停售 | smart forfour 2017款 15th Anniversary |  | https://www.autohome.com.cn/1004/sale.html
+24585 | 停售 | smart forfour 2016款 0.9T 66千瓦极致版 | 17.38万 | https://www.autohome.com.cn/1004/sale.html
+25994 | 停售 | smart forfour 2016款 0.9T 66千瓦特别版 | 17.59万 | https://www.autohome.com.cn/1004/sale.html
+25995 | 停售 | smart forfour 2016款 1.0L 52千瓦灵动版 | 12.58万 | https://www.autohome.com.cn/1004/sale.html
+26155 | 停售 | smart forfour 2016款 0.9T 66千瓦先锋版 | 15.48万 | https://www.autohome.com.cn/1004/sale.html
+26225 | 停售 | smart forfour 2016款 1.0L 52千瓦激情版 | 13.58万 | https://www.autohome.com.cn/1004/sale.html
+19658 | 停售 | smart forfour 2015款 基本型 |  | https://www.autohome.com.cn/1004/sale.html
+19788 | 停售 | smart forfour 2015款 edition 1 |  | https://www.autohome.com.cn/1004/sale.html
+6529 | 停售 | smart forfour 以往经典版 |  | https://www.autohome.com.cn/1004/sale.html

@@ -1,0 +1,6 @@
+来源 https://www.autohome.com.cn/2958/sale.html
+品牌总表 https://www.autohome.com.cn/price/bc/brandid_45
+在售 https://car.autohome.com.cn/price/brand-45.html
+{"total": 2, "stopcount": 2, "salecount": 0, "unsalecount": 0}
+15850 | 停售 | smart forjeremy 2013款 Jeremy Scott特别版 | 38.80万 | https://www.autohome.com.cn/2958/sale.html
+14548 | 停售 | smart forjeremy 2012款 concept | 38.80万 | https://www.autohome.com.cn/2958/sale.html

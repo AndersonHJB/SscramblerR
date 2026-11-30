@@ -1,0 +1,561 @@
+来源 https://www.autohome.com.cn/price/bc/brandid_45
+[
+  {
+    "seriesid": 7044,
+    "seriesname": "smart精灵#3",
+    "levelid": 17,
+    "levelname": "紧凑型SUV",
+    "seriesimg": "https://car3.autoimg.cn/cardfs/product/g32/M04/A2/A5/autohomecar__ChxkPmhwdniAAedEAC96g0AlrFo455.jpg",
+    "fueltypedetailname": "纯电动",
+    "minprice": 164900,
+    "maxprice": 259900,
+    "seriesstate": 20,
+    "fctid": 698,
+    "fctname": "smart",
+    "rank": 2147483647,
+    "pnglogo": "https://car2.autoimg.cn/cardfs/series/g30/M01/43/81/autohomecar__CjIFU2V4DH6AD0KMAAiQIf8lMEc679.png",
+    "newenergyseriesid": 0,
+    "containbookedspec": 0,
+    "newenergy": 1,
+    "isforeigncar": 0,
+    "uvrank": 0,
+    "hotrank": 798,
+    "average": 4,
+    "countinfo": {
+      "total": 16,
+      "stopcount": 11,
+      "salecount": 5,
+      "unsalecount": 0
+    },
+    "dongceinfo": {
+      "enableDongTest": false
+    }
+  },
+  {
+    "seriesid": 7450,
+    "seriesname": "smart精灵#2",
+    "levelid": 1,
+    "levelname": "微型车",
+    "seriesimg": "https://car3.autoimg.cn/cardfs/product/g33/M04/4B/61/autohomecar__ChxpVmrgN0iAOcg8ACwQq1joKKU330.jpg",
+    "fueltypedetailname": "纯电动",
+    "minprice": 102900,
+    "maxprice": 102900,
+    "seriesstate": 20,
+    "fctid": 698,
+    "fctname": "smart",
+    "rank": 2147483647,
+    "pnglogo": "https://car3.autoimg.cn/cardfs/series/g33/M0A/55/54/autohomecar__ChxpVWrhXrqACa1PADXlCshKK1Y274.png",
+    "newenergyseriesid": 0,
+    "containbookedspec": 0,
+    "newenergy": 1,
+    "isforeigncar": 0,
+    "uvrank": 0,
+    "hotrank": 270,
+    "average": 4.7142,
+    "countinfo": {
+      "total": 4,
+      "stopcount": 1,
+      "salecount": 1,
+      "unsalecount": 2
+    },
+    "dongceinfo": {
+      "enableDongTest": false
+    }
+  },
+  {
+    "seriesid": 7684,
+    "seriesname": "smart精灵#5",
+    "levelid": 18,
+    "levelname": "中型SUV",
+    "seriesimg": "https://car3.autoimg.cn/cardfs/product/g31/M03/0A/E2/autohomecar__ChxoHmf_dXmAX9GsAA25ar0TX8Y502.jpg",
+    "fueltypedetailname": "纯电动",
+    "minprice": 189900,
+    "maxprice": 379900,
+    "seriesstate": 20,
+    "fctid": 698,
+    "fctname": "smart",
+    "rank": 2147483647,
+    "pnglogo": "https://car2.autoimg.cn/cardfs/series/g33/M08/D1/D0/autohomecar__Chto52j_NN6AIh1VACI9XRjtrds577.png",
+    "newenergyseriesid": 0,
+    "containbookedspec": 0,
+    "newenergy": 1,
+    "isforeigncar": 0,
+    "uvrank": 0,
+    "hotrank": 669,
+    "average": 4.6046,
+    "countinfo": {
+      "total": 13,
+      "stopcount": 0,
+      "salecount": 11,
+      "unsalecount": 2
+    },
+    "dongceinfo": {
+      "enableDongTest": false
+    }
+  },
+  {
+    "seriesid": 8465,
+    "seriesname": "smart精灵#6",
+    "levelid": 4,
+    "levelname": "中型车",
+    "seriesimg": "https://car3.autoimg.cn/cardfs/product/g34/M0B/A9/E6/autohomecar__ChtpWGng6saAKkFxAFprOKDVI5w511.jpg",
+    "fueltypedetailname": "插电式混合动力",
+    "minprice": 179900,
+    "maxprice": 229900,
+    "seriesstate": 20,
+    "fctid": 698,
+    "fctname": "smart",
+    "rank": 2147483647,
+    "pnglogo": "https://car3.autoimg.cn/cardfs/series/g34/M00/E1/9B/autohomecar__ChtpWGrseUqAB0dtAD9lD6uuuKQ039.png",
+    "newenergyseriesid": 0,
+    "containbookedspec": 0,
+    "newenergy": 1,
+    "isforeigncar": 0,
+    "uvrank": 0,
+    "hotrank": 825,
+    "average": 0,
+    "countinfo": {
+      "total": 3,
+      "stopcount": 0,
+      "salecount": 3,
+      "unsalecount": 0
+    },
+    "dongceinfo": {
+      "enableDongTest": false
+    }
+  },
+  {
+    "seriesid": 6369,
+    "seriesname": "smart精灵#1",
+    "levelid": 16,
+    "levelname": "小型SUV",
+    "seriesimg": "https://car2.autoimg.cn/cardfs/product/g33/M0A/70/80/autohomecar__Chto52pnYIiAbP7kAGspLLtT7kg820.jpg",
+    "fueltypedetailname": "纯电动",
+    "minprice": 152900,
+    "maxprice": 249900,
+    "seriesstate": 20,
+    "fctid": 698,
+    "fctname": "smart",
+    "rank": 4,
+    "pnglogo": "https://car2.autoimg.cn/cardfs/series/g33/M06/E3/C6/autohomecar__ChxpVmp0HLqAfTO6AEb1gdhcsLU711.png",
+    "newenergyseriesid": 0,
+    "containbookedspec": 0,
+    "newenergy": 1,
+    "isforeigncar": 0,
+    "uvrank": 2,
+    "hotrank": 419,
+    "average": 4.0714,
+    "countinfo": {
+      "total": 29,
+      "stopcount": 21,
+      "salecount": 6,
+      "unsalecount": 2
+    },
+    "dongceinfo": {
+      "enableDongTest": false
+    }
+  },
+  {
+    "seriesid": 620,
+    "seriesname": "smart fortwo",
+    "levelid": 1,
+    "levelname": "微型车",
+    "seriesimg": "https://car2.autoimg.cn/cardfs/product/g26/M0B/A6/71/autohomecar__ChsEnFzUU2mALu1ZAAh9MqbLICs117.jpg",
+    "fueltypedetailname": "汽油",
+    "minprice": 113800,
+    "maxprice": 225000,
+    "seriesstate": 40,
+    "fctid": 187,
+    "fctname": "smart(进口)",
+    "rank": 1,
+    "pnglogo": "https://car3.autoimg.cn/cardfs/series/g28/M0A/B4/CD/autohomecar__wKgHFFs_D7uAT_-9AAXbHoz9qIE275.png",
+    "newenergyseriesid": 4326,
+    "containbookedspec": 0,
+    "newenergy": 0,
+    "isforeigncar": 0,
+    "uvrank": 1,
+    "hotrank": 1000000,
+    "average": 4,
+    "countinfo": {
+      "total": 113,
+      "stopcount": 113,
+      "salecount": 0,
+      "unsalecount": 0
+    },
+    "dongceinfo": {
+      "enableDongTest": false
+    }
+  },
+  {
+    "seriesid": 4326,
+    "seriesname": "smart fortwo新能源",
+    "levelid": 1,
+    "levelname": "微型车",
+    "seriesimg": "https://car3.autoimg.cn/cardfs/product/g25/M09/78/21/autohomecar__ChsEmF13u6iAc3ykAAIwbtBm_6Q106.jpg",
+    "fueltypedetailname": "纯电动",
+    "minprice": 235000,
+    "maxprice": 235000,
+    "seriesstate": 0,
+    "fctid": 187,
+    "fctname": "smart(进口)",
+    "rank": 2,
+    "pnglogo": "https://car3.autoimg.cn/cardfs/series/g25/M03/43/C9/autohomecar__ChwFj2IxjoOASvxkAA7K_4DxGrU646.png",
+    "newenergyseriesid": 0,
+    "containbookedspec": 0,
+    "newenergy": 1,
+    "isforeigncar": 0,
+    "uvrank": 4,
+    "hotrank": 1372,
+    "average": 3.9286,
+    "countinfo": {
+      "total": 14,
+      "stopcount": 6,
+      "salecount": 0,
+      "unsalecount": 8
+    },
+    "dongceinfo": {
+      "enableDongTest": false
+    }
+  },
+  {
+    "seriesid": 2958,
+    "seriesname": "smart forjeremy",
+    "levelid": 1,
+    "levelname": "微型车",
+    "seriesimg": "https://car2.autoimg.cn/cardfs/product/g32/M0B/A3/A6/autohomecar__ChxkPWZigfeAHvFpAAncRwQaIRc521.jpg",
+    "fueltypedetailname": "汽油",
+    "minprice": 388000,
+    "maxprice": 388000,
+    "seriesstate": 40,
+    "fctid": 187,
+    "fctname": "smart(进口)",
+    "rank": 3,
+    "pnglogo": "https://car3.autoimg.cn/cardfs/series/g24/M0B/57/27/autohomecar__wKgHH1qqdOiAY3MhAAb-zxBF93c315.png",
+    "newenergyseriesid": 0,
+    "containbookedspec": 0,
+    "newenergy": 0,
+    "isforeigncar": 0,
+    "uvrank": 6,
+    "hotrank": 1000000,
+    "average": 0,
+    "countinfo": {
+      "total": 2,
+      "stopcount": 2,
+      "salecount": 0,
+      "unsalecount": 0
+    },
+    "dongceinfo": {
+      "enableDongTest": false
+    }
+  },
+  {
+    "seriesid": 4551,
+    "seriesname": "smart Vision EQ fortwo",
+    "levelid": 1,
+    "levelname": "微型车",
+    "seriesimg": "https://car2.autoimg.cn/cardfs/product/g12/M08/2E/D4/autohomecar__ChsFJ1_XVyqABpzBAAzVLw29QyE301.jpg",
+    "fueltypedetailname": "",
+    "minprice": 0,
+    "maxprice": 0,
+    "seriesstate": 40,
+    "fctid": 187,
+    "fctname": "smart(进口)",
+    "rank": 5,
+    "pnglogo": "https://car3.autoimg.cn/cardfs/series/g26/M01/F0/E4/autohomecar__wKgHHVtL992AIwt2AAWZCf4Bg3Q596.png",
+    "newenergyseriesid": 0,
+    "containbookedspec": 0,
+    "newenergy": 0,
+    "isforeigncar": 0,
+    "uvrank": 14,
+    "hotrank": 1000000,
+    "average": 0,
+    "countinfo": {
+      "total": 1,
+      "stopcount": 1,
+      "salecount": 0,
+      "unsalecount": 0
+    },
+    "dongceinfo": {
+      "enableDongTest": false
+    }
+  },
+  {
+    "seriesid": 2436,
+    "seriesname": "smart forvision",
+    "levelid": 1,
+    "levelname": "微型车",
+    "seriesimg": "https://car3.autoimg.cn/cardfs/product/g27/M01/23/6E/autohomecar__ChsEnV_XVu-Ad-McAAmR7MmWJwY790.jpg",
+    "fueltypedetailname": "",
+    "minprice": 0,
+    "maxprice": 0,
+    "seriesstate": 40,
+    "fctid": 187,
+    "fctname": "smart(进口)",
+    "rank": 6,
+    "pnglogo": "https://car2.autoimg.cn/cardfs/series/g24/M01/57/27/autohomecar__wKgHH1qqdOmAIxRFAAaJfVPHUtY382.png",
+    "newenergyseriesid": 0,
+    "containbookedspec": 0,
+    "newenergy": 0,
+    "isforeigncar": 0,
+    "uvrank": 12,
+    "hotrank": 1000000,
+    "average": 0,
+    "countinfo": {
+      "total": 1,
+      "stopcount": 1,
+      "salecount": 0,
+      "unsalecount": 0
+    },
+    "dongceinfo": {
+      "enableDongTest": false
+    }
+  },
+  {
+    "seriesid": 4965,
+    "seriesname": "smart forease+",
+    "levelid": 1,
+    "levelname": "微型车",
+    "seriesimg": "https://car3.autoimg.cn/cardfs/product/g1/M09/34/58/autohomecar__ChsEj1x4ihuAfGcSAApt0ETyVGs104.jpg",
+    "fueltypedetailname": "",
+    "minprice": 0,
+    "maxprice": 0,
+    "seriesstate": 40,
+    "fctid": 187,
+    "fctname": "smart(进口)",
+    "rank": 7,
+    "pnglogo": "https://car3.autoimg.cn/cardfs/series/g30/M02/1D/10/autohomecar__ChcCSVx4-hyAQSQ7AAWjf6ThM6M312.png",
+    "newenergyseriesid": 0,
+    "containbookedspec": 0,
+    "newenergy": 0,
+    "isforeigncar": 0,
+    "uvrank": 10,
+    "hotrank": 1000000,
+    "average": 0,
+    "countinfo": {
+      "total": 2,
+      "stopcount": 2,
+      "salecount": 0,
+      "unsalecount": 0
+    },
+    "dongceinfo": {
+      "enableDongTest": false
+    }
+  },
+  {
+    "seriesid": 2750,
+    "seriesname": "smart roadster",
+    "levelid": 7,
+    "levelname": "跑车",
+    "seriesimg": "https://car2.autoimg.cn/cardfs/product/g32/M02/A5/DF/autohomecar__Chtk2WZikDiAFg4mAAIm7OuFMbQ445.jpg",
+    "fueltypedetailname": "",
+    "minprice": 0,
+    "maxprice": 0,
+    "seriesstate": 40,
+    "fctid": 187,
+    "fctname": "smart(进口)",
+    "rank": 8,
+    "pnglogo": "https://car3.autoimg.cn/cardfs/series/g24/M03/5A/E8/autohomecar__wKgHIVqqdOqAVibRAAWhAgMc7EU230.png",
+    "newenergyseriesid": 0,
+    "containbookedspec": 0,
+    "newenergy": 0,
+    "isforeigncar": 0,
+    "uvrank": 9,
+    "hotrank": 1000000,
+    "average": 0,
+    "countinfo": {
+      "total": 2,
+      "stopcount": 2,
+      "salecount": 0,
+      "unsalecount": 0
+    },
+    "dongceinfo": {
+      "enableDongTest": false
+    }
+  },
+  {
+    "seriesid": 2273,
+    "seriesname": "smart forspeed",
+    "levelid": 1,
+    "levelname": "微型车",
+    "seriesimg": "https://car3.autoimg.cn/cardfs/product/g32/M07/A7/1C/autohomecar__ChxkPWZimFOARCcGAAKMl37GDMo289.jpg",
+    "fueltypedetailname": "",
+    "minprice": 0,
+    "maxprice": 0,
+    "seriesstate": 40,
+    "fctid": 187,
+    "fctname": "smart(进口)",
+    "rank": 9,
+    "pnglogo": "https://car3.autoimg.cn/cardfs/series/g24/M00/5A/E8/autohomecar__wKgHIVqqdOiAZtKhAAUkGqrB6RM306.png",
+    "newenergyseriesid": 0,
+    "containbookedspec": 0,
+    "newenergy": 0,
+    "isforeigncar": 0,
+    "uvrank": 8,
+    "hotrank": 1000000,
+    "average": 0,
+    "countinfo": {
+      "total": 1,
+      "stopcount": 1,
+      "salecount": 0,
+      "unsalecount": 0
+    },
+    "dongceinfo": {
+      "enableDongTest": false
+    }
+  },
+  {
+    "seriesid": 2638,
+    "seriesname": "smart for-us",
+    "levelid": 15,
+    "levelname": "高端皮卡",
+    "seriesimg": "https://car3.autoimg.cn/cardfs/product/g32/M09/A6/11/autohomecar__ChxkPmZike2AQ4EzAAGB4u4MM5A021.jpg",
+    "fueltypedetailname": "",
+    "minprice": 0,
+    "maxprice": 0,
+    "seriesstate": 40,
+    "fctid": 187,
+    "fctname": "smart(进口)",
+    "rank": 10,
+    "pnglogo": "https://car3.autoimg.cn/cardfs/series/g24/M0B/5A/E8/autohomecar__wKgHIVqqdOeADsRgAARUrNQnykY589.png",
+    "newenergyseriesid": 0,
+    "containbookedspec": 0,
+    "newenergy": 1,
+    "isforeigncar": 0,
+    "uvrank": 7,
+    "hotrank": 1000000,
+    "average": 0,
+    "countinfo": {
+      "total": 1,
+      "stopcount": 1,
+      "salecount": 0,
+      "unsalecount": 0
+    },
+    "dongceinfo": {
+      "enableDongTest": false
+    }
+  },
+  {
+    "seriesid": 4328,
+    "seriesname": "smart forfour新能源",
+    "levelid": 1,
+    "levelname": "微型车",
+    "seriesimg": "https://car2.autoimg.cn/cardfs/product/g2/M06/50/0E/autohomecar__ChsEkF58RR2AK_PuAAaFGp5WAWU378.jpg",
+    "fueltypedetailname": "",
+    "minprice": 0,
+    "maxprice": 0,
+    "seriesstate": 0,
+    "fctid": 187,
+    "fctname": "smart(进口)",
+    "rank": 11,
+    "pnglogo": "https://car3.autoimg.cn/cardfs/series/g2/M05/41/E0/autohomecar__ChcCRF58UJKARDA0AAr0fPn_bVA755.png",
+    "newenergyseriesid": 0,
+    "containbookedspec": 0,
+    "newenergy": 1,
+    "isforeigncar": 0,
+    "uvrank": 5,
+    "hotrank": 2248,
+    "average": 0,
+    "countinfo": {
+      "total": 5,
+      "stopcount": 3,
+      "salecount": 0,
+      "unsalecount": 2
+    },
+    "dongceinfo": {
+      "enableDongTest": false
+    }
+  },
+  {
+    "seriesid": 1004,
+    "seriesname": "smart forfour",
+    "levelid": 1,
+    "levelname": "微型车",
+    "seriesimg": "https://car3.autoimg.cn/cardfs/product/g30/M0A/30/2C/autohomecar__wKgHPlsnrEuAGxpzAAsqjkA_GiM244.jpg",
+    "fueltypedetailname": "汽油",
+    "minprice": 122800,
+    "maxprice": 175900,
+    "seriesstate": 40,
+    "fctid": 187,
+    "fctname": "smart(进口)",
+    "rank": 12,
+    "pnglogo": "https://car3.autoimg.cn/cardfs/series/g30/M00/B0/D8/autohomecar__wKgHHFs97TaAOw_WAATsUdskrCg989.png",
+    "newenergyseriesid": 4328,
+    "containbookedspec": 0,
+    "newenergy": 0,
+    "isforeigncar": 0,
+    "uvrank": 3,
+    "hotrank": 1000000,
+    "average": 4.05,
+    "countinfo": {
+      "total": 17,
+      "stopcount": 17,
+      "salecount": 0,
+      "unsalecount": 0
+    },
+    "dongceinfo": {
+      "enableDongTest": false
+    }
+  },
+  {
+    "seriesid": 2898,
+    "seriesname": "smart forstars",
+    "levelid": 1,
+    "levelname": "微型车",
+    "seriesimg": "https://car2.autoimg.cn/cardfs/product/g10/M12/5B/67/autohomecar__ChsE8V_XVsmAGfiUAAtNCR2OpiA472.jpg",
+    "fueltypedetailname": "",
+    "minprice": 0,
+    "maxprice": 0,
+    "seriesstate": 40,
+    "fctid": 187,
+    "fctname": "smart(进口)",
+    "rank": 13,
+    "pnglogo": "https://car3.autoimg.cn/cardfs/series/g24/M05/5C/30/autohomecar__ChcCL1qqdOiAC4PUAAb6iVP8w9g318.png",
+    "newenergyseriesid": 0,
+    "containbookedspec": 0,
+    "newenergy": 0,
+    "isforeigncar": 0,
+    "uvrank": 11,
+    "hotrank": 1000000,
+    "average": 0,
+    "countinfo": {
+      "total": 1,
+      "stopcount": 1,
+      "salecount": 0,
+      "unsalecount": 0
+    },
+    "dongceinfo": {
+      "enableDongTest": false
+    }
+  },
+  {
+    "seriesid": 3205,
+    "seriesname": "smart fourjoy",
+    "levelid": 1,
+    "levelname": "微型车",
+    "seriesimg": "https://car2.autoimg.cn/cardfs/product/g29/M07/1F/FA/autohomecar__ChsEn1_XfqGAOrKfAAvdceZsoDs106.jpg",
+    "fueltypedetailname": "",
+    "minprice": 0,
+    "maxprice": 0,
+    "seriesstate": 40,
+    "fctid": 187,
+    "fctname": "smart(进口)",
+    "rank": 14,
+    "pnglogo": "https://car2.autoimg.cn/cardfs/series/g24/M06/5C/30/autohomecar__ChcCL1qqdOqALuFpAAbsWoEROf0228.png",
+    "newenergyseriesid": 0,
+    "containbookedspec": 0,
+    "newenergy": 0,
+    "isforeigncar": 0,
+    "uvrank": 13,
+    "hotrank": 1000000,
+    "average": 0,
+    "countinfo": {
+      "total": 1,
+      "stopcount": 1,
+      "salecount": 0,
+      "unsalecount": 0
+    },
+    "dongceinfo": {
+      "enableDongTest": false
+    }
+  }
+]

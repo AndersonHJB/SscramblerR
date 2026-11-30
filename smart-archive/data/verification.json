@@ -1,0 +1,58 @@
+{
+  "status": "passed",
+  "ok": true,
+  "checked_at_utc": "2026-11-30T14:45:30.098856+00:00",
+  "checks": {
+    "manifest_rows": {
+      "records": 2688,
+      "assets": 4444,
+      "links": 7304,
+      "coverage": 244
+    },
+    "source_links_by_scope": {
+      "source": 2674,
+      "exact": 1535,
+      "family": 3095
+    },
+    "local_files": {
+      "pdfs_parsed": 78,
+      "images_decoded": 2231,
+      "raster_images_decoded": 2231,
+      "texts_decoded": 353,
+      "pdf_page_links_verified": 101,
+      "dimension_pdf_pages_explicit_verified": 120,
+      "unique_files_hashed": 2663
+    },
+    "csv_rows_compared": {
+      "records": 2688,
+      "names": 1555,
+      "dimensions": 2767,
+      "assets": 4444,
+      "links": 7304,
+      "coverage": 244
+    },
+    "sqlite_integrity": [
+      "ok"
+    ],
+    "sqlite_foreign_key_violations": 0,
+    "sqlite_rows_compared": {
+      "records": 2688,
+      "names": 1555,
+      "dimensions": 2767,
+      "assets": 4444,
+      "links": 7304,
+      "coverage": 244
+    }
+  },
+  "issue_counts": {
+    "error": {},
+    "incomplete": {},
+    "warning": {}
+  },
+  "issues": {
+    "error": [],
+    "incomplete": [],
+    "warning": []
+  },
+  "example_limit_per_level": 150
+}

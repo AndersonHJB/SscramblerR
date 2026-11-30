@@ -1,0 +1,20 @@
+来源 https://www.autohome.com.cn/7044/sale.html
+品牌总表 https://www.autohome.com.cn/price/bc/brandid_45
+在售 https://car.autohome.com.cn/price/brand-45.html
+{"total": 16, "stopcount": 11, "salecount": 5, "unsalecount": 0}
+73765 | 在售 | smart精灵#3 2026款 型动标准版 | 16.49万 | https://car.autohome.com.cn/price/brand-45.html
+73766 | 在售 | smart精灵#3 2026款 型动长续航版 | 18.49万 | https://car.autohome.com.cn/price/brand-45.html
+73742 | 在售 | smart精灵#3 2026款 型动四驱版 | 20.99万 | https://car.autohome.com.cn/price/brand-45.html
+78925 | 在售 | smart精灵#3 2027款 型动竞速版 | 20.99万 | https://car.autohome.com.cn/price/brand-45.html
+73767 | 在售 | smart精灵#3 2026款 BRABUS 性能版 | 25.99万 | https://car.autohome.com.cn/price/brand-45.html
+75797 | 停售 | smart精灵#3 2026款 Keith Haring艺术特别版 | 18.99万 | https://www.autohome.com.cn/7044/sale.html
+64581 | 停售 | smart精灵#3 2024款 25周年星空纪念版 | 24.99万 | https://www.autohome.com.cn/7044/sale.html
+67702 | 停售 | smart精灵#3 2024款 型动标准版 | 16.49万 | https://www.autohome.com.cn/7044/sale.html
+67703 | 停售 | smart精灵#3 2024款 型动长续航版 | 18.49万 | https://www.autohome.com.cn/7044/sale.html
+67704 | 停售 | smart精灵#3 2024款 型动四驱版 | 21.99万 | https://www.autohome.com.cn/7044/sale.html
+67705 | 停售 | smart精灵#3 2024款 BRABUS 性能版 | 28.99万 | https://www.autohome.com.cn/7044/sale.html
+72807 | 停售 | smart精灵#3 2024款 改装车 |  | https://www.autohome.com.cn/7044/sale.html
+60606 | 停售 | smart精灵#3 2023款 BRABUS性能版 | 28.99万 | https://www.autohome.com.cn/7044/sale.html
+62485 | 停售 | smart精灵#3 2023款 Pulse四驱版 | 23.99万 | https://www.autohome.com.cn/7044/sale.html
+63300 | 停售 | smart精灵#3 2023款 Pro+版 | 20.99万 | https://www.autohome.com.cn/7044/sale.html
+63344 | 停售 | smart精灵#3 2023款 Premium版 | 25.59万 | https://www.autohome.com.cn/7044/sale.html

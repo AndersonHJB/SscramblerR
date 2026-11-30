@@ -1,0 +1,31 @@
+来源 https://www.autohome.com.cn/6369/sale.html
+品牌总表 https://www.autohome.com.cn/price/bc/brandid_45
+在售 https://car.autohome.com.cn/price/brand-45.html
+{"total": 29, "stopcount": 21, "salecount": 6, "unsalecount": 2}
+78765 | 在售 | smart精灵#1 2027款 535 Max | 15.29万 | https://car.autohome.com.cn/price/brand-45.html
+78601 | 在售 | smart精灵#1 2027款 535 Ultra | 17.29万 | https://car.autohome.com.cn/price/brand-45.html
+72268 | 在售 | smart精灵#1 2026款 BRABUS 性能版 | 24.99万 | https://car.autohome.com.cn/price/brand-45.html
+72267 | 在售 | smart精灵#1 2026款 灵动升级版 | 15.49万 | https://car.autohome.com.cn/price/brand-45.html
+72269 | 在售 | smart精灵#1 2026款 灵动长续航版 | 17.49万 | https://car.autohome.com.cn/price/brand-45.html
+73148 | 在售 | smart精灵#1 2026款 灵动新奢版 | 19.99万 | https://car.autohome.com.cn/price/brand-45.html
+71853 | 停售 | smart精灵#1 2025款 黑金灵限量版 | 21.99万 | https://www.autohome.com.cn/6369/sale.html
+64872 | 停售 | smart精灵#1 2024款 基本型 马来西亚版 |  | https://www.autohome.com.cn/6369/sale.html
+64979 | 停售 | smart精灵#1 2024款 Pro+版 | 19.99万 | https://www.autohome.com.cn/6369/sale.html
+64980 | 停售 | smart精灵#1 2024款 Premium版 | 22.59万 | https://www.autohome.com.cn/6369/sale.html
+65166 | 停售 | smart精灵#1 2024款 铂金版 | 23.99万 | https://www.autohome.com.cn/6369/sale.html
+66341 | 停售 | smart精灵#1 2024款 Pro版 | 17.90万 | https://www.autohome.com.cn/6369/sale.html
+67698 | 停售 | smart精灵#1 2024款 灵动标准版 | 15.49万 | https://www.autohome.com.cn/6369/sale.html
+67699 | 停售 | smart精灵#1 2024款 灵动长续航版 | 17.49万 | https://www.autohome.com.cn/6369/sale.html
+67700 | 停售 | smart精灵#1 2024款 灵动豪华版 | 19.99万 | https://www.autohome.com.cn/6369/sale.html
+67701 | 停售 | smart精灵#1 2024款 BRABUS 性能版 | 28.49万 | https://www.autohome.com.cn/6369/sale.html
+61822 | 停售 | smart精灵#1 2023款 Pro版 | 17.90万 | https://www.autohome.com.cn/6369/sale.html
+64464 | 停售 | smart精灵#1 2023款 BRABUS性能版 | 28.49万 | https://www.autohome.com.cn/6369/sale.html
+56496 | 停售 | smart精灵#1 2022款 Premium 欧洲版 |  | https://www.autohome.com.cn/6369/sale.html
+56525 | 停售 | smart精灵#1 2022款 Launch Edition 欧洲版 |  | https://www.autohome.com.cn/6369/sale.html
+56536 | 停售 | smart精灵#1 2022款 Premium版 | 24.50万 | https://www.autohome.com.cn/6369/sale.html
+56772 | 停售 | smart精灵#1 2022款 Pro+版 | 20.92万 | https://www.autohome.com.cn/6369/sale.html
+57349 | 停售 | smart精灵#1 2022款 BRABUS性能版 | 27.90万 | https://www.autohome.com.cn/6369/sale.html
+57550 | 停售 | smart精灵#1 2022款 Pure+版 | 19.42万 | https://www.autohome.com.cn/6369/sale.html
+59856 | 停售 | smart精灵#1 2022款 BRABUS 欧洲版 |  | https://www.autohome.com.cn/6369/sale.html
+60573 | 停售 | smart精灵#1 2022款 Pulse心动版 | 22.90万 | https://www.autohome.com.cn/6369/sale.html
+53097 | 停售 | smart精灵#1 2021款 概念车 |  | https://www.autohome.com.cn/6369/sale.html

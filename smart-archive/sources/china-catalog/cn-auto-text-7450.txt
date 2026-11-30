@@ -1,0 +1,6 @@
+来源 https://www.autohome.com.cn/7450/sale.html
+品牌总表 https://www.autohome.com.cn/price/bc/brandid_45
+在售 https://car.autohome.com.cn/price/brand-45.html
+{"total": 4, "stopcount": 1, "salecount": 1, "unsalecount": 2}
+77508 | 在售 | smart精灵#2 2026款 Premium 豪华版 | 10.29万 | https://car.autohome.com.cn/price/brand-45.html
+79393 | 停售 | smart精灵#2 2026款 鎏金高定版 | 11.30万 | https://www.autohome.com.cn/7450/sale.html
