@@ -70,7 +70,10 @@
     if (div.childElementCount) body.append(div);
   };
   const openDialog = (type,title) => {
-    body.replaceChildren(make('h2',title)); $('detail-type').textContent=type;
+    const heading = make('h2', title);
+    heading.id = 'detail-title';
+    body.replaceChildren(heading);
+    $('detail-type').textContent=type;
     if (!dlg.open) dlg.showModal();
     dlg.scrollTop=0;
   };
@@ -176,9 +179,27 @@
     const sections=new Map();
     rows.forEach(r=>{if(!sections.has(r.section)) sections.set(r.section,[]);sections.get(r.section).push(r);});
     for(const [section,refs] of sections) {
-      container.append(make('h3',section,'group-h'));const grid=make('div',null,'ref-grid');
-      refs.forEach(r=>{const b=button('','ref',()=>openModel(models.get(r.evidence_id),r));
-        b.append(make('strong',line([r.chassis,r.name])),make('span',r.year_or_period || '查看底盘资料'));grid.append(b);});container.append(grid);
+      container.append(make('h3',section,'group-h'));
+      const grid = make('div', null, 'ref-grid');
+      for (const r of refs) {
+        const model = models.get(r.evidence_id);
+        const entry = button('', 'ref', () => openModel(model, r));
+        const id = model?.media_ids?.[0] || r.representative_images?.[0];
+        const photo = photos.get(id);
+        if (photo) {
+          const img = make('img');
+          img.loading = 'lazy';
+          img.src = photo.preview_path || photo.local_path;
+          img.alt = '';
+          img.title = photo.title;
+          entry.append(img);
+        }
+        const copy = make('span', null, 'ref-copy');
+        copy.append(make('strong', line([r.chassis, r.name])), make('small', r.year_or_period || '查看底盘资料'));
+        entry.append(copy);
+        grid.append(entry);
+      }
+      container.append(grid);
     }
   }
   function render() {
@@ -224,12 +245,23 @@
     select.replaceChildren(new Option('全部资料组',''),...groups.map(g=>new Option(g,g)));
     qs.value='';$('has-dim').checked=false;$('dimension-filter').hidden=mode!=='models';filter();
   }
-  document.querySelectorAll('#tabs button').forEach(b=>b.addEventListener('click',()=>switchMode(b.dataset.mode)));
+  document.querySelectorAll('#tabs button').forEach(b => {
+    b.append(make('span', number(data[b.dataset.mode].length), 'tab-count'));
+    b.addEventListener('click', () => switchMode(b.dataset.mode));
+  });
   qs.addEventListener('input',filter);select.addEventListener('change',filter);$('has-dim').addEventListener('change',filter);
   for(const [id,delta] of [['prev',-1],['next',1]]) $(id).addEventListener('click',()=>{state.page+=delta;render();$('search-area').scrollIntoView({block:'start'});});
   $('close').addEventListener('click',()=>dlg.close());
   dlg.addEventListener('click',e=>{if(e.target===dlg){const r=dlg.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)dlg.close();}});
   $('hero-photo').addEventListener('click',()=>openPic(data.media.find(p=>p.local_path==='parts/classic/images/775a040cf7df464191.jpg')));
-  $('totals').textContent=line([number(data.models.length)+' 条车型及相关资料记录',number(new Set(data.media.map(p=>p.local_path)).size)+' 个本地图片文件',number(data.documents.length)+' 份 PDF']);
+  for (const [label, total] of [
+    ['车型与资料记录', data.models.length],
+    ['本地图片文件', new Set(data.media.map(p => p.local_path)).size],
+    ['原始 PDF', data.documents.length]
+  ]) {
+    const item = make('div');
+    item.append(make('dt', label), make('dd', number(total)));
+    $('totals').append(item);
+  }
   switchMode('families');
 })();
